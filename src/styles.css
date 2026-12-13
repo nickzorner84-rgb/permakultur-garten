@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Inter:wght@400;500;600&display=swap');
+
+:root {
+  --bg: #f3f2ea;
+  --surface: #ffffff;
+  --line: #dad8cc;
+  --ink: #1e2620;
+  --ink-2: #3f4a41;
+  --muted: #5a6358;
+  --green: #2d5a3a;
+  --green-dark: #1c3d26;
+  --green-soft: #e3ecdf;
+  --red: #8c2f22;
+  --font-body: Inter, system-ui, sans-serif;
+  --font-head: 'Bricolage Grotesque', system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--font-body); font-size: 15px; line-height: 1.5; }
+h1, h2, h3 { font-family: var(--font-head); margin: 0 0 8px; }
+h1 { font-size: 28px; }
+a { color: var(--green); }
+a:hover { color: var(--green-dark); }
+button, input, select { font: inherit; }
+
+.topbar { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 32px; padding: 12px 20px; background: var(--surface); border-bottom: 1px solid var(--line); }
+.brand { display: flex; align-items: center; gap: 10px; color: var(--green); text-decoration: none; }
+.brand span { font-family: var(--font-head); font-weight: 700; font-size: 20px; color: var(--ink); }
+.mainnav { display: flex; flex-wrap: wrap; gap: 4px; }
+.mainnav a { padding: 10px 14px; min-height: 44px; display: inline-flex; align-items: center; border-radius: 8px; color: var(--ink-2); text-decoration: none; }
+.mainnav a[aria-current='page'] { background: var(--green-soft); color: var(--green-dark); font-weight: 600; }
+
+.content { max-width: 1200px; margin: 0 auto; padding: 20px; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 20px; }
+.muted { color: var(--muted); }
+.badge { display: inline-block; margin: 8px 0 0; padding: 4px 10px; border-radius: 999px; background: var(--green-soft); color: var(--green-dark); font-size: 13px; font-weight: 600; }
