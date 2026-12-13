@@ -1,46 +1,501 @@
 [
-  { "id": "abhaerten", "term": "Abhärten", "short": "Vorgezogene Jungpflanzen werden vor dem Auspflanzen über ein bis zwei Wochen schrittweise an Sonne, Wind und kühlere Temperaturen gewöhnt.", "details": "Dazu stellt man sie tagsüber ins Freie, anfangs geschützt und nur wenige Stunden, und holt sie nachts wieder herein. Ohne Abhärten bekommen Pflanzen leicht Sonnenbrand auf den Blättern oder stocken im Wachstum.", "related": ["vorkultur", "eisheilige"] },
-  { "id": "bestaeuber", "term": "Bestäuber", "short": "Tiere, die Pollen von Blüte zu Blüte tragen und so die Bildung von Früchten und Samen ermöglichen, vor allem Wildbienen, Hummeln, Honigbienen, Schwebfliegen und Schmetterlinge.", "details": "Viele Obstarten und Fruchtgemüse wie Kürbis oder Zucchini tragen ohne Bestäuber kaum. Ein vielfältiges Blütenangebot vom Frühjahr bis in den Herbst hält Bestäuber im Garten.", "related": ["wildbienen", "nuetzlinge", "befruchtersorte"] },
-  { "id": "befruchtersorte", "term": "Befruchtersorte", "short": "Eine zweite, passende Sorte derselben Obstart, deren Pollen nötig ist, damit eine nicht selbstfruchtbare Sorte Früchte ansetzt.", "details": "Viele Apfel-, Birnen- und Süßkirschsorten brauchen eine Befruchtersorte in der Nähe, die zur gleichen Zeit blüht. Oft genügt ein Baum in einem Nachbargarten.", "related": ["selbstfruchtbar", "bestaeuber", "unterlage"] },
-  { "id": "bodenart", "term": "Bodenart", "short": "Die Bodenart beschreibt, wie groß die Bodenteilchen sind: Sand ist grob, Schluff mittel und Ton sehr fein. Lehm ist eine Mischung aus allen dreien.", "details": "Die Bodenart bestimmt, wie viel Wasser und Nährstoffe ein Boden speichert und wie gut er durchlüftet ist. Im Garten lässt sie sich mit der Fingerprobe gut abschätzen.", "related": ["sandboden", "lehmboden", "tonboden", "fingerprobe"] },
-  { "id": "bodenfeuchte", "term": "Bodenfeuchte", "short": "Wie viel Wasser der Boden über das Jahr gesehen hält. Die App unterscheidet trocken, frisch und feucht.", "details": "Trockene Böden geben Regen schnell ab, etwa sandige Böden oder Südhänge. Frische Böden sind meist leicht feucht, ohne nass zu sein, ideal für die meisten Gemüse. Feuchte Böden bleiben lange nass; dort wachsen nur Pflanzen gut, die Staunässe vertragen.", "related": ["bodenart", "humus", "mulch"] },
-  { "id": "bodenleben", "term": "Bodenleben", "short": "Alle Lebewesen im Boden, von Bakterien und Pilzen bis zu Regenwürmern und Asseln. Sie zersetzen organisches Material und machen Nährstoffe für Pflanzen verfügbar.", "details": "Ein aktives Bodenleben lockert den Boden, baut Humus auf und hält Krankheitserreger in Schach. Es wird durch Mulch, Kompost und möglichst wenig Umgraben gefördert.", "related": ["humus", "mulch", "mykorrhiza", "kompost"] },
-  { "id": "direktsaat", "term": "Direktsaat", "short": "Das Saatgut wird direkt an den endgültigen Platz im Beet gesät, ohne Vorkultur im Haus.", "details": "Direktsaat eignet sich vor allem für Pflanzen, die das Umpflanzen schlecht vertragen, etwa Möhren, Radieschen, Erbsen und Bohnen. Wichtig ist eine ausreichend warme Bodentemperatur für die jeweilige Art.", "related": ["vorkultur", "pflanzabstand"] },
-  { "id": "eisheilige", "term": "Eisheilige", "short": "Die Gedenktage Mitte Mai, in Süddeutschland meist vom 12. bis 15. Mai (Pankratius, Servatius, Bonifatius und die Kalte Sophie). Nach alter Bauernregel ist danach nicht mehr mit Nachtfrost zu rechnen.", "details": "Frostempfindliche Pflanzen wie Tomaten, Gurken, Kürbis oder Bohnen setzt man deshalb meist erst nach Mitte Mai ins Freie. In Norddeutschland zählt man zusätzlich Mamertus am 11. Mai. Die Regel ist ein Erfahrungswert; in höheren Lagen Süddeutschlands wie Alb, Bayerischem Wald oder Alpenvorland kann es auch später noch frieren.", "related": ["spaetfrost", "abhaerten"] },
-  { "id": "fingerprobe", "term": "Fingerprobe", "short": "Eine einfache Methode, um die Bodenart zu bestimmen: Man reibt und rollt eine feuchte Bodenprobe zwischen den Fingern und achtet darauf, ob sie körnig, samtig oder klebrig ist.", "details": "Sandiger Boden fühlt sich körnig an und lässt sich nicht formen. Lehmiger Boden lässt sich zu einer Rolle formen, die beim dünnen Ausrollen bricht. Toniger Boden ist klebrig, glänzt an der Schnittfläche und lässt sich bleistiftdünn ausrollen.", "related": ["bodenart", "sandboden", "lehmboden", "tonboden"] },
-  { "id": "flaechenkompostierung", "term": "Flächenkompostierung", "short": "Organisches Material wie Laub, Rasenschnitt oder Ernterückstände wird direkt auf dem Beet verteilt und verrottet dort, statt auf dem Komposthaufen.", "details": "Das Bodenleben arbeitet das Material nach und nach ein. Die Methode ähnelt dem Mulchen, legt den Schwerpunkt aber auf das Verrotten an Ort und Stelle.", "related": ["mulch", "kompost", "bodenleben"] },
-  { "id": "fruchtfolge", "term": "Fruchtfolge", "short": "Der geplante Wechsel der Pflanzen auf einem Beet über mehrere Jahre, sodass nicht jedes Jahr dieselbe Pflanzenfamilie am selben Platz steht.", "details": "Eine gute Fruchtfolge beugt Krankheiten und Schädlingen vor, die sich im Boden anreichern, und nutzt die Nährstoffe gleichmäßiger. Ein häufiges Schema ist der Wechsel von Starkzehrern über Mittelzehrer zu Schwachzehrern und Gründüngung.", "related": ["starkzehrer", "mittelzehrer", "schwachzehrer", "gruenduengung", "mischkultur"] },
-  { "id": "gilde", "term": "Gilde", "short": "Eine Gruppe von Pflanzen, die sich gegenseitig unterstützen und gemeinsam um ein zentrales Element gepflanzt werden, zum Beispiel um einen Obstbaum.", "details": "In einer Apfelbaum-Gilde wachsen etwa Beinwell als Mulchlieferant, Kapuzinerkresse als Bodendecker und Knoblauch als Duftpflanze unter dem Baum. Gilden sind ein Kernelement der Permakultur; ihre Wirkung beruht vor allem auf Erfahrungswissen und ist wissenschaftlich noch wenig untersucht.", "related": ["permakultur", "mischkultur", "mulch"] },
-  { "id": "gruenduengung", "term": "Gründüngung", "short": "Pflanzen, die nicht geerntet, sondern zur Verbesserung des Bodens angebaut werden, etwa Phacelia, Senf, Klee oder Lupinen.", "details": "Sie schützen den Boden vor Austrocknung und Auswaschung, lockern ihn mit ihren Wurzeln und liefern beim Verrotten Humus. Leguminosen unter ihnen reichern zusätzlich Stickstoff an. Senf und Ölrettich sind Kreuzblütler wie Kohl; vor oder nach Kohl sät man sie besser nicht, weil sie die Kohlhernie übertragen können.", "related": ["leguminosen", "humus", "fruchtfolge", "mulch"] },
-  { "id": "halbschatten", "term": "Halbschatten", "short": "Ein Standort, der am Tag etwa 3 bis 6 Stunden direkte Sonne bekommt, oder den ganzen Tag lichten, gefilterten Schatten.", "details": "Viele Salate, Kräuter wie Petersilie, Schnittlauch oder Minze, Johannisbeeren und Stachelbeeren gedeihen gut im Halbschatten. Fruchtgemüse wie Tomaten oder Paprika und mediterrane Kräuter wie Rosmarin oder Thymian brauchen dagegen volle Sonne.", "related": ["sonne", "schatten"] },
-  { "id": "hochbeet", "term": "Hochbeet", "short": "Ein Beet mit seitlicher Einfassung, meist 60 bis 90 cm hoch, das mit Schichten aus Gehölzschnitt, Laub, Kompost und Erde gefüllt wird.", "details": "Hochbeete erwärmen sich im Frühjahr schneller, sind rückenschonend und erschweren Schnecken den Zugang. Durch die Verrottung im Inneren sind sie in den ersten Jahren sehr nährstoffreich.", "related": ["huegelbeet", "starkzehrer", "kompost"] },
-  { "id": "huegelbeet", "term": "Hügelbeet", "short": "Ein aufgeschüttetes Beet mit einem Kern aus Ästen und grobem Material, darüber Laub, Kompost und Erde. Es bietet eine größere Anbaufläche und verschiedene Kleinklimata.", "details": "Meist legt man es in Nord-Süd-Richtung an, damit beide Seiten Sonne bekommen. Die Kuppe ist trockener und wärmer, der Fuß feuchter, sodass dort unterschiedliche Pflanzen passen. Wie beim Hochbeet liefert die Verrottung im Inneren über Jahre Nährstoffe.", "related": ["hochbeet", "permakultur"] },
-  { "id": "humus", "term": "Humus", "short": "Der Anteil abgestorbener und umgewandelter organischer Substanz im Boden. Humus macht den Boden dunkel, krümelig und fruchtbar.", "details": "Humus speichert Wasser und Nährstoffe und ist Nahrung für das Bodenleben. Gartenböden mit viel Humus lassen sich leicht bearbeiten; Humus wird durch Kompost, Mulch und Gründüngung aufgebaut.", "related": ["kompost", "bodenleben", "mulch", "gruenduengung"] },
-  { "id": "knoellchenbakterien", "term": "Knöllchenbakterien", "short": "Bodenbakterien, die in kleinen Knöllchen an den Wurzeln von Leguminosen leben und Stickstoff aus der Luft für die Pflanze nutzbar machen.", "details": "Die Pflanze versorgt die Bakterien mit Zucker, die Bakterien liefern Stickstoff. Lässt man die Wurzeln nach der Ernte im Boden, profitieren auch Folgekulturen davon.", "related": ["leguminosen", "stickstoff", "gruenduengung"] },
-  { "id": "kompost", "term": "Kompost", "short": "Verrottete organische Abfälle aus Garten und Küche, die von Bodenlebewesen zu nährstoffreicher, krümeliger Erde umgewandelt wurden.", "details": "Reifer Kompost riecht nach Waldboden und verbessert jede Bodenart. Er wird meist im Frühjahr dünn auf die Beete gestreut und leicht eingearbeitet.", "related": ["humus", "flaechenkompostierung", "bodenleben"] },
-  { "id": "lehmboden", "term": "Lehmboden", "short": "Ein Boden aus einer Mischung von Sand, Schluff und Ton. Er speichert Wasser und Nährstoffe gut und ist trotzdem ausreichend durchlüftet.", "details": "Lehmboden gilt als idealer Gartenboden für die meisten Gemüse und Obstgehölze. Bei der Fingerprobe lässt er sich formen, bricht aber beim dünnen Ausrollen.", "related": ["bodenart", "sandboden", "tonboden", "fingerprobe"] },
-  { "id": "leguminosen", "term": "Leguminosen", "short": "Hülsenfrüchtler wie Bohnen, Erbsen, Linsen, Klee und Lupinen. Sie gehen eine Partnerschaft mit Knöllchenbakterien ein und können so Stickstoff aus der Luft binden.", "details": "Leguminosen brauchen deshalb wenig Dünger und verbessern den Boden für die nachfolgenden Kulturen. Sie sind wichtige Gründüngungs- und Mischkulturpartner.", "related": ["knoellchenbakterien", "stickstoff", "schwachzehrer", "gruenduengung"] },
-  { "id": "mischkultur", "term": "Mischkultur", "short": "Der gemeinsame Anbau verschiedener Pflanzenarten auf einem Beet, die sich gegenseitig fördern oder zumindest nicht stören.", "details": "Gute Nachbarn nutzen unterschiedliche Bodenschichten und Nährstoffe oder halten sich Schädlinge fern; bekannt ist etwa Möhre neben Zwiebel. Viele Empfehlungen beruhen auf Erfahrungswissen und sind wissenschaftlich unterschiedlich gut belegt.", "related": ["gilde", "fruchtfolge", "nuetzlinge"] },
-  { "id": "mittelzehrer", "term": "Mittelzehrer", "short": "Pflanzen mit mittlerem Nährstoffbedarf, zum Beispiel Möhren, Rote Bete, Rettich, Spinat oder Gurken.", "details": "Sie kommen mit einer mäßigen Kompostgabe gut aus. In der Fruchtfolge folgen sie oft auf Starkzehrer.", "related": ["starkzehrer", "schwachzehrer", "fruchtfolge"] },
-  { "id": "mulch", "term": "Mulch", "short": "Eine Schicht aus organischem Material wie Rasenschnitt, Stroh, Laub oder Holzhäcksel, die den offenen Boden zwischen den Pflanzen bedeckt.", "details": "Mulch hält den Boden feucht, unterdrückt Beikräuter, schützt vor Erosion und füttert das Bodenleben. Frischen Rasenschnitt nur dünn auftragen, damit er nicht fault. In feuchten Jahren bietet dicker Mulch auch Schnecken Unterschlupf; dann lieber dünner mulchen.", "related": ["humus", "bodenleben", "flaechenkompostierung"] },
-  { "id": "mykorrhiza", "term": "Mykorrhiza", "short": "Eine Lebensgemeinschaft zwischen Pilzen und Pflanzenwurzeln. Das Pilzgeflecht erweitert die Wurzeln und versorgt die Pflanze mit Wasser und Nährstoffen, vor allem Phosphor.", "details": "Im Gegenzug erhält der Pilz Zucker von der Pflanze. Die meisten Garten- und Obstpflanzen gehen eine Mykorrhiza ein; Kohlgewächse und Gänsefußgewächse wie Spinat und Rote Bete gehören zu den Ausnahmen. Häufiges Umgraben stört das Pilzgeflecht.", "related": ["bodenleben", "humus"] },
-  { "id": "nuetzlinge", "term": "Nützlinge", "short": "Tiere, die Schädlinge fressen oder parasitieren, etwa Marienkäfer, Florfliegen, Schwebfliegen, Schlupfwespen, Ohrwürmer und Vögel.", "details": "Nützlinge werden durch blühende Begleitpflanzen, Unterschlupf wie Totholz und Steinhaufen und den Verzicht auf Spritzmittel gefördert. Viele erwachsene Nützlinge leben von Nektar und Pollen, ihre Larven von Blattläusen.", "related": ["bestaeuber", "mischkultur", "wildbienen"] },
-  { "id": "permakultur", "term": "Permakultur", "short": "Ein Gestaltungsansatz für Gärten und Landwirtschaft, der natürliche Ökosysteme zum Vorbild nimmt, um dauerhaft fruchtbare und sich weitgehend selbst erhaltende Systeme zu schaffen.", "details": "Der Begriff wurde in den 1970er-Jahren von Bill Mollison und David Holmgren geprägt. Typische Elemente sind Mischkultur, Gilden, Zonenplanung, Mulchen, geschlossene Nährstoffkreisläufe und der Fokus auf mehrjährige Pflanzen.", "related": ["gilde", "zonen", "mischkultur", "mulch"] },
-  { "id": "ph-wert", "term": "pH-Wert", "short": "Der pH-Wert gibt an, wie sauer oder basisch (kalkhaltig) ein Boden ist, auf einer Skala von 0 bis 14. Die meisten Gartenpflanzen bevorzugen leicht sauren bis neutralen Boden um pH 6 bis 7.", "details": "Heidelbeeren brauchen sauren Boden um pH 4 bis 5, Kohl verträgt eher kalkhaltigen Boden. Der pH-Wert lässt sich mit Teststreifen aus dem Gartenhandel einfach messen.", "related": ["bodenart", "humus"] },
-  { "id": "pflanzabstand", "term": "Pflanzabstand", "short": "Der empfohlene Abstand zwischen zwei Pflanzen in der Reihe und zwischen den Reihen, damit jede Pflanze genug Licht, Wasser und Nährstoffe bekommt.", "details": "Zu enge Pflanzung fördert Pilzkrankheiten und schwächt den Ertrag. Die App berechnet daraus später, wie viele Pflanzen in ein Beet passen.", "related": ["direktsaat", "mischkultur"] },
-  { "id": "pikieren", "term": "Pikieren", "short": "Das Vereinzeln von dicht ausgesäten Sämlingen in eigene Töpfe oder mit größerem Abstand, sobald sie die ersten echten Blätter haben.", "details": "Durch das Pikieren bekommen die Jungpflanzen mehr Platz und bilden kräftigere Wurzeln. Man fasst die Sämlinge dabei an den Keimblättern, nicht am empfindlichen Stängel.", "related": ["vorkultur", "abhaerten"] },
-  { "id": "sandboden", "term": "Sandboden", "short": "Ein leichter Boden mit hohem Sandanteil. Er erwärmt sich schnell und ist gut durchlüftet, speichert aber wenig Wasser und Nährstoffe.", "details": "Sandböden profitieren besonders von Kompost, Mulch und Gründüngung, die den Humusgehalt erhöhen. Bei der Fingerprobe fühlt sich Sand körnig an und lässt sich nicht formen.", "related": ["bodenart", "lehmboden", "humus", "fingerprobe"] },
-  { "id": "schatten", "term": "Schatten", "short": "Ein Standort mit weniger als 3 Stunden direkter Sonne am Tag, etwa an der Nordseite eines Hauses oder unter dichten Bäumen.", "details": "Im Schatten gedeihen vor allem Waldpflanzen wie Bärlauch und Waldmeister sowie Minze; Blattgemüse wie Salat oder Spinat bringen dort nur kleine Ernten. Für Fruchtgemüse ist er nicht geeignet.", "related": ["halbschatten", "sonne"] },
-  { "id": "schwachzehrer", "term": "Schwachzehrer", "short": "Pflanzen mit geringem Nährstoffbedarf, zum Beispiel Erbsen, Bohnen, Radieschen, Kopfsalat, Zwiebeln, Feldsalat und viele Kräuter.", "details": "Sie brauchen meist keine zusätzliche Düngung; zu viel Dünger kann bei ihnen sogar schaden. In der Fruchtfolge stehen sie häufig im dritten Jahr nach den Starkzehrern.", "related": ["starkzehrer", "mittelzehrer", "leguminosen", "fruchtfolge"] },
-  { "id": "selbstfruchtbar", "term": "Selbstfruchtbar", "short": "Eine Obstsorte ist selbstfruchtbar, wenn sie mit dem eigenen Pollen Früchte ansetzen kann und keine zweite Sorte zur Bestäubung braucht.", "details": "Viele Sauerkirschen, Pfirsiche und die meisten Johannisbeeren sind selbstfruchtbar. Auch bei selbstfruchtbaren Sorten steigt der Ertrag oft, wenn eine weitere Sorte in der Nähe blüht.", "related": ["befruchtersorte", "bestaeuber"] },
-  { "id": "sonne", "term": "Sonne (vollsonnig)", "short": "Ein Standort mit mindestens 6 Stunden direkter Sonne am Tag, meist an der Südseite von Haus oder Garten.", "details": "Fruchtgemüse wie Tomaten, Paprika, Kürbis und Mais sowie die meisten Obstbäume brauchen einen sonnigen Platz für gute Ernten. Die App schätzt die Sonnenstunden später aus dem Schattenwurf ab.", "related": ["halbschatten", "schatten"] },
-  { "id": "spaetfrost", "term": "Spätfrost", "short": "Frost im Frühjahr, nachdem die Pflanzen schon ausgetrieben haben oder blühen. Er kann Blüten und junge Triebe zerstören.", "details": "Besonders gefährdet sind früh blühende Obstarten wie Aprikose, Pfirsich und Kirsche sowie frisch gepflanztes Gemüse. Senken und Mulden, in denen sich kalte Luft sammelt, sind besonders spätfrostgefährdet.", "related": ["eisheilige", "winterhaerte"] },
-  { "id": "starkzehrer", "term": "Starkzehrer", "short": "Pflanzen mit hohem Nährstoffbedarf, vor allem an Stickstoff, zum Beispiel Tomaten, Kürbis, Zucchini, Kohl, Kartoffeln und Mais.", "details": "Sie brauchen humusreichen Boden und reichlich Kompost oder organischen Dünger. Nach Starkzehrern sollten auf dem Beet weniger anspruchsvolle Pflanzen folgen.", "related": ["mittelzehrer", "schwachzehrer", "fruchtfolge", "kompost"] },
-  { "id": "stickstoff", "term": "Stickstoff", "short": "Der wichtigste Nährstoff für das Blatt- und Triebwachstum von Pflanzen, chemisches Zeichen N.", "details": "Fehlt Stickstoff, werden ältere Blätter hellgrün bis gelb. Zu viel Stickstoff macht Pflanzen weich und anfällig für Schädlinge und kann ins Grundwasser ausgewaschen werden.", "related": ["leguminosen", "knoellchenbakterien", "starkzehrer"] },
-  { "id": "tonboden", "term": "Tonboden", "short": "Ein schwerer Boden mit hohem Tonanteil. Er speichert viel Wasser und Nährstoffe, ist aber schlecht durchlüftet, erwärmt sich langsam und wird bei Trockenheit hart.", "details": "Tonböden werden durch Kompost, Mulch und tiefwurzelnde Gründüngung lockerer. Bei der Fingerprobe ist Ton klebrig und lässt sich bleistiftdünn ausrollen.", "related": ["bodenart", "lehmboden", "fingerprobe"] },
-  { "id": "unterlage", "term": "Unterlage", "short": "Bei veredelten Obstbäumen der untere Teil mit den Wurzeln, auf den die eigentliche Sorte aufgepfropft ist. Die Unterlage bestimmt vor allem, wie groß der Baum wird.", "details": "Schwach wachsende Unterlagen ergeben kleine Bäume, die früh tragen und in kleine Gärten passen, aber oft einen Stützpfahl brauchen. Stark wachsende Unterlagen ergeben große, langlebige Hochstämme.", "related": ["befruchtersorte", "winterhaerte"] },
-  { "id": "vorkultur", "term": "Vorkultur", "short": "Das Aussäen und Heranziehen von Jungpflanzen im Haus, Gewächshaus oder Frühbeet, bevor sie ins Freiland gepflanzt werden.", "details": "So verschafft man wärmebedürftigen Pflanzen mit langer Kulturzeit wie Tomaten, Paprika oder Kohl einen Vorsprung. Vor dem Auspflanzen werden die Jungpflanzen pikiert und abgehärtet.", "related": ["direktsaat", "pikieren", "abhaerten"] },
-  { "id": "wildbienen", "term": "Wildbienen", "short": "Alle Bienenarten außer der Honigbiene. In Deutschland leben über 550 Arten, darunter auch die Hummeln; rund die Hälfte davon gilt als gefährdet.", "details": "Die meisten Wildbienen leben allein und nisten im Boden, in Pflanzenstängeln oder Totholz. Manche Arten sammeln Pollen nur an wenigen Pflanzenarten, daher hilft ein vielfältiges Angebot heimischer Blühpflanzen.", "related": ["bestaeuber", "nuetzlinge"] },
-  { "id": "winterhaerte", "term": "Winterhärte", "short": "Die Fähigkeit einer Pflanze, Frost und Winterkälte ohne Schaden zu überstehen. Die App gibt sie als tiefste verträgliche Temperatur in °C an.", "details": "In milden Lagen Süddeutschlands wie am Oberrhein sind strenge Fröste seltener als in Hochlagen wie Alb, Bayerischem Wald oder Alpenvorland. Neben der Kälte spielen Wintersonne, Nässe und Spätfrost eine Rolle.", "related": ["spaetfrost", "eisheilige"] },
-  { "id": "zonen", "term": "Zonen (Permakultur)", "short": "Die Einteilung eines Grundstücks in Bereiche nach Pflegeaufwand und Nutzungshäufigkeit, von Zone 0 (das Haus) bis Zone 5 (unberührte Natur).", "details": "Was täglich gebraucht wird, etwa Kräuter und Salat, liegt in Zone 1 nah am Haus. Obstwiese und Hecken folgen weiter außen. So spart man Wege und Arbeit.", "related": ["permakultur", "gilde"] }
+  {
+    "id": "abhaerten",
+    "term": "Abhärten",
+    "short": "Vorgezogene Jungpflanzen werden vor dem Auspflanzen über ein bis zwei Wochen schrittweise an Sonne, Wind und kühlere Temperaturen gewöhnt.",
+    "details": "Dazu stellt man sie tagsüber ins Freie, anfangs geschützt und nur wenige Stunden, und holt sie nachts wieder herein. Ohne Abhärten bekommen Pflanzen leicht Sonnenbrand auf den Blättern oder stocken im Wachstum.",
+    "related": [
+      "vorkultur",
+      "eisheilige"
+    ]
+  },
+  {
+    "id": "befruchtersorte",
+    "term": "Befruchtersorte",
+    "short": "Eine zweite, passende Sorte derselben Obstart, deren Pollen nötig ist, damit eine nicht selbstfruchtbare Sorte Früchte ansetzt.",
+    "details": "Viele Apfel-, Birnen- und Süßkirschsorten brauchen eine Befruchtersorte in der Nähe, die zur gleichen Zeit blüht. Oft genügt ein Baum in einem Nachbargarten.",
+    "related": [
+      "selbstfruchtbar",
+      "bestaeuber",
+      "unterlage"
+    ]
+  },
+  {
+    "id": "bestaeuber",
+    "term": "Bestäuber",
+    "short": "Tiere, die Pollen von Blüte zu Blüte tragen und so die Bildung von Früchten und Samen ermöglichen, vor allem Wildbienen, Hummeln, Honigbienen, Schwebfliegen und Schmetterlinge.",
+    "details": "Viele Obstarten und Fruchtgemüse wie Kürbis oder Zucchini tragen ohne Bestäuber kaum. Ein vielfältiges Blütenangebot vom Frühjahr bis in den Herbst hält Bestäuber im Garten.",
+    "related": [
+      "wildbienen",
+      "nuetzlinge",
+      "befruchtersorte"
+    ]
+  },
+  {
+    "id": "bodenart",
+    "term": "Bodenart",
+    "short": "Die Bodenart beschreibt, wie groß die Bodenteilchen sind: Sand ist grob, Schluff mittel und Ton sehr fein. Lehm ist eine Mischung aus allen dreien.",
+    "details": "Die Bodenart bestimmt, wie viel Wasser und Nährstoffe ein Boden speichert und wie gut er durchlüftet ist. Im Garten lässt sie sich mit der Fingerprobe gut abschätzen.",
+    "related": [
+      "sandboden",
+      "lehmboden",
+      "tonboden",
+      "fingerprobe"
+    ]
+  },
+  {
+    "id": "bodenfeuchte",
+    "term": "Bodenfeuchte",
+    "short": "Wie viel Wasser der Boden über das Jahr gesehen hält. Die App unterscheidet trocken, frisch und feucht.",
+    "details": "Trockene Böden geben Regen schnell ab, etwa sandige Böden oder Südhänge. Frische Böden sind meist leicht feucht, ohne nass zu sein, ideal für die meisten Gemüse. Feuchte Böden bleiben lange nass; dort wachsen nur Pflanzen gut, die Staunässe vertragen.",
+    "related": [
+      "bodenart",
+      "humus",
+      "mulch"
+    ]
+  },
+  {
+    "id": "bodenleben",
+    "term": "Bodenleben",
+    "short": "Alle Lebewesen im Boden, von Bakterien und Pilzen bis zu Regenwürmern und Asseln. Sie zersetzen organisches Material und machen Nährstoffe für Pflanzen verfügbar.",
+    "details": "Ein aktives Bodenleben lockert den Boden, baut Humus auf und hält Krankheitserreger in Schach. Es wird durch Mulch, Kompost und möglichst wenig Umgraben gefördert.",
+    "related": [
+      "humus",
+      "mulch",
+      "mykorrhiza",
+      "kompost"
+    ]
+  },
+  {
+    "id": "direktsaat",
+    "term": "Direktsaat",
+    "short": "Das Saatgut wird direkt an den endgültigen Platz im Beet gesät, ohne Vorkultur im Haus.",
+    "details": "Direktsaat eignet sich vor allem für Pflanzen, die das Umpflanzen schlecht vertragen, etwa Möhren, Radieschen, Erbsen und Bohnen. Wichtig ist eine ausreichend warme Bodentemperatur für die jeweilige Art.",
+    "related": [
+      "vorkultur",
+      "pflanzabstand"
+    ]
+  },
+  {
+    "id": "eisheilige",
+    "term": "Eisheilige",
+    "short": "Die Gedenktage Mitte Mai, in Süddeutschland meist vom 12. bis 15. Mai (Pankratius, Servatius, Bonifatius und die Kalte Sophie). Nach alter Bauernregel ist danach nicht mehr mit Nachtfrost zu rechnen.",
+    "details": "Frostempfindliche Pflanzen wie Tomaten, Gurken, Kürbis oder Bohnen setzt man deshalb meist erst nach Mitte Mai ins Freie. In Norddeutschland zählt man zusätzlich Mamertus am 11. Mai. Die Regel ist ein Erfahrungswert; in höheren Lagen Süddeutschlands wie Alb, Bayerischem Wald oder Alpenvorland kann es auch später noch frieren.",
+    "related": [
+      "spaetfrost",
+      "abhaerten"
+    ]
+  },
+  {
+    "id": "erfahrungswert",
+    "term": "Erfahrungswert",
+    "short": "Ein Wert, den keine der genannten Quellen belegt. Er beruht auf allgemeinem Gartenwissen und kann je nach Sorte und Lage abweichen.",
+    "details": "Die App nennt zu jeder Pflanze, welche Werte eine Quelle belegt. Alles andere ist als Erfahrungswert gekennzeichnet. Wo möglich, wurden Erfahrungswerte mit einer zweiten Quelle gegengeprüft; Abweichungen stehen bei den Quellen des Steckbriefs.",
+    "related": [
+      "gegenpruefung"
+    ]
+  },
+  {
+    "id": "fingerprobe",
+    "term": "Fingerprobe",
+    "short": "Eine einfache Methode, um die Bodenart zu bestimmen: Man reibt und rollt eine feuchte Bodenprobe zwischen den Fingern und achtet darauf, ob sie körnig, samtig oder klebrig ist.",
+    "details": "Sandiger Boden fühlt sich körnig an und lässt sich nicht formen. Lehmiger Boden lässt sich zu einer Rolle formen, die beim dünnen Ausrollen bricht. Toniger Boden ist klebrig, glänzt an der Schnittfläche und lässt sich bleistiftdünn ausrollen.",
+    "related": [
+      "bodenart",
+      "sandboden",
+      "lehmboden",
+      "tonboden"
+    ]
+  },
+  {
+    "id": "flaechenkompostierung",
+    "term": "Flächenkompostierung",
+    "short": "Organisches Material wie Laub, Rasenschnitt oder Ernterückstände wird direkt auf dem Beet verteilt und verrottet dort, statt auf dem Komposthaufen.",
+    "details": "Das Bodenleben arbeitet das Material nach und nach ein. Die Methode ähnelt dem Mulchen, legt den Schwerpunkt aber auf das Verrotten an Ort und Stelle.",
+    "related": [
+      "mulch",
+      "kompost",
+      "bodenleben"
+    ]
+  },
+  {
+    "id": "fruchtfolge",
+    "term": "Fruchtfolge",
+    "short": "Der geplante Wechsel der Pflanzen auf einem Beet über mehrere Jahre, sodass nicht jedes Jahr dieselbe Pflanzenfamilie am selben Platz steht.",
+    "details": "Eine gute Fruchtfolge beugt Krankheiten und Schädlingen vor, die sich im Boden anreichern, und nutzt die Nährstoffe gleichmäßiger. Ein häufiges Schema ist der Wechsel von Starkzehrern über Mittelzehrer zu Schwachzehrern und Gründüngung.",
+    "related": [
+      "starkzehrer",
+      "mittelzehrer",
+      "schwachzehrer",
+      "gruenduengung",
+      "mischkultur"
+    ]
+  },
+  {
+    "id": "gegenpruefung",
+    "term": "Gegenprüfung",
+    "short": "Vergleich eines Wertes mit einer zweiten, unabhängigen Quelle, um Fehler zu finden.",
+    "details": "In der App dient die FAO-Datenbank EcoCrop als Gegenprüfung für pH-Wert, Licht und Frostgrenze. Sie zählt nicht als Beleg, weil sie für weltweite Feldkulturen gedacht ist; Abweichungen werden aber beim Steckbrief genannt.",
+    "related": [
+      "erfahrungswert",
+      "ph-wert"
+    ]
+  },
+  {
+    "id": "gilde",
+    "term": "Gilde",
+    "short": "Eine Gruppe von Pflanzen, die sich gegenseitig unterstützen und gemeinsam um ein zentrales Element gepflanzt werden, zum Beispiel um einen Obstbaum.",
+    "details": "In einer Apfelbaum-Gilde wachsen etwa Beinwell als Mulchlieferant, Kapuzinerkresse als Bodendecker und Knoblauch als Duftpflanze unter dem Baum. Gilden sind ein Kernelement der Permakultur; ihre Wirkung beruht vor allem auf Erfahrungswissen und ist wissenschaftlich noch wenig untersucht.",
+    "related": [
+      "permakultur",
+      "mischkultur",
+      "mulch"
+    ]
+  },
+  {
+    "id": "gruenduengung",
+    "term": "Gründüngung",
+    "short": "Pflanzen, die nicht geerntet, sondern zur Verbesserung des Bodens angebaut werden, etwa Phacelia, Senf, Klee oder Lupinen.",
+    "details": "Sie schützen den Boden vor Austrocknung und Auswaschung, lockern ihn mit ihren Wurzeln und liefern beim Verrotten Humus. Leguminosen unter ihnen reichern zusätzlich Stickstoff an. Senf und Ölrettich sind Kreuzblütler wie Kohl; vor oder nach Kohl sät man sie besser nicht, weil sie die Kohlhernie übertragen können.",
+    "related": [
+      "leguminosen",
+      "humus",
+      "fruchtfolge",
+      "mulch"
+    ]
+  },
+  {
+    "id": "halbschatten",
+    "term": "Halbschatten",
+    "short": "Ein Standort, der am Tag etwa 3 bis 6 Stunden direkte Sonne bekommt, oder den ganzen Tag lichten, gefilterten Schatten.",
+    "details": "Viele Salate, Kräuter wie Petersilie, Schnittlauch oder Minze, Johannisbeeren und Stachelbeeren gedeihen gut im Halbschatten. Fruchtgemüse wie Tomaten oder Paprika und mediterrane Kräuter wie Rosmarin oder Thymian brauchen dagegen volle Sonne.",
+    "related": [
+      "sonne",
+      "schatten"
+    ]
+  },
+  {
+    "id": "hochbeet",
+    "term": "Hochbeet",
+    "short": "Ein Beet mit seitlicher Einfassung, meist 60 bis 90 cm hoch, das mit Schichten aus Gehölzschnitt, Laub, Kompost und Erde gefüllt wird.",
+    "details": "Hochbeete erwärmen sich im Frühjahr schneller, sind rückenschonend und erschweren Schnecken den Zugang. Durch die Verrottung im Inneren sind sie in den ersten Jahren sehr nährstoffreich.",
+    "related": [
+      "huegelbeet",
+      "starkzehrer",
+      "kompost"
+    ]
+  },
+  {
+    "id": "huegelbeet",
+    "term": "Hügelbeet",
+    "short": "Ein aufgeschüttetes Beet mit einem Kern aus Ästen und grobem Material, darüber Laub, Kompost und Erde. Es bietet eine größere Anbaufläche und verschiedene Kleinklimata.",
+    "details": "Meist legt man es in Nord-Süd-Richtung an, damit beide Seiten Sonne bekommen. Die Kuppe ist trockener und wärmer, der Fuß feuchter, sodass dort unterschiedliche Pflanzen passen. Wie beim Hochbeet liefert die Verrottung im Inneren über Jahre Nährstoffe.",
+    "related": [
+      "hochbeet",
+      "permakultur"
+    ]
+  },
+  {
+    "id": "humus",
+    "term": "Humus",
+    "short": "Der Anteil abgestorbener und umgewandelter organischer Substanz im Boden. Humus macht den Boden dunkel, krümelig und fruchtbar.",
+    "details": "Humus speichert Wasser und Nährstoffe und ist Nahrung für das Bodenleben. Gartenböden mit viel Humus lassen sich leicht bearbeiten; Humus wird durch Kompost, Mulch und Gründüngung aufgebaut.",
+    "related": [
+      "kompost",
+      "bodenleben",
+      "mulch",
+      "gruenduengung"
+    ]
+  },
+  {
+    "id": "knoellchenbakterien",
+    "term": "Knöllchenbakterien",
+    "short": "Bodenbakterien, die in kleinen Knöllchen an den Wurzeln von Leguminosen leben und Stickstoff aus der Luft für die Pflanze nutzbar machen.",
+    "details": "Die Pflanze versorgt die Bakterien mit Zucker, die Bakterien liefern Stickstoff. Lässt man die Wurzeln nach der Ernte im Boden, profitieren auch Folgekulturen davon.",
+    "related": [
+      "leguminosen",
+      "stickstoff",
+      "gruenduengung"
+    ]
+  },
+  {
+    "id": "kompost",
+    "term": "Kompost",
+    "short": "Verrottete organische Abfälle aus Garten und Küche, die von Bodenlebewesen zu nährstoffreicher, krümeliger Erde umgewandelt wurden.",
+    "details": "Reifer Kompost riecht nach Waldboden und verbessert jede Bodenart. Er wird meist im Frühjahr dünn auf die Beete gestreut und leicht eingearbeitet.",
+    "related": [
+      "humus",
+      "flaechenkompostierung",
+      "bodenleben"
+    ]
+  },
+  {
+    "id": "leguminosen",
+    "term": "Leguminosen",
+    "short": "Hülsenfrüchtler wie Bohnen, Erbsen, Linsen, Klee und Lupinen. Sie gehen eine Partnerschaft mit Knöllchenbakterien ein und können so Stickstoff aus der Luft binden.",
+    "details": "Leguminosen brauchen deshalb wenig Dünger und verbessern den Boden für die nachfolgenden Kulturen. Sie sind wichtige Gründüngungs- und Mischkulturpartner.",
+    "related": [
+      "knoellchenbakterien",
+      "stickstoff",
+      "schwachzehrer",
+      "gruenduengung"
+    ]
+  },
+  {
+    "id": "lehmboden",
+    "term": "Lehmboden",
+    "short": "Ein Boden aus einer Mischung von Sand, Schluff und Ton. Er speichert Wasser und Nährstoffe gut und ist trotzdem ausreichend durchlüftet.",
+    "details": "Lehmboden gilt als idealer Gartenboden für die meisten Gemüse und Obstgehölze. Bei der Fingerprobe lässt er sich formen, bricht aber beim dünnen Ausrollen.",
+    "related": [
+      "bodenart",
+      "sandboden",
+      "tonboden",
+      "fingerprobe"
+    ]
+  },
+  {
+    "id": "mischkultur",
+    "term": "Mischkultur",
+    "short": "Der gemeinsame Anbau verschiedener Pflanzenarten auf einem Beet, die sich gegenseitig fördern oder zumindest nicht stören.",
+    "details": "Gute Nachbarn nutzen unterschiedliche Bodenschichten und Nährstoffe oder halten sich Schädlinge fern; bekannt ist etwa Möhre neben Zwiebel. Viele Empfehlungen beruhen auf Erfahrungswissen und sind wissenschaftlich unterschiedlich gut belegt.",
+    "related": [
+      "gilde",
+      "fruchtfolge",
+      "nuetzlinge"
+    ]
+  },
+  {
+    "id": "mittelzehrer",
+    "term": "Mittelzehrer",
+    "short": "Pflanzen mit mittlerem Nährstoffbedarf, zum Beispiel Möhren, Rote Bete, Rettich, Spinat oder Gurken.",
+    "details": "Sie kommen mit einer mäßigen Kompostgabe gut aus. In der Fruchtfolge folgen sie oft auf Starkzehrer.",
+    "related": [
+      "starkzehrer",
+      "schwachzehrer",
+      "fruchtfolge"
+    ]
+  },
+  {
+    "id": "mulch",
+    "term": "Mulch",
+    "short": "Eine Schicht aus organischem Material wie Rasenschnitt, Stroh, Laub oder Holzhäcksel, die den offenen Boden zwischen den Pflanzen bedeckt.",
+    "details": "Mulch hält den Boden feucht, unterdrückt Beikräuter, schützt vor Erosion und füttert das Bodenleben. Frischen Rasenschnitt nur dünn auftragen, damit er nicht fault. In feuchten Jahren bietet dicker Mulch auch Schnecken Unterschlupf; dann lieber dünner mulchen.",
+    "related": [
+      "humus",
+      "bodenleben",
+      "flaechenkompostierung"
+    ]
+  },
+  {
+    "id": "mykorrhiza",
+    "term": "Mykorrhiza",
+    "short": "Eine Lebensgemeinschaft zwischen Pilzen und Pflanzenwurzeln. Das Pilzgeflecht erweitert die Wurzeln und versorgt die Pflanze mit Wasser und Nährstoffen, vor allem Phosphor.",
+    "details": "Im Gegenzug erhält der Pilz Zucker von der Pflanze. Die meisten Garten- und Obstpflanzen gehen eine Mykorrhiza ein; Kohlgewächse und Gänsefußgewächse wie Spinat und Rote Bete gehören zu den Ausnahmen. Häufiges Umgraben stört das Pilzgeflecht.",
+    "related": [
+      "bodenleben",
+      "humus"
+    ]
+  },
+  {
+    "id": "nuetzlinge",
+    "term": "Nützlinge",
+    "short": "Tiere, die Schädlinge fressen oder parasitieren, etwa Marienkäfer, Florfliegen, Schwebfliegen, Schlupfwespen, Ohrwürmer und Vögel.",
+    "details": "Nützlinge werden durch blühende Begleitpflanzen, Unterschlupf wie Totholz und Steinhaufen und den Verzicht auf Spritzmittel gefördert. Viele erwachsene Nützlinge leben von Nektar und Pollen, ihre Larven von Blattläusen.",
+    "related": [
+      "bestaeuber",
+      "mischkultur",
+      "wildbienen"
+    ]
+  },
+  {
+    "id": "permakultur",
+    "term": "Permakultur",
+    "short": "Ein Gestaltungsansatz für Gärten und Landwirtschaft, der natürliche Ökosysteme zum Vorbild nimmt, um dauerhaft fruchtbare und sich weitgehend selbst erhaltende Systeme zu schaffen.",
+    "details": "Der Begriff wurde in den 1970er-Jahren von Bill Mollison und David Holmgren geprägt. Typische Elemente sind Mischkultur, Gilden, Zonenplanung, Mulchen, geschlossene Nährstoffkreisläufe und der Fokus auf mehrjährige Pflanzen.",
+    "related": [
+      "gilde",
+      "zonen",
+      "mischkultur",
+      "mulch"
+    ]
+  },
+  {
+    "id": "pflanzabstand",
+    "term": "Pflanzabstand",
+    "short": "Der empfohlene Abstand zwischen zwei Pflanzen in der Reihe und zwischen den Reihen, damit jede Pflanze genug Licht, Wasser und Nährstoffe bekommt.",
+    "details": "Zu enge Pflanzung fördert Pilzkrankheiten und schwächt den Ertrag. Die App berechnet daraus später, wie viele Pflanzen in ein Beet passen.",
+    "related": [
+      "direktsaat",
+      "mischkultur"
+    ]
+  },
+  {
+    "id": "ph-wert",
+    "term": "pH-Wert",
+    "short": "Der pH-Wert gibt an, wie sauer oder basisch (kalkhaltig) ein Boden ist, auf einer Skala von 0 bis 14. Die meisten Gartenpflanzen bevorzugen leicht sauren bis neutralen Boden um pH 6 bis 7.",
+    "details": "Heidelbeeren brauchen sauren Boden um pH 4 bis 5, Kohl verträgt eher kalkhaltigen Boden. Der pH-Wert lässt sich mit Teststreifen aus dem Gartenhandel einfach messen.",
+    "related": [
+      "bodenart",
+      "humus"
+    ]
+  },
+  {
+    "id": "pikieren",
+    "term": "Pikieren",
+    "short": "Das Vereinzeln von dicht ausgesäten Sämlingen in eigene Töpfe oder mit größerem Abstand, sobald sie die ersten echten Blätter haben.",
+    "details": "Durch das Pikieren bekommen die Jungpflanzen mehr Platz und bilden kräftigere Wurzeln. Man fasst die Sämlinge dabei an den Keimblättern, nicht am empfindlichen Stängel.",
+    "related": [
+      "vorkultur",
+      "abhaerten"
+    ]
+  },
+  {
+    "id": "sandboden",
+    "term": "Sandboden",
+    "short": "Ein leichter Boden mit hohem Sandanteil. Er erwärmt sich schnell und ist gut durchlüftet, speichert aber wenig Wasser und Nährstoffe.",
+    "details": "Sandböden profitieren besonders von Kompost, Mulch und Gründüngung, die den Humusgehalt erhöhen. Bei der Fingerprobe fühlt sich Sand körnig an und lässt sich nicht formen.",
+    "related": [
+      "bodenart",
+      "lehmboden",
+      "humus",
+      "fingerprobe"
+    ]
+  },
+  {
+    "id": "schatten",
+    "term": "Schatten",
+    "short": "Ein Standort mit weniger als 3 Stunden direkter Sonne am Tag, etwa an der Nordseite eines Hauses oder unter dichten Bäumen.",
+    "details": "Im Schatten gedeihen vor allem Waldpflanzen wie Bärlauch und Waldmeister sowie Minze; Blattgemüse wie Salat oder Spinat bringen dort nur kleine Ernten. Für Fruchtgemüse ist er nicht geeignet.",
+    "related": [
+      "halbschatten",
+      "sonne"
+    ]
+  },
+  {
+    "id": "schwachzehrer",
+    "term": "Schwachzehrer",
+    "short": "Pflanzen mit geringem Nährstoffbedarf, zum Beispiel Erbsen, Bohnen, Radieschen, Kopfsalat, Zwiebeln, Feldsalat und viele Kräuter.",
+    "details": "Sie brauchen meist keine zusätzliche Düngung; zu viel Dünger kann bei ihnen sogar schaden. In der Fruchtfolge stehen sie häufig im dritten Jahr nach den Starkzehrern.",
+    "related": [
+      "starkzehrer",
+      "mittelzehrer",
+      "leguminosen",
+      "fruchtfolge"
+    ]
+  },
+  {
+    "id": "selbstfruchtbar",
+    "term": "Selbstfruchtbar",
+    "short": "Eine Obstsorte ist selbstfruchtbar, wenn sie mit dem eigenen Pollen Früchte ansetzen kann und keine zweite Sorte zur Bestäubung braucht.",
+    "details": "Viele Sauerkirschen, Pfirsiche und die meisten Johannisbeeren sind selbstfruchtbar. Auch bei selbstfruchtbaren Sorten steigt der Ertrag oft, wenn eine weitere Sorte in der Nähe blüht.",
+    "related": [
+      "befruchtersorte",
+      "bestaeuber"
+    ]
+  },
+  {
+    "id": "sonne",
+    "term": "Sonne (vollsonnig)",
+    "short": "Ein Standort mit mindestens 6 Stunden direkter Sonne am Tag, meist an der Südseite von Haus oder Garten.",
+    "details": "Fruchtgemüse wie Tomaten, Paprika, Kürbis und Mais sowie die meisten Obstbäume brauchen einen sonnigen Platz für gute Ernten. Die App schätzt die Sonnenstunden später aus dem Schattenwurf ab.",
+    "related": [
+      "halbschatten",
+      "schatten"
+    ]
+  },
+  {
+    "id": "spaetfrost",
+    "term": "Spätfrost",
+    "short": "Frost im Frühjahr, nachdem die Pflanzen schon ausgetrieben haben oder blühen. Er kann Blüten und junge Triebe zerstören.",
+    "details": "Besonders gefährdet sind früh blühende Obstarten wie Aprikose, Pfirsich und Kirsche sowie frisch gepflanztes Gemüse. Senken und Mulden, in denen sich kalte Luft sammelt, sind besonders spätfrostgefährdet.",
+    "related": [
+      "eisheilige",
+      "winterhaerte"
+    ]
+  },
+  {
+    "id": "starkzehrer",
+    "term": "Starkzehrer",
+    "short": "Pflanzen mit hohem Nährstoffbedarf, vor allem an Stickstoff, zum Beispiel Tomaten, Kürbis, Zucchini, Kohl, Kartoffeln und Mais.",
+    "details": "Sie brauchen humusreichen Boden und reichlich Kompost oder organischen Dünger. Nach Starkzehrern sollten auf dem Beet weniger anspruchsvolle Pflanzen folgen.",
+    "related": [
+      "mittelzehrer",
+      "schwachzehrer",
+      "fruchtfolge",
+      "kompost"
+    ]
+  },
+  {
+    "id": "stickstoff",
+    "term": "Stickstoff",
+    "short": "Der wichtigste Nährstoff für das Blatt- und Triebwachstum von Pflanzen, chemisches Zeichen N.",
+    "details": "Fehlt Stickstoff, werden ältere Blätter hellgrün bis gelb. Zu viel Stickstoff macht Pflanzen weich und anfällig für Schädlinge und kann ins Grundwasser ausgewaschen werden.",
+    "related": [
+      "leguminosen",
+      "knoellchenbakterien",
+      "starkzehrer"
+    ]
+  },
+  {
+    "id": "tonboden",
+    "term": "Tonboden",
+    "short": "Ein schwerer Boden mit hohem Tonanteil. Er speichert viel Wasser und Nährstoffe, ist aber schlecht durchlüftet, erwärmt sich langsam und wird bei Trockenheit hart.",
+    "details": "Tonböden werden durch Kompost, Mulch und tiefwurzelnde Gründüngung lockerer. Bei der Fingerprobe ist Ton klebrig und lässt sich bleistiftdünn ausrollen.",
+    "related": [
+      "bodenart",
+      "lehmboden",
+      "fingerprobe"
+    ]
+  },
+  {
+    "id": "unterlage",
+    "term": "Unterlage",
+    "short": "Bei veredelten Obstbäumen der untere Teil mit den Wurzeln, auf den die eigentliche Sorte aufgepfropft ist. Die Unterlage bestimmt vor allem, wie groß der Baum wird.",
+    "details": "Schwach wachsende Unterlagen ergeben kleine Bäume, die früh tragen und in kleine Gärten passen, aber oft einen Stützpfahl brauchen. Stark wachsende Unterlagen ergeben große, langlebige Hochstämme.",
+    "related": [
+      "befruchtersorte",
+      "winterhaerte"
+    ]
+  },
+  {
+    "id": "vorkultur",
+    "term": "Vorkultur",
+    "short": "Das Aussäen und Heranziehen von Jungpflanzen im Haus, Gewächshaus oder Frühbeet, bevor sie ins Freiland gepflanzt werden.",
+    "details": "So verschafft man wärmebedürftigen Pflanzen mit langer Kulturzeit wie Tomaten, Paprika oder Kohl einen Vorsprung. Vor dem Auspflanzen werden die Jungpflanzen pikiert und abgehärtet.",
+    "related": [
+      "direktsaat",
+      "pikieren",
+      "abhaerten"
+    ]
+  },
+  {
+    "id": "wildbienen",
+    "term": "Wildbienen",
+    "short": "Alle Bienenarten außer der Honigbiene. In Deutschland leben über 550 Arten, darunter auch die Hummeln; rund die Hälfte davon gilt als gefährdet.",
+    "details": "Die meisten Wildbienen leben allein und nisten im Boden, in Pflanzenstängeln oder Totholz. Manche Arten sammeln Pollen nur an wenigen Pflanzenarten, daher hilft ein vielfältiges Angebot heimischer Blühpflanzen.",
+    "related": [
+      "bestaeuber",
+      "nuetzlinge"
+    ]
+  },
+  {
+    "id": "winterhaerte",
+    "term": "Winterhärte",
+    "short": "Die Fähigkeit einer Pflanze, Frost und Winterkälte ohne Schaden zu überstehen. Die App gibt sie als tiefste verträgliche Temperatur in °C an.",
+    "details": "In milden Lagen Süddeutschlands wie am Oberrhein sind strenge Fröste seltener als in Hochlagen wie Alb, Bayerischem Wald oder Alpenvorland. Neben der Kälte spielen Wintersonne, Nässe und Spätfrost eine Rolle.",
+    "related": [
+      "spaetfrost",
+      "eisheilige"
+    ]
+  },
+  {
+    "id": "zonen",
+    "term": "Zonen (Permakultur)",
+    "short": "Die Einteilung eines Grundstücks in Bereiche nach Pflegeaufwand und Nutzungshäufigkeit, von Zone 0 (das Haus) bis Zone 5 (unberührte Natur).",
+    "details": "Was täglich gebraucht wird, etwa Kräuter und Salat, liegt in Zone 1 nah am Haus. Obstwiese und Hecken folgen weiter außen. So spart man Wege und Arbeit.",
+    "related": [
+      "permakultur",
+      "gilde"
+    ]
+  }
 ]

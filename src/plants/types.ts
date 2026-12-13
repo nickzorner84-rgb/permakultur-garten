@@ -49,7 +49,17 @@ export interface Source {
   accessed?: string;
   /** Felder, die diese Quelle belegt, z. B. ["spacingCm", "months"]. Felder ohne Beleg gelten als Erfahrungswert. */
   fields?: SourcedField[];
+  /**
+   * "beleg" (Standard): die Quelle belegt die Werte in `fields`.
+   * "gegenpruefung": die Werte in `fields` wurden mit dieser Quelle verglichen; sie zählt nicht als Beleg.
+   */
+  role?: SourceRole;
+  /** Nur bei Gegenprüfung: festgestellte Abweichungen, je ein Satz */
+  deviations?: string[];
 }
+
+export const SOURCE_ROLES = ['beleg', 'gegenpruefung'] as const;
+export type SourceRole = (typeof SOURCE_ROLES)[number];
 
 /** Fachliche Felder, die eine Quelle belegen kann. */
 export const SOURCED_FIELDS = [

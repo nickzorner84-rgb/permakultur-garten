@@ -1,4 +1,4 @@
-import { CATEGORIES, FEEDERS, LEVELS, LIFECYCLES, LIGHT, SOIL_TYPES, SOURCED_FIELDS, type Plant, type SourcedField } from './types';
+import { CATEGORIES, FEEDERS, LEVELS, LIFECYCLES, LIGHT, SOIL_TYPES, SOURCED_FIELDS, SOURCE_ROLES, type Plant, type Source, type SourcedField } from './types';
 
 export interface ValidationIssue {
   id: string;
@@ -86,6 +86,10 @@ export function validatePlant(raw: unknown): ValidationIssue[] {
         fail(`sources[${i}].accessed`, 'Datum im Format YYYY-MM-DD');
       if (s.fields !== undefined && !(Array.isArray(s.fields) && s.fields.every((f) => (SOURCED_FIELDS as readonly string[]).includes(f as string))))
         fail(`sources[${i}].fields`, `Liste aus: ${SOURCED_FIELDS.join(', ')}`);
+      if (s.role !== undefined && !(SOURCE_ROLES as readonly unknown[]).includes(s.role)) fail(`sources[${i}].role`, `eins von: ${SOURCE_ROLES.join(', ')}`);
+      if (s.role === 'gegenpruefung' && !Array.isArray(s.fields)) fail(`sources[${i}].fields`, 'Gegenprüfung braucht die verglichenen Felder');
+      if (s.deviations !== undefined && !(Array.isArray(s.deviations) && s.deviations.every(isStr)))
+        fail(`sources[${i}].deviations`, 'Liste aus Texten');
     });
 
   return issues;
@@ -110,7 +114,19 @@ export function isPlant(raw: unknown): raw is Plant {
 /** Fachliche Felder, die keine Quelle belegt: in der App als „Erfahrungswert“ gekennzeichnet. */
 export function unsourcedFields(p: Plant): SourcedField[] {
   // Eine Quelle ohne `fields` gilt als Beleg für alle Felder.
-  if (p.sources.some((s) => !s.fields)) return [];
-  const covered = new Set(p.sources.flatMap((s) => s.fields ?? []));
+  // Gegenprüfungen zählen nicht als Beleg.
+  const proofs = p.sources.filter(isProof);
+  if (proofs.some((s) => !s.fields)) return [];
+  const covered = new Set(proofs.flatMap((s) => s.fields ?? []));
   return SOURCED_FIELDS.filter((f) => !covered.has(f));
+}
+
+/** Quelle, die Werte belegt (keine Gegenprüfung). */
+export function isProof(s: Source): boolean {
+  return s.role !== 'gegenpruefung';
+}
+
+/** Belegende Quellen für ein Feld. */
+export function proofsFor(p: Plant, field: SourcedField): Source[] {
+  return p.sources.filter((s) => isProof(s) && (!s.fields || s.fields.includes(field)));
 }
