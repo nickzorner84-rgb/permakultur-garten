@@ -9,18 +9,35 @@ export const ROUTES: { id: RouteId; label: string }[] = [
   { id: 'glossar', label: 'Glossar' },
 ];
 
+function segments(hash: string): string[] {
+  return hash.replace(/^#\/?/, '').split('/').map(decodeURIComponent);
+}
+
 export function parseHash(hash: string): RouteId {
-  const id = hash.replace(/^#\/?/, '').split('/')[0];
+  const id = segments(hash)[0];
   return ROUTES.some((r) => r.id === id) ? (id as RouteId) : 'plan';
+}
+
+/** Zweiter Teil des Hash, z. B. "mulch" bei #/glossar/mulch */
+export function parseParam(hash: string): string | null {
+  return segments(hash)[1] || null;
+}
+
+function useHash(): string {
+  const [hash, setHash] = useState(() => window.location.hash);
+  useEffect(() => {
+    const onChange = () => setHash(window.location.hash);
+    window.addEventListener('hashchange', onChange);
+    return () => window.removeEventListener('hashchange', onChange);
+  }, []);
+  return hash;
 }
 
 /** Hash-Routing: funktioniert auf GitHub Pages und offline ohne Server-Konfiguration. */
 export function useRoute(): RouteId {
-  const [route, setRoute] = useState<RouteId>(() => parseHash(window.location.hash));
-  useEffect(() => {
-    const onChange = () => setRoute(parseHash(window.location.hash));
-    window.addEventListener('hashchange', onChange);
-    return () => window.removeEventListener('hashchange', onChange);
-  }, []);
-  return route;
+  return parseHash(useHash());
+}
+
+export function useRouteParam(): string | null {
+  return parseParam(useHash());
 }

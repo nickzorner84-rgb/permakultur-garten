@@ -3,16 +3,16 @@ import { ROUTES, useRoute, type RouteId } from './routes';
 import { PlanPage } from './pages/PlanPage';
 import { PlaceholderPage } from './pages/PlaceholderPage';
 import { StandortPage } from './pages/StandortPage';
+import { GlossaryPage } from './pages/GlossaryPage';
+import { Term } from './glossary/Term';
 
 const PAGES: Record<RouteId, () => ReactElement> = {
   plan: PlanPage,
   pflanzen: () => (
-    <PlaceholderPage title="Pflanzenlexikon" text="Gemüse, Kräuter, Beerensträucher und Obstbäume für Süddeutschland, mit Steckbrief und Quelle." />
+    <PlaceholderPage title="Pflanzenlexikon" text={<>Gemüse, Kräuter, Beerensträucher und Obstbäume für Süddeutschland, mit Steckbrief und Quelle, zum Beispiel ob eine Pflanze <Term id="starkzehrer" /> oder <Term id="schwachzehrer" /> ist.</>} />
   ),
   standort: StandortPage,
-  glossar: () => (
-    <PlaceholderPage title="Glossar" text="Jeder Fachbegriff kurz erklärt, von Mischkultur bis Starkzehrer." />
-  ),
+  glossar: GlossaryPage,
 };
 
 export function App() {

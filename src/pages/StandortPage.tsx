@@ -1,6 +1,7 @@
 import { useId, useState, type FormEvent } from 'react';
 import { LIGHT_OPTIONS, lightLabel, newBed, type Bed, type LightValue } from '../beds/model';
 import { useGardens } from '../garden/useGardens';
+import { Term } from '../glossary/Term';
 
 export function StandortPage() {
   const { active, saveGarden } = useGardens();
@@ -32,7 +33,7 @@ export function StandortPage() {
           {LIGHT_OPTIONS.map((o) => (
             <li key={o.value}>
               <span className={`light-dot light-${o.value}`} aria-hidden="true" />
-              <span><strong>{o.label}:</strong> {o.hours}. <span className="muted">{o.hint}.</span></span>
+              <span><strong><Term id={o.value}>{o.label}</Term>:</strong> {o.hours}. <span className="muted">{o.hint}.</span></span>
             </li>
           ))}
         </ul>

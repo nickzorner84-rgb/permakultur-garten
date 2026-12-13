@@ -61,6 +61,30 @@ button, input, select { font: inherit; }
 .outline-area { fill: #eef3ea; stroke: var(--green); stroke-width: 0.08; vector-effect: non-scaling-stroke; }
 .outline-grid line { stroke: #c9d6c3; stroke-width: 1; vector-effect: non-scaling-stroke; }
 
+/* Glossar-Begriffe (US-3.1) */
+.term-wrap { position: relative; display: inline; }
+.term { display: inline; padding: 0; border: 0; background: none; color: var(--green); font: inherit; text-decoration: underline dotted; text-underline-offset: 3px; cursor: help; }
+.term:hover, .term[aria-expanded='true'] { color: var(--green-dark); text-decoration-style: solid; }
+.term:focus-visible { outline: 2px solid var(--green); outline-offset: 2px; border-radius: 2px; }
+.term-pop { position: absolute; z-index: 20; left: 0; top: calc(100% + 6px); width: min(320px, 85vw); display: flex; flex-direction: column; gap: 8px; padding: 12px 14px; background: var(--surface); color: var(--ink); border: 1px solid var(--line); border-radius: 12px; box-shadow: 0 8px 24px rgba(30, 38, 32, 0.16); font-size: 14px; line-height: 1.45; text-align: left; }
+.term-pop-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; font-family: var(--font-head); font-size: 16px; }
+.term-close { width: 36px; height: 36px; margin: -8px -8px -8px 0; display: inline-flex; align-items: center; justify-content: center; border: 0; border-radius: 8px; background: none; color: var(--muted); cursor: pointer; }
+.term-close:hover { background: var(--bg); }
+.term-pop a { font-weight: 600; }
+@media (max-width: 600px) {
+  .term-pop { position: fixed; left: 12px; right: 12px; top: auto; bottom: 12px; width: auto; }
+}
+
+.glossary { margin: 0; display: flex; flex-direction: column; gap: 12px; }
+.glossary-entry { scroll-margin-top: 16px; }
+.glossary-entry:focus { outline: none; }
+.glossary-entry.is-selected { border-color: var(--green); box-shadow: 0 0 0 2px var(--green-soft); }
+.glossary-entry h2 { font-size: 20px; }
+.glossary-entry dd { margin: 0; }
+.glossary-entry p { margin: 0 0 8px; }
+.glossary-entry p:last-child { margin-bottom: 0; }
+.related { color: var(--muted); font-size: 14px; }
+
 /* Lichtwert je Beet (US-4.1) */
 .link-btn { display: inline-flex; align-items: center; text-decoration: none; margin-top: 8px; }
 .link-btn:hover { color: #fff; }
