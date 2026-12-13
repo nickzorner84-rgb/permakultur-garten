@@ -100,6 +100,22 @@ describe('Boden je Beet (US-5.1)', () => {
     expect(within(gardenCard).getByRole('button', { name: 'Fingerprobe' })).toBeInTheDocument();
     await user.selectOptions(within(gardenCard).getByLabelText('Feuchte'), 'trocken');
     expect(within(gardenCard).getByText('trocknet nach Regen schnell aus')).toBeInTheDocument();
-    expect(within(gardenCard).getAllByRole('button', { name: 'Was heißt das?' })).toHaveLength(3);
+    expect(within(gardenCard).getAllByRole('button', { name: 'Was heißt das?' })).toHaveLength(4);
+  });
+});
+
+describe('pH-Wert und Link zu Vorschlägen (US-6.1)', () => {
+  it('speichert den pH-Wert und verlinkt die passenden Pflanzen', async () => {
+    const { default: userEvent } = await import('@testing-library/user-event');
+    const { render, screen, within } = await import('@testing-library/react');
+    const { StandortPage } = await import('./StandortPage');
+    const { saveState, loadState } = await import('../garden/storage');
+    saveState({ activeId: 'g1', gardens: [{ id: 'g1', name: 'G', widthM: 5, lengthM: 5, createdAt: '2026-12-13', beds: [{ id: 'b1', name: 'Beet 1' }] }] });
+    const user = userEvent.setup();
+    render(<StandortPage />);
+    const gardenCard = screen.getByRole('heading', { name: 'Boden im ganzen Garten' }).closest('.card') as HTMLElement;
+    await user.selectOptions(within(gardenCard).getByLabelText('pH-Wert'), '6.5');
+    expect(loadState().gardens[0].soil).toEqual({ ph: 6.5 });
+    expect(screen.getByRole('link', { name: 'Passende Pflanzen für Beet 1' })).toHaveAttribute('href', '#/beet/b1');
   });
 });

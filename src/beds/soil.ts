@@ -8,9 +8,15 @@ export interface SoilInfo {
   type?: SoilType;
   moisture?: Moisture;
   humus?: Level;
+  /** pH-Wert aus einem Bodentest (US-6.1), z. B. 6.5 */
+  ph?: number;
 }
 
-export type SoilField = keyof SoilInfo;
+export type SoilField = Exclude<keyof SoilInfo, 'ph'>;
+
+/** Auswahl für den pH-Wert in halben Schritten */
+export const PH_OPTIONS = [4.5, 5, 5.5, 6, 6.5, 7, 7.5, 8];
+export const phLabel = (ph: number) => String(ph).replace('.', ',');
 
 interface Option<T extends string> {
   value: T;
@@ -61,10 +67,11 @@ export function stripEmpty(s: SoilInfo | undefined): SoilInfo {
   if (s?.type) out.type = s.type;
   if (s?.moisture) out.moisture = s.moisture;
   if (s?.humus) out.humus = s.humus;
+  if (typeof s?.ph === 'number' && Number.isFinite(s.ph)) out.ph = s.ph;
   return out;
 }
 
 export function soilSummary(s: SoilInfo): string {
-  const parts = [s.type, s.moisture && `${s.moisture}`, s.humus && `Humus ${s.humus}`].filter(Boolean);
+  const parts = [s.type, s.moisture && `${s.moisture}`, s.humus && `Humus ${s.humus}`, s.ph !== undefined && `pH ${phLabel(s.ph)}`].filter(Boolean);
   return parts.length ? parts.join(', ') : 'Boden noch nicht erfasst';
 }

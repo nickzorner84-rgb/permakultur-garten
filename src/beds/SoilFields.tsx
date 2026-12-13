@@ -1,6 +1,6 @@
 import { useId } from 'react';
 import { Term } from '../glossary/Term';
-import { SOIL_FIELDS, type SoilField, type SoilInfo } from './soil';
+import { PH_OPTIONS, SOIL_FIELDS, phLabel, type SoilField, type SoilInfo } from './soil';
 
 interface Props {
   value: SoilInfo;
@@ -46,6 +46,31 @@ export function SoilFields({ value, onChange, inherit }: Props) {
           </div>
         );
       })}
+      <PhField value={value.ph} inherited={inherit?.ph} inherit={!!inherit} onChange={(ph) => {
+        const next = { ...value };
+        if (ph === undefined) delete next.ph;
+        else next.ph = ph;
+        onChange(next);
+      }} />
+    </div>
+  );
+}
+
+function PhField({ value, inherited, inherit, onChange }: { value?: number; inherited?: number; inherit: boolean; onChange: (ph?: number) => void }) {
+  const id = useId();
+  return (
+    <div className="field">
+      <span className="field-label-row">
+        <label className="field-label" htmlFor={id}>pH-Wert</label>
+        <Term id="ph-wert">Was heißt das?</Term>
+      </span>
+      <select id={id} value={value === undefined ? '' : String(value)} onChange={(e) => onChange(e.target.value ? Number(e.target.value) : undefined)} aria-describedby={`${id}-help`}>
+        <option value="">{inherit ? `wie Garten (${inherited === undefined ? 'unbekannt' : phLabel(inherited)})` : 'unbekannt'}</option>
+        {PH_OPTIONS.map((ph) => (
+          <option key={ph} value={String(ph)}>{phLabel(ph)}</option>
+        ))}
+      </select>
+      <span id={`${id}-help`} className="field-help">Aus einem Bodentest, z. B. Teststreifen aus dem Gartenhandel.</span>
     </div>
   );
 }

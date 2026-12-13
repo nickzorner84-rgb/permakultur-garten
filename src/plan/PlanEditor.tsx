@@ -329,6 +329,7 @@ function BedPanel({ bed, others, gw, gl, onChange, onDelete, onClose }: PanelPro
         {num('x', 'Abstand von West in m')}
         {num('y', 'Abstand von Nord in m')}
       </div>
+      <a className="btn link-btn" href={`#/beet/${encodeURIComponent(bed.id)}`}>Passende Pflanzen</a>
       {confirmDelete ? (
         <div className="confirm" role="alertdialog" aria-label="Beet löschen?">
           <p>„{bed.name}“ wirklich löschen? Licht- und Bodenangaben gehen dabei verloren.</p>
