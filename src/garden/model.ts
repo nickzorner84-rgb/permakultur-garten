@@ -1,3 +1,5 @@
+import type { Bed } from '../beds/model';
+
 export interface Garden {
   id: string;
   name: string;
@@ -8,6 +10,8 @@ export interface Garden {
   /** Postleitzahl, optional */
   plz?: string;
   createdAt: string;
+  /** Beete des Gartens; Lage und Größe folgen mit US-1.3 */
+  beds?: Bed[];
 }
 
 export interface GardenInput {
@@ -82,6 +86,7 @@ export function toGarden(input: GardenInput, existing?: Garden): Garden {
     widthM: parseMeters(input.widthM),
     lengthM: parseMeters(input.lengthM),
     ...(plz ? { plz } : {}),
+    ...(existing?.beds ? { beds: existing.beds } : {}),
   };
 }
 

@@ -60,3 +60,27 @@ button, input, select { font: inherit; }
 .outline { width: 100%; max-height: 60vh; display: block; }
 .outline-area { fill: #eef3ea; stroke: var(--green); stroke-width: 0.08; vector-effect: non-scaling-stroke; }
 .outline-grid line { stroke: #c9d6c3; stroke-width: 1; vector-effect: non-scaling-stroke; }
+
+/* Lichtwert je Beet (US-4.1) */
+.link-btn { display: inline-flex; align-items: center; text-decoration: none; margin-top: 8px; }
+.link-btn:hover { color: #fff; }
+.light-legend h2 { font-size: 18px; }
+.light-legend ul { list-style: none; margin: 0 0 8px; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.light-legend li { display: flex; gap: 10px; align-items: baseline; }
+.light-dot { flex: none; width: 14px; height: 14px; border-radius: 50%; border: 1px solid #b9b7a8; display: inline-block; }
+.light-sonne { background: #f2c84b; }
+.light-halbschatten { background: linear-gradient(90deg, #f2c84b 50%, #93a08f 50%); }
+.light-schatten { background: #6f7d6b; }
+.bed-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; }
+.bed-light { border: 0; margin: 0; padding: 0; min-width: 0; }
+.bed-light legend { padding: 0; margin-bottom: 10px; }
+.bed-name { font-family: var(--font-head); font-weight: 700; font-size: 18px; }
+.seg { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 8px; }
+.seg-item { position: relative; display: flex; align-items: center; gap: 10px; min-height: 56px; padding: 8px 12px; border: 1px solid #c9c7ba; border-radius: 10px; cursor: pointer; background: #fafaf6; }
+.seg-item input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.seg-item:has(input:focus-visible) { outline: 2px solid var(--green); outline-offset: 2px; }
+.seg-item.is-on { border-color: var(--green); background: var(--green-soft); }
+.seg-label { display: block; font-weight: 600; }
+.seg-sub { display: block; font-size: 12px; color: var(--muted); line-height: 1.3; }
+.add-bed { display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-end; }
+.add-bed .field { flex: 1 1 240px; }

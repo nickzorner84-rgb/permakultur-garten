@@ -27,9 +27,10 @@ export function GardenForm({ garden, onSave, onCancel }: Props) {
     const err = errors[key];
     const descId = `${id}-${key}-desc`;
     return (
-      <label className="field">
-        <span className="field-label">{label}</span>
+      <div className="field">
+        <label className="field-label" htmlFor={`${id}-${key}`}>{label}</label>
         <input
+          id={`${id}-${key}`}
           value={input[key]}
           onChange={set(key)}
           aria-invalid={err ? true : undefined}
@@ -41,7 +42,7 @@ export function GardenForm({ garden, onSave, onCancel }: Props) {
         ) : help ? (
           <span id={descId} className="field-help">{help}</span>
         ) : null}
-      </label>
+      </div>
     );
   };
 
