@@ -1,0 +1,27 @@
+/** Lichtwert eines Beets (US-4.1). Gleiche Werte wie im Pflanzenformat. */
+export type LightValue = 'sonne' | 'halbschatten' | 'schatten';
+
+export interface Bed {
+  id: string;
+  name: string;
+  /** von Hand gewählter Lichtwert; fehlt, solange noch nichts gewählt ist */
+  light?: LightValue;
+}
+
+export const LIGHT_OPTIONS: { value: LightValue; label: string; hours: string; hint: string }[] = [
+  { value: 'sonne', label: 'Sonne', hours: 'mindestens 6 Stunden direkte Sonne', hint: 'z. B. Tomate, Kürbis, Paprika, Obstbäume' },
+  { value: 'halbschatten', label: 'Halbschatten', hours: '3 bis 6 Stunden direkte Sonne', hint: 'z. B. Salat, Johannisbeere, viele Kräuter' },
+  { value: 'schatten', label: 'Schatten', hours: 'weniger als 3 Stunden direkte Sonne', hint: 'z. B. Bärlauch, Waldmeister, manche Salate' },
+];
+
+export function lightLabel(v?: LightValue): string {
+  return LIGHT_OPTIONS.find((o) => o.value === v)?.label ?? 'noch nicht festgelegt';
+}
+
+export function newBed(name: string): Bed {
+  const id =
+    typeof crypto !== 'undefined' && 'randomUUID' in crypto
+      ? crypto.randomUUID()
+      : `b-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 8)}`;
+  return { id, name: name.trim() };
+}
