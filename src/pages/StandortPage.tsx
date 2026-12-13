@@ -2,6 +2,8 @@ import { useId, useState, type FormEvent } from 'react';
 import { LIGHT_OPTIONS, lightLabel, newBed, type Bed, type LightValue } from '../beds/model';
 import { useGardens } from '../garden/useGardens';
 import { Term } from '../glossary/Term';
+import { SoilFields } from '../beds/SoilFields';
+import { effectiveSoil, soilSummary, stripEmpty, type SoilInfo } from '../beds/soil';
 
 export function StandortPage() {
   const { active, saveGarden } = useGardens();
@@ -19,12 +21,15 @@ export function StandortPage() {
   const beds = active.beds ?? [];
   const setBeds = (next: Bed[]) => saveGarden({ ...active, beds: next });
   const setLight = (id: string, light: LightValue) => setBeds(beds.map((b) => (b.id === id ? { ...b, light } : b)));
+  const setBedSoil = (id: string, soil: SoilInfo) =>
+    setBeds(beds.map((b) => (b.id === id ? { ...b, soil: stripEmpty(soil) } : b)));
+  const gardenSoil = active.soil ?? {};
 
   return (
     <section className="stack">
       <div>
         <h1>Standort</h1>
-        <p className="muted">{active.name} · Lichtwert je Beet von Hand festlegen. Die Pflanzenvorschläge richten sich danach.</p>
+        <p className="muted">{active.name} · Licht und Boden je Beet festhalten. Die Pflanzenvorschläge richten sich danach.</p>
       </div>
 
       <div className="card light-legend" aria-label="Was bedeuten die Lichtwerte?">
@@ -40,6 +45,12 @@ export function StandortPage() {
         <p className="muted small">Zähle die Stunden an einem sonnigen Tag zwischen April und September. Später schätzt die App das aus dem Schattenwurf.</p>
       </div>
 
+      <div className="card">
+        <h2>Boden im ganzen Garten</h2>
+        <p className="muted small">Gilt als Vorgabe für alle Beete. Weicht ein Beet ab, änderst du es unten beim Beet.</p>
+        <SoilFields value={gardenSoil} onChange={(soil) => saveGarden({ ...active, soil: stripEmpty(soil) })} />
+      </div>
+
       {beds.length === 0 ? (
         <p className="muted">Noch keine Beete. Lege unten dein erstes Beet an.</p>
       ) : (
@@ -47,6 +58,7 @@ export function StandortPage() {
           {beds.map((b) => (
             <li key={b.id} className="card">
               <BedLight bed={b} onChange={(l) => setLight(b.id, l)} />
+              <BedSoil bed={b} gardenSoil={gardenSoil} onChange={(soil) => setBedSoil(b.id, soil)} />
             </li>
           ))}
         </ul>
@@ -78,6 +90,22 @@ function BedLight({ bed, onChange }: { bed: Bed; onChange: (l: LightValue) => vo
         ))}
       </div>
     </fieldset>
+  );
+}
+
+function BedSoil({ bed, gardenSoil, onChange }: { bed: Bed; gardenSoil: SoilInfo; onChange: (s: SoilInfo) => void }) {
+  const own = stripEmpty(bed.soil);
+  const differs = Object.keys(own).length > 0;
+  return (
+    <div className="bed-soil">
+      <h3>
+        Boden <span className="muted">· {soilSummary(effectiveSoil(gardenSoil, own))}{differs ? '' : ' (wie Garten)'}</span>
+      </h3>
+      <SoilFields value={own} inherit={gardenSoil} onChange={onChange} />
+      {differs && (
+        <button type="button" className="btn small-btn" onClick={() => onChange({})}>Auf Gartenwerte zurücksetzen</button>
+      )}
+    </div>
   );
 }
 

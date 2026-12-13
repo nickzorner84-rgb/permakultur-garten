@@ -1,4 +1,5 @@
 import type { Bed } from '../beds/model';
+import type { SoilInfo } from '../beds/soil';
 
 export interface Garden {
   id: string;
@@ -12,6 +13,8 @@ export interface Garden {
   createdAt: string;
   /** Beete des Gartens; Lage und Größe folgen mit US-1.3 */
   beds?: Bed[];
+  /** Bodenwerte als Vorgabe für alle Beete (US-5.1) */
+  soil?: SoilInfo;
 }
 
 export interface GardenInput {
@@ -87,6 +90,7 @@ export function toGarden(input: GardenInput, existing?: Garden): Garden {
     lengthM: parseMeters(input.lengthM),
     ...(plz ? { plz } : {}),
     ...(existing?.beds ? { beds: existing.beds } : {}),
+    ...(existing?.soil ? { soil: existing.soil } : {}),
   };
 }
 

@@ -1,11 +1,15 @@
 /** Lichtwert eines Beets (US-4.1). Gleiche Werte wie im Pflanzenformat. */
 export type LightValue = 'sonne' | 'halbschatten' | 'schatten';
 
+import type { SoilInfo } from './soil';
+
 export interface Bed {
   id: string;
   name: string;
   /** von Hand gewählter Lichtwert; fehlt, solange noch nichts gewählt ist */
   light?: LightValue;
+  /** Bodenangaben, die vom Gartenwert abweichen (US-5.1) */
+  soil?: SoilInfo;
 }
 
 export const LIGHT_OPTIONS: { value: LightValue; label: string; hours: string; hint: string }[] = [
