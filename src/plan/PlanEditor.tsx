@@ -1,6 +1,8 @@
 import { useEffect, useId, useRef, useState, type KeyboardEvent, type PointerEvent, type ReactElement } from 'react';
 import { nextBedName, newBed, type Bed } from '../beds/model';
 import { GRID, clampRect, findFreeSpot, fmtM, moveRect, rectFromPoints, resizeRect, snap, type Point, type Rect } from '../beds/geometry';
+import { layoutPlantings } from '../beds/planting';
+import { PLANTS } from '../plants/data';
 
 interface Props {
   gardenW: number;
@@ -329,7 +331,8 @@ function BedPanel({ bed, others, gw, gl, onChange, onDelete, onClose }: PanelPro
         {num('x', 'Abstand von West in m')}
         {num('y', 'Abstand von Nord in m')}
       </div>
-      <a className="btn link-btn" href={`#/beet/${encodeURIComponent(bed.id)}`}>Passende Pflanzen</a>
+      <PlantingSummary bed={bed} />
+      <a className="btn link-btn" href={`#/beet/${encodeURIComponent(bed.id)}`}>{bed.plantings?.length ? 'Bepflanzung ändern' : 'Passende Pflanzen'}</a>
       {confirmDelete ? (
         <div className="confirm" role="alertdialog" aria-label="Beet löschen?">
           <p>„{bed.name}“ wirklich löschen? Licht- und Bodenangaben gehen dabei verloren.</p>
@@ -391,5 +394,15 @@ function NumField({ id, label, value, min, onCommit }: NumFieldProps) {
         onKeyDown={(e) => e.key === 'Enter' && (e.target as HTMLInputElement).blur()}
       />
     </div>
+  );
+}
+
+function PlantingSummary({ bed }: { bed: Bed }) {
+  const layout = layoutPlantings(bed, PLANTS);
+  if (!layout || layout.length === 0) return null;
+  return (
+    <p className="small">
+      <strong>Im Beet:</strong> {layout.map((l) => `${l.plant.nameDe} (${l.count})`).join(', ')}
+    </p>
   );
 }
