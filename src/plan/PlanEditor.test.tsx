@@ -75,6 +75,32 @@ describe('Beete einzeichnen (US-1.3)', () => {
     expect(screen.getByRole('button', { name: /Kräuterspirale, 2 × 1 m/ })).toBeInTheDocument();
   });
 
+  it('lässt Maße per Tastatur leeren und neu eintippen, auch mit Komma', async () => {
+    const user = userEvent.setup();
+    render(<PlanPage />);
+    await user.click(screen.getByRole('button', { name: 'Beet hinzufügen' }));
+    const w = screen.getByLabelText('Breite in m');
+    await user.clear(w);
+    expect(w).toHaveValue('');
+    await user.type(w, '3,5');
+    expect(w).toHaveValue('3,5');
+    expect(beds()[0].rect?.w).toBe(3.5);
+    await user.tab();
+    expect(w).toHaveValue('3,5');
+  });
+
+  it('behält den neuen Namen, wenn man danach auf den Plan tippt', async () => {
+    const user = userEvent.setup();
+    render(<PlanPage />);
+    await user.click(screen.getByRole('button', { name: 'Beet hinzufügen' }));
+    const name = screen.getByLabelText('Name', { selector: '.bed-panel input' });
+    await user.clear(name);
+    await user.type(name, 'Salat');
+    fireEvent.pointerDown(screen.getByRole('group', { name: /Gartenplan/ }));
+    expect(screen.queryByRole('complementary')).toBeNull();
+    expect(beds()[0].name).toBe('Salat');
+  });
+
   it('löscht ein Beet erst nach Rückfrage', async () => {
     const user = userEvent.setup();
     render(<PlanPage />);

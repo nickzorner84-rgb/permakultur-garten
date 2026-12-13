@@ -278,22 +278,13 @@ function BedPanel({ bed, others, gw, gl, onChange, onDelete, onClose }: PanelPro
   };
 
   const num = (key: keyof Rect, label: string) => (
-    <div className="field">
-      <label className="field-label" htmlFor={`${id}-${key}`}>{label}</label>
-      <input
-        id={`${id}-${key}`}
-        type="number"
-        inputMode="decimal"
-        step={GRID}
-        min={key === 'w' || key === 'h' ? GRID : 0}
-        value={r[key]}
-        onChange={(e) => {
-          const v = Number(e.target.value.replace(',', '.'));
-          if (!Number.isFinite(v)) return;
-          onChange({ rect: clampRect({ ...r, [key]: snap(v) }, gw, gl) });
-        }}
-      />
-    </div>
+    <NumField
+      id={`${id}-${key}`}
+      label={label}
+      value={r[key]}
+      min={key === 'w' || key === 'h' ? GRID : 0}
+      onCommit={(v) => onChange({ rect: clampRect({ ...r, [key]: snap(v) }, gw, gl) })}
+    />
   );
 
   return (
@@ -314,7 +305,15 @@ function BedPanel({ bed, others, gw, gl, onChange, onDelete, onClose }: PanelPro
         <input
           id={`${id}-name`}
           value={name}
-          onChange={(e) => setName(e.target.value)}
+          onChange={(e) => {
+            setName(e.target.value);
+            // gleich speichern, wenn gültig: das Feld verschwindet beim Tippen auf den Plan ohne Blur
+            const n = e.target.value.trim();
+            if (n && !others.some((b) => b.name.toLowerCase() === n.toLowerCase())) {
+              setNameError(null);
+              if (n !== bed.name) onChange({ name: n });
+            }
+          }}
           onBlur={saveName}
           onKeyDown={(e) => e.key === 'Enter' && saveName()}
           aria-invalid={nameError ? true : undefined}
@@ -342,5 +341,54 @@ function BedPanel({ bed, others, gw, gl, onChange, onDelete, onClose }: PanelPro
         <button type="button" className="btn" onClick={() => setConfirmDelete(true)}>Beet löschen</button>
       )}
     </aside>
+  );
+}
+
+interface NumFieldProps {
+  id: string;
+  label: string;
+  value: number;
+  min: number;
+  onCommit: (v: number) => void;
+}
+
+/**
+ * Zahlenfeld in Metern mit eigenem Eingabetext: Leeren und Neutippen
+ * (auch mit Komma) springt nicht sofort auf den Mindestwert.
+ */
+function NumField({ id, label, value, min, onCommit }: NumFieldProps) {
+  const [text, setText] = useState(fmtM(value));
+  const [focused, setFocused] = useState(false);
+
+  useEffect(() => {
+    if (!focused) setText(fmtM(value));
+  }, [value, focused]);
+
+  const parse = (t: string) => {
+    const v = Number(t.trim().replace(',', '.'));
+    return t.trim() !== '' && Number.isFinite(v) ? v : null;
+  };
+
+  return (
+    <div className="field">
+      <label className="field-label" htmlFor={id}>{label}</label>
+      <input
+        id={id}
+        type="text"
+        inputMode="decimal"
+        value={text}
+        onFocus={() => setFocused(true)}
+        onChange={(e) => {
+          setText(e.target.value);
+          const v = parse(e.target.value);
+          if (v !== null && v >= min) onCommit(v);
+        }}
+        onBlur={() => {
+          setFocused(false);
+          setText(fmtM(value));
+        }}
+        onKeyDown={(e) => e.key === 'Enter' && (e.target as HTMLInputElement).blur()}
+      />
+    </div>
   );
 }
