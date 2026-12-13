@@ -74,3 +74,14 @@ describe('Begriff antippen', () => {
     expect(screen.getByRole('heading', { level: 2, name: 'Gilde' }).closest('.glossary-entry')).toHaveClass('is-selected');
   });
 });
+
+describe('Robustheit', () => {
+  it('stürzt bei kaputter Adresse nicht ab', async () => {
+    render(<App />);
+    await act(async () => {
+      window.location.hash = '#/glossar/%E0';
+      window.dispatchEvent(new HashChangeEvent('hashchange'));
+    });
+    expect(screen.getByRole('heading', { level: 1, name: 'Glossar' })).toBeInTheDocument();
+  });
+});
