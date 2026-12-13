@@ -65,3 +65,41 @@ describe('Lichtwert je Beet (US-4.1)', () => {
     expect(screen.getByRole('link', { name: 'Garten anlegen' })).toHaveAttribute('href', '#/plan');
   });
 });
+
+describe('Boden je Beet (US-5.1)', () => {
+  it('Gartenwert gilt für alle Beete und lässt sich je Beet ändern', async () => {
+    const user = userEvent.setup();
+    const { unmount } = render(<StandortPage />);
+    await addBed(user, 'Beet A');
+    await addBed(user, 'Beet B');
+
+    const gardenCard = screen.getByRole('heading', { name: 'Boden im ganzen Garten' }).closest('.card') as HTMLElement;
+    await user.selectOptions(within(gardenCard).getByLabelText('Bodenart'), 'lehmig');
+    await user.selectOptions(within(gardenCard).getByLabelText('Humusgehalt'), 'mittel');
+
+    const bedA = () => screen.getByRole('group', { name: /Beet A/ }).closest('li') as HTMLElement;
+    const bedB = () => screen.getByRole('group', { name: /Beet B/ }).closest('li') as HTMLElement;
+    expect(within(bedA()).getByRole('heading', { level: 3 })).toHaveTextContent('lehmig, Humus mittel (wie Garten)');
+    expect(within(bedA()).getByLabelText('Bodenart')).toHaveDisplayValue('wie Garten (lehmig)');
+
+    await user.selectOptions(within(bedB()).getByLabelText('Bodenart'), 'sandig');
+    expect(within(bedB()).getByRole('heading', { level: 3 })).toHaveTextContent('sandig, Humus mittel');
+    expect(within(bedA()).getByRole('heading', { level: 3 })).toHaveTextContent('lehmig');
+
+    unmount();
+    render(<StandortPage />);
+    expect(within(bedB()).getByLabelText('Bodenart')).toHaveDisplayValue('sandig');
+    await user.click(within(bedB()).getByRole('button', { name: 'Auf Gartenwerte zurücksetzen' }));
+    expect(within(bedB()).getByRole('heading', { level: 3 })).toHaveTextContent('lehmig, Humus mittel (wie Garten)');
+  });
+
+  it('erklärt die Auswahl kurz und verlinkt ins Glossar', async () => {
+    const user = userEvent.setup();
+    render(<StandortPage />);
+    const gardenCard = screen.getByRole('heading', { name: 'Boden im ganzen Garten' }).closest('.card') as HTMLElement;
+    expect(within(gardenCard).getByRole('button', { name: 'Fingerprobe' })).toBeInTheDocument();
+    await user.selectOptions(within(gardenCard).getByLabelText('Feuchte'), 'trocken');
+    expect(within(gardenCard).getByText('trocknet nach Regen schnell aus')).toBeInTheDocument();
+    expect(within(gardenCard).getAllByRole('button', { name: 'Was heißt das?' })).toHaveLength(3);
+  });
+});
