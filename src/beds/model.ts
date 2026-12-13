@@ -2,6 +2,7 @@
 export type LightValue = 'sonne' | 'halbschatten' | 'schatten';
 
 import type { SoilInfo } from './soil';
+import type { Rect } from './geometry';
 
 export interface Bed {
   id: string;
@@ -10,6 +11,8 @@ export interface Bed {
   light?: LightValue;
   /** Bodenangaben, die vom Gartenwert abweichen (US-5.1) */
   soil?: SoilInfo;
+  /** Lage und Größe auf dem Plan in m (US-1.3); fehlt, solange das Beet nicht eingezeichnet ist */
+  rect?: Rect;
 }
 
 export const LIGHT_OPTIONS: { value: LightValue; label: string; hours: string; hint: string }[] = [
@@ -22,10 +25,18 @@ export function lightLabel(v?: LightValue): string {
   return LIGHT_OPTIONS.find((o) => o.value === v)?.label ?? 'noch nicht festgelegt';
 }
 
-export function newBed(name: string): Bed {
+export function newBed(name: string, rect?: Rect): Bed {
   const id =
     typeof crypto !== 'undefined' && 'randomUUID' in crypto
       ? crypto.randomUUID()
       : `b-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 8)}`;
-  return { id, name: name.trim() };
+  return { id, name: name.trim(), ...(rect ? { rect } : {}) };
+}
+
+/** Nächster freier Standardname „Beet N“. */
+export function nextBedName(beds: Bed[]): string {
+  const used = new Set(beds.map((b) => b.name.toLowerCase()));
+  let n = beds.length + 1;
+  while (used.has(`beet ${n}`)) n++;
+  return `Beet ${n}`;
 }
