@@ -44,6 +44,10 @@ export function PlanPage() {
         gardenL={active.lengthM}
         beds={active.beds ?? []}
         onChange={(beds) => saveGarden({ ...active, beds })}
+        features={active.features ?? []}
+        onFeaturesChange={(features) => saveGarden({ ...active, features })}
+        northDeg={active.northDeg ?? 0}
+        onNorthChange={(northDeg) => saveGarden({ ...active, northDeg })}
       />
     </section>
   );
