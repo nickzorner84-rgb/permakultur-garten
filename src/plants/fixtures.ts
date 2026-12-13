@@ -1,0 +1,68 @@
+import type { Plant } from './types';
+
+/**
+ * TESTDATEN – nur für automatische Tests, nicht in der App.
+ * Die Werte sind plausible Beispiele, aber nicht fachlich geprüft;
+ * geprüfte Einträge mit echten Quellen kommen mit US-2.2.
+ */
+export const TEST_PLANTS: Plant[] = [
+  {
+    id: 'test-tomate',
+    nameDe: 'Tomate',
+    synonyms: ['Paradeiser'],
+    nameBotanical: 'Solanum lycopersicum',
+    family: 'Solanaceae',
+    category: 'gemuese',
+    lifecycle: 'einjaehrig',
+    light: ['sonne'],
+    soil: { types: ['lehmig', 'sandig'], humus: 'hoch' },
+    ph: { min: 6, max: 7 },
+    water: 'hoch',
+    feeder: 'starkzehrer',
+    hardinessC: 5,
+    heightCm: { min: 80, max: 200 },
+    widthCm: { min: 40, max: 60 },
+    spacingCm: { inRow: 50, betweenRows: 80 },
+    months: { sowIndoor: [3, 4], plant: [5, 6], harvest: [7, 8, 9, 10] },
+    sources: [{ title: 'Testquelle (Platzhalter)' }],
+  },
+  {
+    id: 'test-rote-johannisbeere',
+    nameDe: 'Rote Johannisbeere',
+    nameBotanical: 'Ribes rubrum',
+    family: 'Grossulariaceae',
+    category: 'beerenstrauch',
+    lifecycle: 'mehrjaehrig',
+    light: ['sonne', 'halbschatten'],
+    soil: { types: ['lehmig'], humus: 'mittel' },
+    ph: { min: 5.5, max: 7 },
+    water: 'mittel',
+    feeder: 'mittelzehrer',
+    hardinessC: -25,
+    heightCm: { min: 100, max: 150 },
+    widthCm: { min: 100, max: 150 },
+    spacingCm: { inRow: 150 },
+    months: { plant: [10, 11, 3], harvest: [6, 7] },
+    sources: [{ title: 'Testquelle (Platzhalter)', url: 'https://example.org', accessed: '2026-12-13' }],
+  },
+  {
+    id: 'test-phacelia',
+    nameDe: 'Phacelia',
+    synonyms: ['Bienenfreund', 'Büschelschön'],
+    nameBotanical: 'Phacelia tanacetifolia',
+    family: 'Boraginaceae',
+    category: 'gruenduengung',
+    lifecycle: 'einjaehrig',
+    light: ['sonne', 'halbschatten'],
+    soil: { types: ['sandig', 'lehmig', 'tonig'], humus: 'gering' },
+    ph: { min: 5.5, max: 7.5 },
+    water: 'gering',
+    feeder: 'schwachzehrer',
+    hardinessC: -5,
+    heightCm: { min: 60, max: 90 },
+    widthCm: { min: 20, max: 40 },
+    spacingCm: { inRow: 5, betweenRows: 20 },
+    months: { sowOutdoor: [4, 5, 6, 7, 8], harvest: [6, 7, 8, 9, 10] },
+    sources: [{ title: 'Testquelle (Platzhalter)' }],
+  },
+];
