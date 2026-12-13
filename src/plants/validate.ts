@@ -1,4 +1,4 @@
-import { CATEGORIES, FEEDERS, LEVELS, LIFECYCLES, LIGHT, SOIL_TYPES, type Plant } from './types';
+import { CATEGORIES, FEEDERS, LEVELS, LIFECYCLES, LIGHT, SOIL_TYPES, SOURCED_FIELDS, type Plant, type SourcedField } from './types';
 
 export interface ValidationIssue {
   id: string;
@@ -84,6 +84,8 @@ export function validatePlant(raw: unknown): ValidationIssue[] {
       if (s.url !== undefined && !(isStr(s.url) && /^https?:\/\//.test(s.url))) fail(`sources[${i}].url`, 'muss mit http(s):// beginnen');
       if (s.accessed !== undefined && !(isStr(s.accessed) && /^\d{4}-\d{2}-\d{2}$/.test(s.accessed)))
         fail(`sources[${i}].accessed`, 'Datum im Format YYYY-MM-DD');
+      if (s.fields !== undefined && !(Array.isArray(s.fields) && s.fields.every((f) => (SOURCED_FIELDS as readonly string[]).includes(f as string))))
+        fail(`sources[${i}].fields`, `Liste aus: ${SOURCED_FIELDS.join(', ')}`);
     });
 
   return issues;
@@ -103,4 +105,12 @@ export function validatePlants(list: unknown): ValidationIssue[] {
 
 export function isPlant(raw: unknown): raw is Plant {
   return validatePlant(raw).length === 0;
+}
+
+/** Fachliche Felder, die keine Quelle belegt: in der App als „Erfahrungswert“ gekennzeichnet. */
+export function unsourcedFields(p: Plant): SourcedField[] {
+  // Eine Quelle ohne `fields` gilt als Beleg für alle Felder.
+  if (p.sources.some((s) => !s.fields)) return [];
+  const covered = new Set(p.sources.flatMap((s) => s.fields ?? []));
+  return SOURCED_FIELDS.filter((f) => !covered.has(f));
 }

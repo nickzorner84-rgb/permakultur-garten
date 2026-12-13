@@ -1,1 +1,2197 @@
-[]
+[
+  {
+    "id": "tomate",
+    "nameDe": "Tomate",
+    "synonyms": [
+      "Paradeiser"
+    ],
+    "nameBotanical": "Solanum lycopersicum",
+    "family": "Solanaceae",
+    "category": "gemuese",
+    "lifecycle": "einjaehrig",
+    "light": [
+      "sonne"
+    ],
+    "soil": {
+      "types": [
+        "lehmig",
+        "sandig"
+      ],
+      "humus": "hoch"
+    },
+    "ph": {
+      "min": 6,
+      "max": 7
+    },
+    "water": "hoch",
+    "feeder": "starkzehrer",
+    "hardinessC": 2,
+    "heightCm": {
+      "min": 80,
+      "max": 200
+    },
+    "widthCm": {
+      "min": 40,
+      "max": 70
+    },
+    "spacingCm": {
+      "inRow": 60,
+      "betweenRows": 60
+    },
+    "months": {
+      "sowIndoor": [
+        3,
+        4
+      ],
+      "plant": [
+        5,
+        6
+      ],
+      "harvest": [
+        8,
+        9,
+        10
+      ]
+    },
+    "sources": [
+      {
+        "title": "Tabelle Aussaat- und Pflanzzeiten (aus: Von Apfel bis Zucchini – Das Jahr im Garten, J. Planer)",
+        "publisher": "aid infodienst / Bundeszentrum für Ernährung (BZfE)",
+        "url": "https://www.bzfe.de/fileadmin/resources/Bildung/Tabelle_Aussaat_und_Pflanzzeiten.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "spacingCm",
+          "months"
+        ]
+      },
+      {
+        "title": "Merkblatt 2202: Hinweise zur praktischen Handhabung der Düngung im Gemüsegarten",
+        "publisher": "Bayerische Landesanstalt für Weinbau und Gartenbau (LWG), Bayerische Gartenakademie, 2020",
+        "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/infoschrift_duengung_leicht_gemacht.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "feeder"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "paprika",
+    "nameDe": "Paprika",
+    "nameBotanical": "Capsicum annuum",
+    "family": "Solanaceae",
+    "category": "gemuese",
+    "lifecycle": "einjaehrig",
+    "light": [
+      "sonne"
+    ],
+    "soil": {
+      "types": [
+        "lehmig",
+        "sandig"
+      ],
+      "humus": "hoch"
+    },
+    "ph": {
+      "min": 6,
+      "max": 7
+    },
+    "water": "mittel",
+    "feeder": "starkzehrer",
+    "hardinessC": 2,
+    "heightCm": {
+      "min": 40,
+      "max": 80
+    },
+    "widthCm": {
+      "min": 30,
+      "max": 50
+    },
+    "spacingCm": {
+      "inRow": 40,
+      "betweenRows": 40
+    },
+    "months": {
+      "sowIndoor": [
+        3,
+        4
+      ],
+      "plant": [
+        5,
+        6
+      ],
+      "harvest": [
+        7,
+        8,
+        9
+      ]
+    },
+    "sources": [
+      {
+        "title": "Tabelle Aussaat- und Pflanzzeiten (aus: Von Apfel bis Zucchini – Das Jahr im Garten, J. Planer)",
+        "publisher": "aid infodienst / Bundeszentrum für Ernährung (BZfE)",
+        "url": "https://www.bzfe.de/fileadmin/resources/Bildung/Tabelle_Aussaat_und_Pflanzzeiten.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "spacingCm",
+          "months"
+        ]
+      }
+    ],
+    "note": "Ernte laut Quelle ab Ende Juli; September als Erfahrungswert ergänzt."
+  },
+  {
+    "id": "zucchini",
+    "nameDe": "Zucchini",
+    "nameBotanical": "Cucurbita pepo",
+    "family": "Cucurbitaceae",
+    "category": "gemuese",
+    "lifecycle": "einjaehrig",
+    "light": [
+      "sonne"
+    ],
+    "soil": {
+      "types": [
+        "lehmig",
+        "sandig"
+      ],
+      "humus": "hoch"
+    },
+    "ph": {
+      "min": 6,
+      "max": 7.5
+    },
+    "water": "hoch",
+    "feeder": "starkzehrer",
+    "hardinessC": 2,
+    "heightCm": {
+      "min": 50,
+      "max": 80
+    },
+    "widthCm": {
+      "min": 100,
+      "max": 150
+    },
+    "spacingCm": {
+      "inRow": 140,
+      "betweenRows": 140
+    },
+    "months": {
+      "sowIndoor": [
+        4
+      ],
+      "sowOutdoor": [
+        5,
+        6
+      ],
+      "plant": [
+        5,
+        6
+      ],
+      "harvest": [
+        7,
+        8,
+        9
+      ]
+    },
+    "sources": [
+      {
+        "title": "Tabelle Aussaat- und Pflanzzeiten (aus: Von Apfel bis Zucchini – Das Jahr im Garten, J. Planer)",
+        "publisher": "aid infodienst / Bundeszentrum für Ernährung (BZfE)",
+        "url": "https://www.bzfe.de/fileadmin/resources/Bildung/Tabelle_Aussaat_und_Pflanzzeiten.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "spacingCm",
+          "months"
+        ]
+      }
+    ],
+    "note": "Quelle: 2 m² je Pflanze; daraus 140 × 140 cm. Ernte laut Quelle ab Anfang Juli."
+  },
+  {
+    "id": "gurke",
+    "nameDe": "Gurke",
+    "synonyms": [
+      "Salatgurke"
+    ],
+    "nameBotanical": "Cucumis sativus",
+    "family": "Cucurbitaceae",
+    "category": "gemuese",
+    "lifecycle": "einjaehrig",
+    "light": [
+      "sonne"
+    ],
+    "soil": {
+      "types": [
+        "lehmig",
+        "sandig"
+      ],
+      "humus": "hoch"
+    },
+    "ph": {
+      "min": 6,
+      "max": 7
+    },
+    "water": "hoch",
+    "feeder": "mittelzehrer",
+    "hardinessC": 2,
+    "heightCm": {
+      "min": 30,
+      "max": 200
+    },
+    "widthCm": {
+      "min": 40,
+      "max": 60
+    },
+    "spacingCm": {
+      "inRow": 40,
+      "betweenRows": 150
+    },
+    "months": {
+      "sowOutdoor": [
+        5,
+        6
+      ],
+      "harvest": [
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    "sources": [
+      {
+        "title": "Tabelle Aussaat- und Pflanzzeiten (aus: Von Apfel bis Zucchini – Das Jahr im Garten, J. Planer)",
+        "publisher": "aid infodienst / Bundeszentrum für Ernährung (BZfE)",
+        "url": "https://www.bzfe.de/fileadmin/resources/Bildung/Tabelle_Aussaat_und_Pflanzzeiten.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "spacingCm",
+          "months"
+        ]
+      },
+      {
+        "title": "Merkblatt 2202: Hinweise zur praktischen Handhabung der Düngung im Gemüsegarten",
+        "publisher": "Bayerische Landesanstalt für Weinbau und Gartenbau (LWG), Bayerische Gartenakademie, 2020",
+        "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/infoschrift_duengung_leicht_gemacht.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "feeder"
+        ]
+      }
+    ],
+    "note": "Freilandgurke. Die LWG ordnet sie beim Stickstoffbedarf in die mittlere Gruppe ein; oft wird sie auch als Starkzehrer geführt."
+  },
+  {
+    "id": "kuerbis",
+    "nameDe": "Kürbis",
+    "nameBotanical": "Cucurbita maxima",
+    "family": "Cucurbitaceae",
+    "category": "gemuese",
+    "lifecycle": "einjaehrig",
+    "light": [
+      "sonne"
+    ],
+    "soil": {
+      "types": [
+        "lehmig",
+        "sandig"
+      ],
+      "humus": "hoch"
+    },
+    "ph": {
+      "min": 6,
+      "max": 7.5
+    },
+    "water": "hoch",
+    "feeder": "starkzehrer",
+    "hardinessC": 2,
+    "heightCm": {
+      "min": 30,
+      "max": 60
+    },
+    "widthCm": {
+      "min": 150,
+      "max": 400
+    },
+    "spacingCm": {
+      "inRow": 150,
+      "betweenRows": 150
+    },
+    "months": {
+      "sowIndoor": [
+        4,
+        5
+      ],
+      "sowOutdoor": [
+        5,
+        6
+      ],
+      "plant": [
+        5,
+        6
+      ],
+      "harvest": [
+        8,
+        9,
+        10
+      ]
+    },
+    "sources": [
+      {
+        "title": "Tabelle Aussaat- und Pflanzzeiten (aus: Von Apfel bis Zucchini – Das Jahr im Garten, J. Planer)",
+        "publisher": "aid infodienst / Bundeszentrum für Ernährung (BZfE)",
+        "url": "https://www.bzfe.de/fileadmin/resources/Bildung/Tabelle_Aussaat_und_Pflanzzeiten.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "spacingCm",
+          "months"
+        ]
+      }
+    ],
+    "note": "Ernte laut Quelle ab Ende August."
+  },
+  {
+    "id": "buschbohne",
+    "nameDe": "Buschbohne",
+    "nameBotanical": "Phaseolus vulgaris var. nanus",
+    "family": "Fabaceae",
+    "category": "gemuese",
+    "lifecycle": "einjaehrig",
+    "light": [
+      "sonne"
+    ],
+    "soil": {
+      "types": [
+        "lehmig",
+        "sandig"
+      ],
+      "humus": "mittel"
+    },
+    "ph": {
+      "min": 6,
+      "max": 7.5
+    },
+    "water": "mittel",
+    "feeder": "schwachzehrer",
+    "hardinessC": 2,
+    "heightCm": {
+      "min": 30,
+      "max": 50
+    },
+    "widthCm": {
+      "min": 20,
+      "max": 30
+    },
+    "spacingCm": {
+      "inRow": 7,
+      "betweenRows": 45
+    },
+    "months": {
+      "sowOutdoor": [
+        5,
+        6,
+        7
+      ],
+      "harvest": [
+        7,
+        8,
+        9
+      ]
+    },
+    "sources": [
+      {
+        "title": "Tabelle Aussaat- und Pflanzzeiten (aus: Von Apfel bis Zucchini – Das Jahr im Garten, J. Planer)",
+        "publisher": "aid infodienst / Bundeszentrum für Ernährung (BZfE)",
+        "url": "https://www.bzfe.de/fileadmin/resources/Bildung/Tabelle_Aussaat_und_Pflanzzeiten.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "spacingCm",
+          "months"
+        ]
+      },
+      {
+        "title": "Merkblatt 2202: Hinweise zur praktischen Handhabung der Düngung im Gemüsegarten",
+        "publisher": "Bayerische Landesanstalt für Weinbau und Gartenbau (LWG), Bayerische Gartenakademie, 2020",
+        "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/infoschrift_duengung_leicht_gemacht.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "feeder"
+        ]
+      }
+    ],
+    "note": "Ernte laut Quelle 2–3 Monate nach der Saat."
+  },
+  {
+    "id": "stangenbohne",
+    "nameDe": "Stangenbohne",
+    "nameBotanical": "Phaseolus vulgaris var. vulgaris",
+    "family": "Fabaceae",
+    "category": "gemuese",
+    "lifecycle": "einjaehrig",
+    "light": [
+      "sonne"
+    ],
+    "soil": {
+      "types": [
+        "lehmig",
+        "sandig"
+      ],
+      "humus": "mittel"
+    },
+    "ph": {
+      "min": 6,
+      "max": 7.5
+    },
+    "water": "mittel",
+    "feeder": "schwachzehrer",
+    "hardinessC": 2,
+    "heightCm": {
+      "min": 200,
+      "max": 300
+    },
+    "widthCm": {
+      "min": 30,
+      "max": 50
+    },
+    "spacingCm": {
+      "inRow": 80,
+      "betweenRows": 80
+    },
+    "months": {
+      "sowOutdoor": [
+        5,
+        6,
+        7
+      ],
+      "harvest": [
+        8,
+        9,
+        10
+      ]
+    },
+    "sources": [
+      {
+        "title": "Tabelle Aussaat- und Pflanzzeiten (aus: Von Apfel bis Zucchini – Das Jahr im Garten, J. Planer)",
+        "publisher": "aid infodienst / Bundeszentrum für Ernährung (BZfE)",
+        "url": "https://www.bzfe.de/fileadmin/resources/Bildung/Tabelle_Aussaat_und_Pflanzzeiten.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "spacingCm",
+          "months"
+        ]
+      },
+      {
+        "title": "Merkblatt 2202: Hinweise zur praktischen Handhabung der Düngung im Gemüsegarten",
+        "publisher": "Bayerische Landesanstalt für Weinbau und Gartenbau (LWG), Bayerische Gartenakademie, 2020",
+        "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/infoschrift_duengung_leicht_gemacht.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "feeder"
+        ]
+      }
+    ],
+    "note": "Laut Quelle 6–8 Pflanzen je Stange, Stangen 80 × 80 cm. Ernte 3–5 Monate nach der Saat."
+  },
+  {
+    "id": "zuckererbse",
+    "nameDe": "Zuckererbse",
+    "synonyms": [
+      "Kefe"
+    ],
+    "nameBotanical": "Pisum sativum var. saccharatum",
+    "family": "Fabaceae",
+    "category": "gemuese",
+    "lifecycle": "einjaehrig",
+    "light": [
+      "sonne",
+      "halbschatten"
+    ],
+    "soil": {
+      "types": [
+        "lehmig"
+      ],
+      "humus": "mittel"
+    },
+    "ph": {
+      "min": 6,
+      "max": 7.5
+    },
+    "water": "mittel",
+    "feeder": "schwachzehrer",
+    "hardinessC": -3,
+    "heightCm": {
+      "min": 60,
+      "max": 150
+    },
+    "widthCm": {
+      "min": 20,
+      "max": 30
+    },
+    "spacingCm": {
+      "inRow": 4,
+      "betweenRows": 40
+    },
+    "months": {
+      "sowOutdoor": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "harvest": [
+        6,
+        7,
+        8
+      ]
+    },
+    "sources": [
+      {
+        "title": "Tabelle Aussaat- und Pflanzzeiten (aus: Von Apfel bis Zucchini – Das Jahr im Garten, J. Planer)",
+        "publisher": "aid infodienst / Bundeszentrum für Ernährung (BZfE)",
+        "url": "https://www.bzfe.de/fileadmin/resources/Bildung/Tabelle_Aussaat_und_Pflanzzeiten.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "spacingCm",
+          "months"
+        ]
+      },
+      {
+        "title": "Merkblatt 2202: Hinweise zur praktischen Handhabung der Düngung im Gemüsegarten",
+        "publisher": "Bayerische Landesanstalt für Weinbau und Gartenbau (LWG), Bayerische Gartenakademie, 2020",
+        "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/infoschrift_duengung_leicht_gemacht.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "feeder"
+        ]
+      }
+    ],
+    "note": "Ernte laut Quelle 2–3 Monate nach der Saat."
+  },
+  {
+    "id": "moehre",
+    "nameDe": "Möhre",
+    "synonyms": [
+      "Karotte",
+      "Gelbe Rübe"
+    ],
+    "nameBotanical": "Daucus carota subsp. sativus",
+    "family": "Apiaceae",
+    "category": "gemuese",
+    "lifecycle": "zweijaehrig",
+    "light": [
+      "sonne"
+    ],
+    "soil": {
+      "types": [
+        "sandig",
+        "lehmig"
+      ],
+      "humus": "mittel"
+    },
+    "ph": {
+      "min": 6,
+      "max": 7.5
+    },
+    "water": "mittel",
+    "feeder": "mittelzehrer",
+    "hardinessC": -3,
+    "heightCm": {
+      "min": 20,
+      "max": 40
+    },
+    "widthCm": {
+      "min": 10,
+      "max": 20
+    },
+    "spacingCm": {
+      "inRow": 4,
+      "betweenRows": 25
+    },
+    "months": {
+      "sowOutdoor": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "harvest": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    "sources": [
+      {
+        "title": "Tabelle Aussaat- und Pflanzzeiten (aus: Von Apfel bis Zucchini – Das Jahr im Garten, J. Planer)",
+        "publisher": "aid infodienst / Bundeszentrum für Ernährung (BZfE)",
+        "url": "https://www.bzfe.de/fileadmin/resources/Bildung/Tabelle_Aussaat_und_Pflanzzeiten.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "spacingCm",
+          "months"
+        ]
+      },
+      {
+        "title": "Merkblatt 2202: Hinweise zur praktischen Handhabung der Düngung im Gemüsegarten",
+        "publisher": "Bayerische Landesanstalt für Weinbau und Gartenbau (LWG), Bayerische Gartenakademie, 2020",
+        "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/infoschrift_duengung_leicht_gemacht.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "feeder"
+        ]
+      }
+    ],
+    "note": "Frühe Sorten 25 × 4 cm, späte 25 × 7 cm. Im Garten einjährig angebaut."
+  },
+  {
+    "id": "radieschen",
+    "nameDe": "Radieschen",
+    "synonyms": [
+      "Radies"
+    ],
+    "nameBotanical": "Raphanus sativus var. sativus",
+    "family": "Brassicaceae",
+    "category": "gemuese",
+    "lifecycle": "einjaehrig",
+    "light": [
+      "sonne",
+      "halbschatten"
+    ],
+    "soil": {
+      "types": [
+        "sandig",
+        "lehmig"
+      ],
+      "humus": "mittel"
+    },
+    "ph": {
+      "min": 6,
+      "max": 7.5
+    },
+    "water": "mittel",
+    "feeder": "schwachzehrer",
+    "hardinessC": -2,
+    "heightCm": {
+      "min": 10,
+      "max": 20
+    },
+    "widthCm": {
+      "min": 5,
+      "max": 10
+    },
+    "spacingCm": {
+      "inRow": 5,
+      "betweenRows": 10
+    },
+    "months": {
+      "sowOutdoor": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "harvest": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    "sources": [
+      {
+        "title": "Tabelle Aussaat- und Pflanzzeiten (aus: Von Apfel bis Zucchini – Das Jahr im Garten, J. Planer)",
+        "publisher": "aid infodienst / Bundeszentrum für Ernährung (BZfE)",
+        "url": "https://www.bzfe.de/fileadmin/resources/Bildung/Tabelle_Aussaat_und_Pflanzzeiten.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "spacingCm",
+          "months"
+        ]
+      },
+      {
+        "title": "Merkblatt 2202: Hinweise zur praktischen Handhabung der Düngung im Gemüsegarten",
+        "publisher": "Bayerische Landesanstalt für Weinbau und Gartenbau (LWG), Bayerische Gartenakademie, 2020",
+        "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/infoschrift_duengung_leicht_gemacht.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "feeder"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rettich",
+    "nameDe": "Rettich",
+    "nameBotanical": "Raphanus sativus var. niger",
+    "family": "Brassicaceae",
+    "category": "gemuese",
+    "lifecycle": "einjaehrig",
+    "light": [
+      "sonne",
+      "halbschatten"
+    ],
+    "soil": {
+      "types": [
+        "lehmig"
+      ],
+      "humus": "mittel"
+    },
+    "ph": {
+      "min": 6,
+      "max": 7.5
+    },
+    "water": "mittel",
+    "feeder": "mittelzehrer",
+    "hardinessC": -3,
+    "heightCm": {
+      "min": 20,
+      "max": 40
+    },
+    "widthCm": {
+      "min": 15,
+      "max": 25
+    },
+    "spacingCm": {
+      "inRow": 15,
+      "betweenRows": 20
+    },
+    "months": {
+      "sowOutdoor": [
+        3,
+        4
+      ],
+      "harvest": [
+        5,
+        6
+      ]
+    },
+    "sources": [
+      {
+        "title": "Gemüse und Kräuter – Täglich frisch genießen",
+        "publisher": "Bayerische Landesanstalt für Weinbau und Gartenbau (LWG), 2020",
+        "url": "https://lwg.bayern.de/mam/cms06/landespflege/dateien/merkblatt_gemuese_in.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "spacingCm",
+          "months"
+        ]
+      },
+      {
+        "title": "Merkblatt 2202: Hinweise zur praktischen Handhabung der Düngung im Gemüsegarten",
+        "publisher": "Bayerische Landesanstalt für Weinbau und Gartenbau (LWG), Bayerische Gartenakademie, 2020",
+        "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/infoschrift_duengung_leicht_gemacht.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "feeder"
+        ]
+      }
+    ],
+    "note": "Werte für Frühjahrsanbau; Sommer- und Winterrettich werden später gesät."
+  },
+  {
+    "id": "rote-bete",
+    "nameDe": "Rote Bete",
+    "synonyms": [
+      "Rote Rübe",
+      "Rande"
+    ],
+    "nameBotanical": "Beta vulgaris subsp. vulgaris (Conditiva-Gruppe)",
+    "family": "Amaranthaceae",
+    "category": "gemuese",
+    "lifecycle": "zweijaehrig",
+    "light": [
+      "sonne",
+      "halbschatten"
+    ],
+    "soil": {
+      "types": [
+        "lehmig",
+        "sandig"
+      ],
+      "humus": "mittel"
+    },
+    "ph": {
+      "min": 6,
+      "max": 7.5
+    },
+    "water": "mittel",
+    "feeder": "mittelzehrer",
+    "hardinessC": -2,
+    "heightCm": {
+      "min": 20,
+      "max": 40
+    },
+    "widthCm": {
+      "min": 10,
+      "max": 20
+    },
+    "spacingCm": {
+      "inRow": 10,
+      "betweenRows": 30
+    },
+    "months": {
+      "sowOutdoor": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "harvest": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    "sources": [
+      {
+        "title": "Tabelle Aussaat- und Pflanzzeiten (aus: Von Apfel bis Zucchini – Das Jahr im Garten, J. Planer)",
+        "publisher": "aid infodienst / Bundeszentrum für Ernährung (BZfE)",
+        "url": "https://www.bzfe.de/fileadmin/resources/Bildung/Tabelle_Aussaat_und_Pflanzzeiten.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "spacingCm",
+          "months"
+        ]
+      },
+      {
+        "title": "Merkblatt 2202: Hinweise zur praktischen Handhabung der Düngung im Gemüsegarten",
+        "publisher": "Bayerische Landesanstalt für Weinbau und Gartenbau (LWG), Bayerische Gartenakademie, 2020",
+        "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/infoschrift_duengung_leicht_gemacht.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "feeder"
+        ]
+      }
+    ],
+    "note": "Im Garten einjährig angebaut."
+  },
+  {
+    "id": "kopfsalat",
+    "nameDe": "Kopfsalat",
+    "nameBotanical": "Lactuca sativa var. capitata",
+    "family": "Asteraceae",
+    "category": "gemuese",
+    "lifecycle": "einjaehrig",
+    "light": [
+      "sonne",
+      "halbschatten"
+    ],
+    "soil": {
+      "types": [
+        "lehmig"
+      ],
+      "humus": "hoch"
+    },
+    "ph": {
+      "min": 6,
+      "max": 7.5
+    },
+    "water": "mittel",
+    "feeder": "schwachzehrer",
+    "hardinessC": -2,
+    "heightCm": {
+      "min": 15,
+      "max": 30
+    },
+    "widthCm": {
+      "min": 25,
+      "max": 30
+    },
+    "spacingCm": {
+      "inRow": 25,
+      "betweenRows": 30
+    },
+    "months": {
+      "sowIndoor": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "sowOutdoor": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "plant": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "harvest": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    "sources": [
+      {
+        "title": "Tabelle Aussaat- und Pflanzzeiten (aus: Von Apfel bis Zucchini – Das Jahr im Garten, J. Planer)",
+        "publisher": "aid infodienst / Bundeszentrum für Ernährung (BZfE)",
+        "url": "https://www.bzfe.de/fileadmin/resources/Bildung/Tabelle_Aussaat_und_Pflanzzeiten.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "spacingCm",
+          "months"
+        ]
+      },
+      {
+        "title": "Merkblatt 2202: Hinweise zur praktischen Handhabung der Düngung im Gemüsegarten",
+        "publisher": "Bayerische Landesanstalt für Weinbau und Gartenbau (LWG), Bayerische Gartenakademie, 2020",
+        "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/infoschrift_duengung_leicht_gemacht.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "feeder"
+        ]
+      }
+    ],
+    "note": "Ernte laut Quelle 1,5–2 Monate nach der Pflanzung."
+  },
+  {
+    "id": "feldsalat",
+    "nameDe": "Feldsalat",
+    "synonyms": [
+      "Rapunzel",
+      "Nüsslisalat"
+    ],
+    "nameBotanical": "Valerianella locusta",
+    "family": "Caprifoliaceae",
+    "category": "gemuese",
+    "lifecycle": "einjaehrig",
+    "light": [
+      "sonne",
+      "halbschatten"
+    ],
+    "soil": {
+      "types": [
+        "sandig",
+        "lehmig",
+        "tonig"
+      ],
+      "humus": "mittel"
+    },
+    "ph": {
+      "min": 6,
+      "max": 7.5
+    },
+    "water": "mittel",
+    "feeder": "schwachzehrer",
+    "hardinessC": -15,
+    "heightCm": {
+      "min": 5,
+      "max": 15
+    },
+    "widthCm": {
+      "min": 5,
+      "max": 10
+    },
+    "spacingCm": {
+      "inRow": 2,
+      "betweenRows": 15
+    },
+    "months": {
+      "sowOutdoor": [
+        7,
+        8,
+        9
+      ],
+      "harvest": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ]
+    },
+    "sources": [
+      {
+        "title": "Tabelle Aussaat- und Pflanzzeiten (aus: Von Apfel bis Zucchini – Das Jahr im Garten, J. Planer)",
+        "publisher": "aid infodienst / Bundeszentrum für Ernährung (BZfE)",
+        "url": "https://www.bzfe.de/fileadmin/resources/Bildung/Tabelle_Aussaat_und_Pflanzzeiten.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "spacingCm",
+          "months"
+        ]
+      },
+      {
+        "title": "Merkblatt 2202: Hinweise zur praktischen Handhabung der Düngung im Gemüsegarten",
+        "publisher": "Bayerische Landesanstalt für Weinbau und Gartenbau (LWG), Bayerische Gartenakademie, 2020",
+        "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/infoschrift_duengung_leicht_gemacht.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "feeder"
+        ]
+      }
+    ],
+    "note": "Ernte laut Quelle ab Anfang November; Ernte über den Winter als Erfahrungswert."
+  },
+  {
+    "id": "spinat",
+    "nameDe": "Spinat",
+    "nameBotanical": "Spinacia oleracea",
+    "family": "Amaranthaceae",
+    "category": "gemuese",
+    "lifecycle": "einjaehrig",
+    "light": [
+      "sonne",
+      "halbschatten"
+    ],
+    "soil": {
+      "types": [
+        "lehmig"
+      ],
+      "humus": "hoch"
+    },
+    "ph": {
+      "min": 6.5,
+      "max": 7.5
+    },
+    "water": "mittel",
+    "feeder": "mittelzehrer",
+    "hardinessC": -12,
+    "heightCm": {
+      "min": 15,
+      "max": 30
+    },
+    "widthCm": {
+      "min": 10,
+      "max": 20
+    },
+    "spacingCm": {
+      "inRow": 10,
+      "betweenRows": 15
+    },
+    "months": {
+      "sowOutdoor": [
+        3,
+        4,
+        8,
+        9
+      ],
+      "harvest": [
+        5,
+        6,
+        9,
+        10
+      ]
+    },
+    "sources": [
+      {
+        "title": "Tabelle Aussaat- und Pflanzzeiten (aus: Von Apfel bis Zucchini – Das Jahr im Garten, J. Planer)",
+        "publisher": "aid infodienst / Bundeszentrum für Ernährung (BZfE)",
+        "url": "https://www.bzfe.de/fileadmin/resources/Bildung/Tabelle_Aussaat_und_Pflanzzeiten.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "spacingCm",
+          "months"
+        ]
+      },
+      {
+        "title": "Merkblatt 2202: Hinweise zur praktischen Handhabung der Düngung im Gemüsegarten",
+        "publisher": "Bayerische Landesanstalt für Weinbau und Gartenbau (LWG), Bayerische Gartenakademie, 2020",
+        "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/infoschrift_duengung_leicht_gemacht.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "feeder"
+        ]
+      }
+    ],
+    "note": "Frühjahrs- und Herbstanbau."
+  },
+  {
+    "id": "mangold",
+    "nameDe": "Mangold",
+    "synonyms": [
+      "Stielmangold"
+    ],
+    "nameBotanical": "Beta vulgaris subsp. vulgaris (Cicla-Gruppe)",
+    "family": "Amaranthaceae",
+    "category": "gemuese",
+    "lifecycle": "zweijaehrig",
+    "light": [
+      "sonne",
+      "halbschatten"
+    ],
+    "soil": {
+      "types": [
+        "lehmig"
+      ],
+      "humus": "hoch"
+    },
+    "ph": {
+      "min": 6,
+      "max": 7.5
+    },
+    "water": "mittel",
+    "feeder": "mittelzehrer",
+    "hardinessC": -8,
+    "heightCm": {
+      "min": 30,
+      "max": 60
+    },
+    "widthCm": {
+      "min": 30,
+      "max": 40
+    },
+    "spacingCm": {
+      "inRow": 30,
+      "betweenRows": 40
+    },
+    "months": {
+      "sowOutdoor": [
+        4,
+        5
+      ],
+      "harvest": [
+        7,
+        8
+      ]
+    },
+    "sources": [
+      {
+        "title": "Tabelle Aussaat- und Pflanzzeiten (aus: Von Apfel bis Zucchini – Das Jahr im Garten, J. Planer)",
+        "publisher": "aid infodienst / Bundeszentrum für Ernährung (BZfE)",
+        "url": "https://www.bzfe.de/fileadmin/resources/Bildung/Tabelle_Aussaat_und_Pflanzzeiten.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "spacingCm",
+          "months"
+        ]
+      }
+    ],
+    "note": "Laut Quelle Ernte Juli–August; Blätter lassen sich oft bis zum Frost ernten."
+  },
+  {
+    "id": "kohlrabi",
+    "nameDe": "Kohlrabi",
+    "nameBotanical": "Brassica oleracea var. gongylodes",
+    "family": "Brassicaceae",
+    "category": "gemuese",
+    "lifecycle": "einjaehrig",
+    "light": [
+      "sonne",
+      "halbschatten"
+    ],
+    "soil": {
+      "types": [
+        "lehmig"
+      ],
+      "humus": "hoch"
+    },
+    "ph": {
+      "min": 6.5,
+      "max": 7.5
+    },
+    "water": "mittel",
+    "feeder": "mittelzehrer",
+    "hardinessC": -3,
+    "heightCm": {
+      "min": 20,
+      "max": 40
+    },
+    "widthCm": {
+      "min": 25,
+      "max": 30
+    },
+    "spacingCm": {
+      "inRow": 25,
+      "betweenRows": 30
+    },
+    "months": {
+      "sowIndoor": [
+        3
+      ],
+      "sowOutdoor": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "plant": [
+        4,
+        5,
+        6
+      ],
+      "harvest": [
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    "sources": [
+      {
+        "title": "Tabelle Aussaat- und Pflanzzeiten (aus: Von Apfel bis Zucchini – Das Jahr im Garten, J. Planer)",
+        "publisher": "aid infodienst / Bundeszentrum für Ernährung (BZfE)",
+        "url": "https://www.bzfe.de/fileadmin/resources/Bildung/Tabelle_Aussaat_und_Pflanzzeiten.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "spacingCm",
+          "months"
+        ]
+      }
+    ],
+    "note": "Die LWG ordnet Kohlrabi je nach Tabelle mittel oder hoch ein; hier mittel als Erfahrungswert."
+  },
+  {
+    "id": "weisskohl",
+    "nameDe": "Weißkohl",
+    "synonyms": [
+      "Kraut",
+      "Weißkraut"
+    ],
+    "nameBotanical": "Brassica oleracea convar. capitata var. alba",
+    "family": "Brassicaceae",
+    "category": "gemuese",
+    "lifecycle": "zweijaehrig",
+    "light": [
+      "sonne"
+    ],
+    "soil": {
+      "types": [
+        "lehmig",
+        "tonig"
+      ],
+      "humus": "hoch"
+    },
+    "ph": {
+      "min": 6.5,
+      "max": 7.5
+    },
+    "water": "hoch",
+    "feeder": "starkzehrer",
+    "hardinessC": -6,
+    "heightCm": {
+      "min": 30,
+      "max": 50
+    },
+    "widthCm": {
+      "min": 50,
+      "max": 70
+    },
+    "spacingCm": {
+      "inRow": 50,
+      "betweenRows": 50
+    },
+    "months": {
+      "sowIndoor": [
+        1,
+        2
+      ],
+      "plant": [
+        4,
+        5
+      ],
+      "harvest": [
+        7,
+        8
+      ]
+    },
+    "sources": [
+      {
+        "title": "Tabelle Aussaat- und Pflanzzeiten (aus: Von Apfel bis Zucchini – Das Jahr im Garten, J. Planer)",
+        "publisher": "aid infodienst / Bundeszentrum für Ernährung (BZfE)",
+        "url": "https://www.bzfe.de/fileadmin/resources/Bildung/Tabelle_Aussaat_und_Pflanzzeiten.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "spacingCm",
+          "months"
+        ]
+      },
+      {
+        "title": "Merkblatt 2202: Hinweise zur praktischen Handhabung der Düngung im Gemüsegarten",
+        "publisher": "Bayerische Landesanstalt für Weinbau und Gartenbau (LWG), Bayerische Gartenakademie, 2020",
+        "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/infoschrift_duengung_leicht_gemacht.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "feeder"
+        ]
+      }
+    ],
+    "note": "Werte für frühen Weißkohl; Herbst- und Lagerkohl stehen später."
+  },
+  {
+    "id": "brokkoli",
+    "nameDe": "Brokkoli",
+    "nameBotanical": "Brassica oleracea var. italica",
+    "family": "Brassicaceae",
+    "category": "gemuese",
+    "lifecycle": "einjaehrig",
+    "light": [
+      "sonne"
+    ],
+    "soil": {
+      "types": [
+        "lehmig"
+      ],
+      "humus": "hoch"
+    },
+    "ph": {
+      "min": 6.5,
+      "max": 7.5
+    },
+    "water": "hoch",
+    "feeder": "starkzehrer",
+    "hardinessC": -4,
+    "heightCm": {
+      "min": 40,
+      "max": 80
+    },
+    "widthCm": {
+      "min": 40,
+      "max": 60
+    },
+    "spacingCm": {
+      "inRow": 50,
+      "betweenRows": 50
+    },
+    "months": {
+      "sowIndoor": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "plant": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "harvest": [
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    "sources": [
+      {
+        "title": "Tabelle Aussaat- und Pflanzzeiten (aus: Von Apfel bis Zucchini – Das Jahr im Garten, J. Planer)",
+        "publisher": "aid infodienst / Bundeszentrum für Ernährung (BZfE)",
+        "url": "https://www.bzfe.de/fileadmin/resources/Bildung/Tabelle_Aussaat_und_Pflanzzeiten.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "spacingCm",
+          "months"
+        ]
+      },
+      {
+        "title": "Merkblatt 2202: Hinweise zur praktischen Handhabung der Düngung im Gemüsegarten",
+        "publisher": "Bayerische Landesanstalt für Weinbau und Gartenbau (LWG), Bayerische Gartenakademie, 2020",
+        "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/infoschrift_duengung_leicht_gemacht.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "feeder"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "porree",
+    "nameDe": "Porree",
+    "synonyms": [
+      "Lauch"
+    ],
+    "nameBotanical": "Allium porrum",
+    "family": "Amaryllidaceae",
+    "category": "gemuese",
+    "lifecycle": "zweijaehrig",
+    "light": [
+      "sonne"
+    ],
+    "soil": {
+      "types": [
+        "lehmig"
+      ],
+      "humus": "hoch"
+    },
+    "ph": {
+      "min": 6,
+      "max": 7.5
+    },
+    "water": "mittel",
+    "feeder": "starkzehrer",
+    "hardinessC": -15,
+    "heightCm": {
+      "min": 40,
+      "max": 80
+    },
+    "widthCm": {
+      "min": 10,
+      "max": 15
+    },
+    "spacingCm": {
+      "inRow": 15,
+      "betweenRows": 40
+    },
+    "months": {
+      "sowIndoor": [
+        3,
+        4
+      ],
+      "plant": [
+        5,
+        6
+      ],
+      "harvest": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    "sources": [
+      {
+        "title": "Tabelle Aussaat- und Pflanzzeiten (aus: Von Apfel bis Zucchini – Das Jahr im Garten, J. Planer)",
+        "publisher": "aid infodienst / Bundeszentrum für Ernährung (BZfE)",
+        "url": "https://www.bzfe.de/fileadmin/resources/Bildung/Tabelle_Aussaat_und_Pflanzzeiten.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "spacingCm",
+          "months"
+        ]
+      },
+      {
+        "title": "Merkblatt 2202: Hinweise zur praktischen Handhabung der Düngung im Gemüsegarten",
+        "publisher": "Bayerische Landesanstalt für Weinbau und Gartenbau (LWG), Bayerische Gartenakademie, 2020",
+        "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/infoschrift_duengung_leicht_gemacht.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "feeder"
+        ]
+      }
+    ],
+    "note": "Werte für Herbstporree; Sommer- und Winterporree weichen ab."
+  },
+  {
+    "id": "zwiebel",
+    "nameDe": "Zwiebel",
+    "synonyms": [
+      "Küchenzwiebel"
+    ],
+    "nameBotanical": "Allium cepa",
+    "family": "Amaryllidaceae",
+    "category": "gemuese",
+    "lifecycle": "zweijaehrig",
+    "light": [
+      "sonne"
+    ],
+    "soil": {
+      "types": [
+        "sandig",
+        "lehmig"
+      ],
+      "humus": "mittel"
+    },
+    "ph": {
+      "min": 6,
+      "max": 7.5
+    },
+    "water": "gering",
+    "feeder": "schwachzehrer",
+    "hardinessC": -5,
+    "heightCm": {
+      "min": 30,
+      "max": 60
+    },
+    "widthCm": {
+      "min": 5,
+      "max": 10
+    },
+    "spacingCm": {
+      "inRow": 10,
+      "betweenRows": 25
+    },
+    "months": {
+      "sowOutdoor": [
+        3,
+        4
+      ],
+      "plant": [
+        3,
+        4
+      ],
+      "harvest": [
+        7,
+        8,
+        9
+      ]
+    },
+    "sources": [
+      {
+        "title": "Tabelle Aussaat- und Pflanzzeiten (aus: Von Apfel bis Zucchini – Das Jahr im Garten, J. Planer)",
+        "publisher": "aid infodienst / Bundeszentrum für Ernährung (BZfE)",
+        "url": "https://www.bzfe.de/fileadmin/resources/Bildung/Tabelle_Aussaat_und_Pflanzzeiten.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "spacingCm",
+          "months"
+        ]
+      },
+      {
+        "title": "Merkblatt 2202: Hinweise zur praktischen Handhabung der Düngung im Gemüsegarten",
+        "publisher": "Bayerische Landesanstalt für Weinbau und Gartenbau (LWG), Bayerische Gartenakademie, 2020",
+        "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/infoschrift_duengung_leicht_gemacht.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "feeder"
+        ]
+      }
+    ],
+    "note": "Saat- oder Steckzwiebeln; Steckzwiebeln 25 × 10 cm, Saat 25 × 8 cm."
+  },
+  {
+    "id": "kartoffel",
+    "nameDe": "Kartoffel",
+    "synonyms": [
+      "Erdapfel",
+      "Grumbeere"
+    ],
+    "nameBotanical": "Solanum tuberosum",
+    "family": "Solanaceae",
+    "category": "gemuese",
+    "lifecycle": "einjaehrig",
+    "light": [
+      "sonne"
+    ],
+    "soil": {
+      "types": [
+        "sandig",
+        "lehmig"
+      ],
+      "humus": "mittel"
+    },
+    "ph": {
+      "min": 5,
+      "max": 6.5
+    },
+    "water": "mittel",
+    "feeder": "starkzehrer",
+    "hardinessC": 0,
+    "heightCm": {
+      "min": 40,
+      "max": 80
+    },
+    "widthCm": {
+      "min": 30,
+      "max": 50
+    },
+    "spacingCm": {
+      "inRow": 30,
+      "betweenRows": 60
+    },
+    "months": {
+      "plant": [
+        4,
+        5
+      ],
+      "harvest": [
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    "sources": [
+      {
+        "title": "Tabelle Aussaat- und Pflanzzeiten (aus: Von Apfel bis Zucchini – Das Jahr im Garten, J. Planer)",
+        "publisher": "aid infodienst / Bundeszentrum für Ernährung (BZfE)",
+        "url": "https://www.bzfe.de/fileadmin/resources/Bildung/Tabelle_Aussaat_und_Pflanzzeiten.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "spacingCm",
+          "months"
+        ]
+      },
+      {
+        "title": "Gemüse und Kräuter – Täglich frisch genießen",
+        "publisher": "Bayerische Landesanstalt für Weinbau und Gartenbau (LWG), 2020",
+        "url": "https://lwg.bayern.de/mam/cms06/landespflege/dateien/merkblatt_gemuese_in.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "spacingCm",
+          "months"
+        ]
+      }
+    ],
+    "note": "Frühe Sorten ab Ende Juni, Lagersorten August–September."
+  },
+  {
+    "id": "pastinake",
+    "nameDe": "Pastinake",
+    "nameBotanical": "Pastinaca sativa",
+    "family": "Apiaceae",
+    "category": "gemuese",
+    "lifecycle": "zweijaehrig",
+    "light": [
+      "sonne",
+      "halbschatten"
+    ],
+    "soil": {
+      "types": [
+        "lehmig"
+      ],
+      "humus": "mittel"
+    },
+    "ph": {
+      "min": 6,
+      "max": 7.5
+    },
+    "water": "mittel",
+    "feeder": "mittelzehrer",
+    "hardinessC": -20,
+    "heightCm": {
+      "min": 30,
+      "max": 60
+    },
+    "widthCm": {
+      "min": 20,
+      "max": 40
+    },
+    "spacingCm": {
+      "inRow": 20,
+      "betweenRows": 35
+    },
+    "months": {
+      "sowOutdoor": [
+        3,
+        4,
+        5
+      ],
+      "harvest": [
+        9,
+        10,
+        11,
+        12,
+        1,
+        2,
+        3
+      ]
+    },
+    "sources": [
+      {
+        "title": "Tabelle Aussaat- und Pflanzzeiten (aus: Von Apfel bis Zucchini – Das Jahr im Garten, J. Planer)",
+        "publisher": "aid infodienst / Bundeszentrum für Ernährung (BZfE)",
+        "url": "https://www.bzfe.de/fileadmin/resources/Bildung/Tabelle_Aussaat_und_Pflanzzeiten.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "spacingCm",
+          "months"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "basilikum",
+    "nameDe": "Basilikum",
+    "nameBotanical": "Ocimum basilicum",
+    "family": "Lamiaceae",
+    "category": "kraeuter",
+    "lifecycle": "einjaehrig",
+    "light": [
+      "sonne"
+    ],
+    "soil": {
+      "types": [
+        "lehmig",
+        "sandig"
+      ],
+      "humus": "hoch"
+    },
+    "ph": {
+      "min": 6,
+      "max": 7.5
+    },
+    "water": "mittel",
+    "feeder": "mittelzehrer",
+    "hardinessC": 5,
+    "heightCm": {
+      "min": 20,
+      "max": 50
+    },
+    "widthCm": {
+      "min": 20,
+      "max": 30
+    },
+    "spacingCm": {
+      "inRow": 25,
+      "betweenRows": 25
+    },
+    "months": {
+      "sowIndoor": [
+        3,
+        4
+      ],
+      "plant": [
+        5,
+        6
+      ],
+      "harvest": [
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    "sources": [
+      {
+        "title": "Tabelle Aussaat- und Pflanzzeiten (aus: Von Apfel bis Zucchini – Das Jahr im Garten, J. Planer)",
+        "publisher": "aid infodienst / Bundeszentrum für Ernährung (BZfE)",
+        "url": "https://www.bzfe.de/fileadmin/resources/Bildung/Tabelle_Aussaat_und_Pflanzzeiten.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "spacingCm",
+          "months"
+        ]
+      }
+    ],
+    "note": "Sehr kälteempfindlich; erst nach den Eisheiligen ins Freie."
+  },
+  {
+    "id": "petersilie",
+    "nameDe": "Petersilie",
+    "nameBotanical": "Petroselinum crispum",
+    "family": "Apiaceae",
+    "category": "kraeuter",
+    "lifecycle": "zweijaehrig",
+    "light": [
+      "sonne",
+      "halbschatten"
+    ],
+    "soil": {
+      "types": [
+        "lehmig"
+      ],
+      "humus": "mittel"
+    },
+    "ph": {
+      "min": 6,
+      "max": 7.5
+    },
+    "water": "mittel",
+    "feeder": "mittelzehrer",
+    "hardinessC": -12,
+    "heightCm": {
+      "min": 20,
+      "max": 40
+    },
+    "widthCm": {
+      "min": 15,
+      "max": 25
+    },
+    "spacingCm": {
+      "inRow": 5,
+      "betweenRows": 20
+    },
+    "months": {
+      "sowOutdoor": [
+        3,
+        4,
+        5
+      ],
+      "harvest": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    "sources": [
+      {
+        "title": "Tabelle Aussaat- und Pflanzzeiten (aus: Von Apfel bis Zucchini – Das Jahr im Garten, J. Planer)",
+        "publisher": "aid infodienst / Bundeszentrum für Ernährung (BZfE)",
+        "url": "https://www.bzfe.de/fileadmin/resources/Bildung/Tabelle_Aussaat_und_Pflanzzeiten.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "spacingCm",
+          "months"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "schnittlauch",
+    "nameDe": "Schnittlauch",
+    "nameBotanical": "Allium schoenoprasum",
+    "family": "Amaryllidaceae",
+    "category": "kraeuter",
+    "lifecycle": "mehrjaehrig",
+    "light": [
+      "sonne",
+      "halbschatten"
+    ],
+    "soil": {
+      "types": [
+        "lehmig"
+      ],
+      "humus": "hoch"
+    },
+    "ph": {
+      "min": 6,
+      "max": 7.5
+    },
+    "water": "mittel",
+    "feeder": "mittelzehrer",
+    "hardinessC": -25,
+    "heightCm": {
+      "min": 20,
+      "max": 40
+    },
+    "widthCm": {
+      "min": 15,
+      "max": 25
+    },
+    "spacingCm": {
+      "inRow": 20,
+      "betweenRows": 25
+    },
+    "months": {
+      "sowIndoor": [
+        3,
+        4
+      ],
+      "sowOutdoor": [
+        4,
+        8
+      ],
+      "plant": [
+        3,
+        4,
+        5,
+        9,
+        10
+      ],
+      "harvest": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    "sources": [
+      {
+        "title": "Tabelle Aussaat- und Pflanzzeiten (aus: Von Apfel bis Zucchini – Das Jahr im Garten, J. Planer)",
+        "publisher": "aid infodienst / Bundeszentrum für Ernährung (BZfE)",
+        "url": "https://www.bzfe.de/fileadmin/resources/Bildung/Tabelle_Aussaat_und_Pflanzzeiten.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "spacingCm",
+          "months"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dill",
+    "nameDe": "Dill",
+    "nameBotanical": "Anethum graveolens",
+    "family": "Apiaceae",
+    "category": "kraeuter",
+    "lifecycle": "einjaehrig",
+    "light": [
+      "sonne"
+    ],
+    "soil": {
+      "types": [
+        "sandig",
+        "lehmig"
+      ],
+      "humus": "mittel"
+    },
+    "ph": {
+      "min": 6,
+      "max": 7.5
+    },
+    "water": "mittel",
+    "feeder": "schwachzehrer",
+    "hardinessC": -2,
+    "heightCm": {
+      "min": 50,
+      "max": 120
+    },
+    "widthCm": {
+      "min": 20,
+      "max": 30
+    },
+    "spacingCm": {
+      "inRow": 30,
+      "betweenRows": 30
+    },
+    "months": {
+      "sowOutdoor": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "harvest": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    "sources": [
+      {
+        "title": "Tabelle Aussaat- und Pflanzzeiten (aus: Von Apfel bis Zucchini – Das Jahr im Garten, J. Planer)",
+        "publisher": "aid infodienst / Bundeszentrum für Ernährung (BZfE)",
+        "url": "https://www.bzfe.de/fileadmin/resources/Bildung/Tabelle_Aussaat_und_Pflanzzeiten.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "spacingCm",
+          "months"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "thymian",
+    "nameDe": "Thymian",
+    "synonyms": [
+      "Echter Thymian"
+    ],
+    "nameBotanical": "Thymus vulgaris",
+    "family": "Lamiaceae",
+    "category": "kraeuter",
+    "lifecycle": "mehrjaehrig",
+    "light": [
+      "sonne"
+    ],
+    "soil": {
+      "types": [
+        "sandig"
+      ],
+      "humus": "gering"
+    },
+    "ph": {
+      "min": 6.5,
+      "max": 8
+    },
+    "water": "gering",
+    "feeder": "schwachzehrer",
+    "hardinessC": -15,
+    "heightCm": {
+      "min": 15,
+      "max": 40
+    },
+    "widthCm": {
+      "min": 20,
+      "max": 40
+    },
+    "spacingCm": {
+      "inRow": 20,
+      "betweenRows": 20
+    },
+    "months": {
+      "sowOutdoor": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "plant": [
+        4,
+        5,
+        9,
+        10
+      ],
+      "harvest": [
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    "sources": [
+      {
+        "title": "Tabelle Aussaat- und Pflanzzeiten (aus: Von Apfel bis Zucchini – Das Jahr im Garten, J. Planer)",
+        "publisher": "aid infodienst / Bundeszentrum für Ernährung (BZfE)",
+        "url": "https://www.bzfe.de/fileadmin/resources/Bildung/Tabelle_Aussaat_und_Pflanzzeiten.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "spacingCm",
+          "months"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "salbei",
+    "nameDe": "Salbei",
+    "synonyms": [
+      "Echter Salbei"
+    ],
+    "nameBotanical": "Salvia officinalis",
+    "family": "Lamiaceae",
+    "category": "kraeuter",
+    "lifecycle": "mehrjaehrig",
+    "light": [
+      "sonne"
+    ],
+    "soil": {
+      "types": [
+        "sandig",
+        "lehmig"
+      ],
+      "humus": "gering"
+    },
+    "ph": {
+      "min": 6.5,
+      "max": 8
+    },
+    "water": "gering",
+    "feeder": "schwachzehrer",
+    "hardinessC": -15,
+    "heightCm": {
+      "min": 40,
+      "max": 70
+    },
+    "widthCm": {
+      "min": 40,
+      "max": 60
+    },
+    "spacingCm": {
+      "inRow": 40,
+      "betweenRows": 30
+    },
+    "months": {
+      "sowIndoor": [
+        4,
+        5
+      ],
+      "sowOutdoor": [
+        5,
+        6,
+        7
+      ],
+      "plant": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "harvest": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    "sources": [
+      {
+        "title": "Tabelle Aussaat- und Pflanzzeiten (aus: Von Apfel bis Zucchini – Das Jahr im Garten, J. Planer)",
+        "publisher": "aid infodienst / Bundeszentrum für Ernährung (BZfE)",
+        "url": "https://www.bzfe.de/fileadmin/resources/Bildung/Tabelle_Aussaat_und_Pflanzzeiten.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "spacingCm",
+          "months"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rosmarin",
+    "nameDe": "Rosmarin",
+    "nameBotanical": "Salvia rosmarinus",
+    "family": "Lamiaceae",
+    "category": "kraeuter",
+    "lifecycle": "mehrjaehrig",
+    "light": [
+      "sonne"
+    ],
+    "soil": {
+      "types": [
+        "sandig"
+      ],
+      "humus": "gering"
+    },
+    "ph": {
+      "min": 6.5,
+      "max": 8
+    },
+    "water": "gering",
+    "feeder": "schwachzehrer",
+    "hardinessC": -10,
+    "heightCm": {
+      "min": 50,
+      "max": 150
+    },
+    "widthCm": {
+      "min": 50,
+      "max": 100
+    },
+    "spacingCm": {
+      "inRow": 50,
+      "betweenRows": 50
+    },
+    "months": {
+      "plant": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "harvest": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    "sources": [
+      {
+        "title": "Tabelle Aussaat- und Pflanzzeiten (aus: Von Apfel bis Zucchini – Das Jahr im Garten, J. Planer)",
+        "publisher": "aid infodienst / Bundeszentrum für Ernährung (BZfE)",
+        "url": "https://www.bzfe.de/fileadmin/resources/Bildung/Tabelle_Aussaat_und_Pflanzzeiten.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "spacingCm",
+          "months"
+        ]
+      }
+    ],
+    "note": "Nur bedingt winterhart; in rauen Lagen Süddeutschlands im Kübel frostfrei überwintern."
+  }
+]
