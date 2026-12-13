@@ -9,8 +9,17 @@ export const ROUTES: { id: RouteId; label: string }[] = [
   { id: 'glossar', label: 'Glossar' },
 ];
 
+function safeDecode(part: string): string {
+  try {
+    return decodeURIComponent(part);
+  } catch {
+    // kaputte Prozent-Kodierung (z. B. "#/glossar/%E0") darf die App nicht abstürzen lassen
+    return part;
+  }
+}
+
 function segments(hash: string): string[] {
-  return hash.replace(/^#\/?/, '').split('/').map(decodeURIComponent);
+  return hash.replace(/^#\/?/, '').split('/').map(safeDecode);
 }
 
 export function parseHash(hash: string): RouteId {

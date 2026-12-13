@@ -1,4 +1,4 @@
-import { useEffect, useId, useRef, useState, type ReactNode } from 'react';
+import { useEffect, useId, useLayoutEffect, useRef, useState, type ReactNode } from 'react';
 import { getEntry, glossaryHref } from './data';
 
 interface Props {
@@ -17,7 +17,18 @@ export function Term({ id, children }: Props) {
   const [open, setOpen] = useState(false);
   const wrapRef = useRef<HTMLSpanElement>(null);
   const btnRef = useRef<HTMLButtonElement>(null);
+  const popRef = useRef<HTMLSpanElement>(null);
   const popId = useId();
+
+  // Fenster nach links schieben, wenn es sonst rechts aus dem Bildschirm ragt
+  useLayoutEffect(() => {
+    const pop = popRef.current;
+    if (!open || !pop) return;
+    pop.style.removeProperty('left');
+    if (getComputedStyle(pop).position !== 'absolute') return;
+    const overflow = pop.getBoundingClientRect().right - (document.documentElement.clientWidth - 12);
+    if (overflow > 0) pop.style.left = `${-overflow}px`;
+  }, [open]);
 
   useEffect(() => {
     if (!open) return;
@@ -53,7 +64,7 @@ export function Term({ id, children }: Props) {
         {children ?? entry.term}
       </button>
       {open && (
-        <span id={popId} role="dialog" aria-label={entry.term} className="term-pop">
+        <span ref={popRef} id={popId} role="dialog" aria-label={entry.term} className="term-pop">
           <span className="term-pop-head">
             <strong>{entry.term}</strong>
             <button type="button" className="term-close" aria-label="Schließen" onClick={() => setOpen(false)}>
