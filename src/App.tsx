@@ -2,18 +2,18 @@ import type { ReactElement } from 'react';
 import { ROUTES, useRoute, type RouteId } from './routes';
 import { PlanPage } from './pages/PlanPage';
 import { PlaceholderPage } from './pages/PlaceholderPage';
+import { GlossaryPage } from './pages/GlossaryPage';
+import { Term } from './glossary/Term';
 
 const PAGES: Record<RouteId, () => ReactElement> = {
   plan: PlanPage,
   pflanzen: () => (
-    <PlaceholderPage title="Pflanzenlexikon" text="Gemüse, Kräuter, Beerensträucher und Obstbäume für Süddeutschland, mit Steckbrief und Quelle." />
+    <PlaceholderPage title="Pflanzenlexikon" text={<>Gemüse, Kräuter, Beerensträucher und Obstbäume für Süddeutschland, mit Steckbrief und Quelle, zum Beispiel ob eine Pflanze <Term id="starkzehrer" /> oder <Term id="schwachzehrer" /> ist.</>} />
   ),
   standort: () => (
-    <PlaceholderPage title="Standort" text="Licht und Boden je Beet erfassen: Sonne, Halbschatten, Schatten, Bodenart und Feuchte." />
+    <PlaceholderPage title="Standort" text={<>Licht und Boden je Beet erfassen: <Term id="sonne">Sonne</Term>, <Term id="halbschatten" />, <Term id="schatten" />, <Term id="bodenart" />, <Term id="humus" /> und Feuchte.</>} />
   ),
-  glossar: () => (
-    <PlaceholderPage title="Glossar" text="Jeder Fachbegriff kurz erklärt, von Mischkultur bis Starkzehrer." />
-  ),
+  glossar: GlossaryPage,
 };
 
 export function App() {
