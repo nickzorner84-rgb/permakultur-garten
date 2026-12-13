@@ -119,3 +119,32 @@ button, input, select { font: inherit; }
 .bed-soil .soil-fields { width: 100%; }
 .small-btn { min-height: 40px; padding: 0 14px; font-size: 14px; }
 .card h2 { font-size: 18px; }
+
+/* Gartenplan mit Beeten (US-1.3) */
+.plan-layout { display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-start; }
+.plan-card { flex: 999 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 10px; }
+.plan-toolbar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: space-between; }
+.plan-toolbar .small { margin: 0; }
+.plan { touch-action: pan-y; user-select: none; -webkit-user-select: none; }
+.plan.is-drawing, .plan .bed { touch-action: none; }
+.plan.is-drawing .outline-area { cursor: crosshair; }
+.outline-grid line.grid-major { stroke: #b4c5ad; }
+.bed { cursor: grab; outline: none; }
+.bed-rect { fill: #cfe0c6; stroke: var(--green); stroke-width: 1.5; vector-effect: non-scaling-stroke; }
+.bed:hover .bed-rect { fill: #c3d8b8; }
+.bed.is-selected .bed-rect { fill: #b6d0a8; stroke: var(--green-dark); stroke-width: 3; }
+.bed:focus-visible .bed-rect { stroke: #1e2620; stroke-width: 3; stroke-dasharray: 6 3; }
+.bed-label { fill: var(--green-dark); font-family: var(--font-body); font-weight: 600; text-anchor: middle; dominant-baseline: middle; }
+.bed-dims { font-weight: 400; fill: var(--ink-2); }
+.bed-handle { fill: #fff; stroke: var(--green-dark); stroke-width: 2; vector-effect: non-scaling-stroke; cursor: nwse-resize; touch-action: none; }
+.draw-rect { fill: rgba(45, 90, 58, 0.15); stroke: var(--green); stroke-width: 2; stroke-dasharray: 6 4; vector-effect: non-scaling-stroke; }
+.unplaced { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.bed-panel { flex: 1 1 280px; max-width: 360px; display: flex; flex-direction: column; gap: 12px; }
+.bed-panel .page-head h2 { margin: 0; }
+.bed-panel p { margin: 0; }
+.bed-panel .field-row .field { flex: 1 1 120px; }
+.bed-panel .field input { width: 100%; }
+.confirm { padding: 12px; border-radius: 10px; background: #f6ded8; color: #6e2419; display: flex; flex-direction: column; gap: 8px; }
+.confirm p { margin: 0; }
+.btn.danger { background: var(--red); border-color: var(--red); color: #fff; }
+.outline.plan { width: 100%; height: auto; max-height: none; margin: 0 auto; }
