@@ -47,7 +47,26 @@ export interface Source {
   publisher?: string;
   /** Abrufdatum bei Webquellen, ISO-Format YYYY-MM-DD */
   accessed?: string;
+  /** Felder, die diese Quelle belegt, z. B. ["spacingCm", "months"]. Felder ohne Beleg gelten als Erfahrungswert. */
+  fields?: SourcedField[];
 }
+
+/** Fachliche Felder, die eine Quelle belegen kann. */
+export const SOURCED_FIELDS = [
+  'family',
+  'lifecycle',
+  'light',
+  'soil',
+  'ph',
+  'water',
+  'feeder',
+  'hardinessC',
+  'heightCm',
+  'widthCm',
+  'spacingCm',
+  'months',
+] as const;
+export type SourcedField = (typeof SOURCED_FIELDS)[number];
 
 export interface Plant {
   /** eindeutige, stabile Kennung in Kleinbuchstaben, z. B. "tomate" */

@@ -40,11 +40,15 @@ Lichtwerte folgen der Definition aus US-4.1: **Sonne** mindestens 6 h direkte So
 
 Jeder Eintrag braucht mindestens eine Quelle (Definition of Done). `accessed` ist bei Webquellen das Abrufdatum im Format `YYYY-MM-DD`.
 
+`fields` sagt, welche Felder die Quelle belegt. Erlaubt sind `family`, `lifecycle`, `light`, `soil`, `ph`, `water`, `feeder`, `hardinessC`, `heightCm`, `widthCm`, `spacingCm`, `months`. Fachliche Felder, die keine Quelle belegt, gelten als **Erfahrungswert** und werden in der App so gekennzeichnet (`unsourcedFields()` in `validate.ts`). Eine Quelle ohne `fields` belegt alle Felder.
+
 ```json
 "sources": [
-  { "title": "Pflanzenname – Steckbrief", "publisher": "Herausgeber", "url": "https://…", "accessed": "2026-12-13" }
+  { "title": "Tabelle Aussaat- und Pflanzzeiten", "publisher": "BZfE", "url": "https://…", "accessed": "2026-12-13", "fields": ["spacingCm", "months"] }
 ]
 ```
+
+Die verwendeten Quellen und ihr Umfang stehen in [quellen-pflanzen.md](quellen-pflanzen.md).
 
 ## Vollständiges Beispiel
 
