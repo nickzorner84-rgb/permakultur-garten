@@ -34,3 +34,53 @@ button, input, select { font: inherit; }
 .card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 20px; }
 .muted { color: var(--muted); }
 .badge { display: inline-block; margin: 8px 0 0; padding: 4px 10px; border-radius: 999px; background: var(--green-soft); color: var(--green-dark); font-size: 13px; font-weight: 600; }
+
+.stack { display: flex; flex-direction: column; gap: 16px; }
+.page-head { display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-start; justify-content: space-between; }
+.page-head p { margin: 0; }
+.small { font-size: 13px; margin: 0 0 8px; }
+
+.form { display: flex; flex-direction: column; gap: 14px; max-width: 560px; }
+.form h1, .form > p { margin: 0; }
+.field { display: flex; flex-direction: column; gap: 4px; flex: 1 1 180px; }
+.field-label { font-size: 13px; font-weight: 600; color: var(--ink-2); }
+.field input { height: 44px; padding: 0 12px; border: 1px solid #c9c7ba; border-radius: 8px; background: #fafaf6; color: var(--ink); }
+.field input:focus { outline: 2px solid var(--green); outline-offset: 1px; }
+.field input[aria-invalid='true'] { border-color: var(--red); }
+.field-error { color: var(--red); font-size: 13px; }
+.field-help { color: var(--muted); font-size: 13px; }
+.field-row { display: flex; flex-wrap: wrap; gap: 14px; }
+.hint { margin: 0; padding: 10px 12px; border-radius: 10px; background: #f6efd6; color: #5b4a12; font-size: 14px; }
+.actions { display: flex; gap: 8px; flex-wrap: wrap; }
+.btn { min-height: 44px; padding: 0 18px; border-radius: 8px; border: 1px solid #c9c7ba; background: var(--surface); color: var(--ink); font-weight: 600; cursor: pointer; }
+.btn:hover { border-color: var(--green); }
+.btn.primary { background: var(--green); border-color: var(--green); color: #fff; }
+.btn.primary:hover { background: var(--green-dark); }
+
+.outline { width: 100%; max-height: 60vh; display: block; }
+.outline-area { fill: #eef3ea; stroke: var(--green); stroke-width: 0.08; vector-effect: non-scaling-stroke; }
+.outline-grid line { stroke: #c9d6c3; stroke-width: 1; vector-effect: non-scaling-stroke; }
+
+/* Glossar-Begriffe (US-3.1) */
+.term-wrap { position: relative; display: inline; }
+.term { display: inline; padding: 0; border: 0; background: none; color: var(--green); font: inherit; text-decoration: underline dotted; text-underline-offset: 3px; cursor: help; }
+.term:hover, .term[aria-expanded='true'] { color: var(--green-dark); text-decoration-style: solid; }
+.term:focus-visible { outline: 2px solid var(--green); outline-offset: 2px; border-radius: 2px; }
+.term-pop { position: absolute; z-index: 20; left: 0; top: calc(100% + 6px); width: min(320px, 85vw); display: flex; flex-direction: column; gap: 8px; padding: 12px 14px; background: var(--surface); color: var(--ink); border: 1px solid var(--line); border-radius: 12px; box-shadow: 0 8px 24px rgba(30, 38, 32, 0.16); font-size: 14px; line-height: 1.45; text-align: left; }
+.term-pop-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; font-family: var(--font-head); font-size: 16px; }
+.term-close { width: 36px; height: 36px; margin: -8px -8px -8px 0; display: inline-flex; align-items: center; justify-content: center; border: 0; border-radius: 8px; background: none; color: var(--muted); cursor: pointer; }
+.term-close:hover { background: var(--bg); }
+.term-pop a { font-weight: 600; }
+@media (max-width: 600px) {
+  .term-pop { position: fixed; left: 12px; right: 12px; top: auto; bottom: 12px; width: auto; }
+}
+
+.glossary { margin: 0; display: flex; flex-direction: column; gap: 12px; }
+.glossary-entry { scroll-margin-top: 16px; }
+.glossary-entry:focus { outline: none; }
+.glossary-entry.is-selected { border-color: var(--green); box-shadow: 0 0 0 2px var(--green-soft); }
+.glossary-entry h2 { font-size: 20px; }
+.glossary-entry dd { margin: 0; }
+.glossary-entry p { margin: 0 0 8px; }
+.glossary-entry p:last-child { margin-bottom: 0; }
+.related { color: var(--muted); font-size: 14px; }
