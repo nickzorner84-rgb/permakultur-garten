@@ -14,6 +14,8 @@ describe('Suche (US-2.3)', () => {
   it('findet Synonyme und Schreibweisen ohne Umlaut', () => {
     expect(ids({ query: 'Karotte' })).toEqual(['moehre']);
     expect(ids({ query: 'moehre' })).toEqual(['moehre']);
+    expect(ids({ query: 'Mohre' })).toEqual(['moehre']);
+    expect(ids({ query: 'kurbis' })).toEqual(['kuerbis']);
     expect(ids({ query: 'Lauch' })).toEqual(['porree', 'schnittlauch']);
     expect(normalize('Weißkohl')).toBe('weisskohl');
   });

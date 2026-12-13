@@ -22,9 +22,15 @@ export function normalize(s: string): string {
     .trim();
 }
 
+/** Wie normalize, aber Umlaute ohne e (ä → a): für Tastaturen ohne Umlaute. */
+function normalizePlain(s: string): string {
+  return s.toLowerCase().replace(/ß/g, 'ss').normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim();
+}
+
 function matchesQuery(p: Plant, q: string): boolean {
   if (!q) return true;
-  const hay = [p.nameDe, p.nameBotanical, ...(p.synonyms ?? [])].map(normalize);
+  const names = [p.nameDe, p.nameBotanical, ...(p.synonyms ?? [])];
+  const hay = [...names.map(normalize), ...names.map(normalizePlain)];
   return normalize(q)
     .split(/\s+/)
     .every((word) => hay.some((h) => h.includes(word)));
