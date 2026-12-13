@@ -732,6 +732,9 @@
   {
     "id": "rettich",
     "nameDe": "Rettich",
+    "synonyms": [
+      "Sommerrettich"
+    ],
     "nameBotanical": "Raphanus sativus var. niger",
     "family": "Brassicaceae",
     "category": "gemuese",
@@ -763,23 +766,24 @@
     },
     "spacingCm": {
       "inRow": 15,
-      "betweenRows": 20
+      "betweenRows": 30
     },
     "months": {
       "sowOutdoor": [
-        3,
-        4
-      ],
-      "harvest": [
+        4,
         5,
         6
+      ],
+      "harvest": [
+        6,
+        7
       ]
     },
     "sources": [
       {
-        "title": "Gemüse und Kräuter – Täglich frisch genießen",
-        "publisher": "Bayerische Landesanstalt für Weinbau und Gartenbau (LWG), 2020",
-        "url": "https://lwg.bayern.de/mam/cms06/landespflege/dateien/merkblatt_gemuese_in.pdf",
+        "title": "Tabelle Aussaat- und Pflanzzeiten (aus: Von Apfel bis Zucchini – Das Jahr im Garten, J. Planer)",
+        "publisher": "aid infodienst / Bundeszentrum für Ernährung (BZfE)",
+        "url": "https://www.bzfe.de/fileadmin/resources/Bildung/Tabelle_Aussaat_und_Pflanzzeiten.pdf",
         "accessed": "2026-12-13",
         "fields": [
           "spacingCm",
@@ -796,7 +800,7 @@
         ]
       }
     ],
-    "note": "Werte für Frühjahrsanbau; Sommer- und Winterrettich werden später gesät."
+    "note": "Werte für Sommerrettich; Winterrettich wird Mitte Juni bis Mitte August gesät und Oktober bis November geerntet."
   },
   {
     "id": "rote-bete",
