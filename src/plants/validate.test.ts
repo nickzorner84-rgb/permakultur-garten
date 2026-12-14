@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { PLANTS } from './data';
 import { TEST_PLANTS } from './fixtures';
-import { validatePlant, validatePlants } from './validate';
+import { unsourcedFields, validatePlant, validatePlants } from './validate';
 
 const base = TEST_PLANTS[0];
 const paths = (p: unknown) => validatePlant(p).map((i) => i.path);
@@ -45,5 +45,26 @@ describe('Pflanzenformat (US-2.1)', () => {
   it('meldet fehlende Pflichtfelder', () => {
     const { nameBotanical: _n, ...rest } = base;
     expect(paths(rest)).toContain('nameBotanical');
+  });
+});
+
+describe('Belege und Gegenprüfung (US-2.8)', () => {
+  it('Gegenprüfung zählt nicht als Beleg', () => {
+    const tomate = PLANTS.find((p) => p.id === 'tomate')!;
+    expect(tomate.sources.some((s) => s.role === 'gegenpruefung' && s.fields?.includes('ph'))).toBe(true);
+    expect(unsourcedFields(tomate)).toContain('ph');
+    expect(unsourcedFields(tomate)).not.toContain('light');
+    expect(unsourcedFields(tomate)).not.toContain('hardinessC');
+  });
+
+  it('jede Pflanze ist gegengeprüft oder als nicht prüfbar dokumentiert', () => {
+    const ohne = PLANTS.filter((p) => !p.sources.some((s) => s.role === 'gegenpruefung')).map((p) => p.id);
+    expect(ohne).toEqual(['feldsalat']);
+  });
+
+  it('meldet eine falsche Rolle', () => {
+    const p = structuredClone(PLANTS[0]);
+    p.sources[0] = { ...p.sources[0], role: 'irgendwas' as never };
+    expect(validatePlant(p).map((i) => i.path)).toContain('sources[0].role');
   });
 });

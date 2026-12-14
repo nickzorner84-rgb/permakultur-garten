@@ -42,6 +42,8 @@ Jeder Eintrag braucht mindestens eine Quelle (Definition of Done). `accessed` is
 
 `fields` sagt, welche Felder die Quelle belegt. Erlaubt sind `family`, `lifecycle`, `light`, `soil`, `ph`, `water`, `feeder`, `hardinessC`, `heightCm`, `widthCm`, `spacingCm`, `months`. Fachliche Felder, die keine Quelle belegt, gelten als **Erfahrungswert** und werden in der App so gekennzeichnet (`unsourcedFields()` in `validate.ts`). Eine Quelle ohne `fields` belegt alle Felder.
 
+`role` ist `beleg` (Standard) oder `gegenpruefung`. Eine Gegenprüfung belegt nichts: Ihre `fields` nennen die verglichenen Felder, `deviations` die gefundenen Abweichungen, je ein Satz. Siehe docs/quellen-pflanzen.md.
+
 ```json
 "sources": [
   { "title": "Tabelle Aussaat- und Pflanzzeiten", "publisher": "BZfE", "url": "https://…", "accessed": "2026-12-13", "fields": ["spacingCm", "months"] }

@@ -8,8 +8,8 @@ describe('Pflanzenliste (US-2.3)', () => {
   it('zeigt alle Pflanzen, filtert und setzt zurück', async () => {
     const user = userEvent.setup();
     render(<PlantsPage />);
-    const list = () => screen.getByRole('list');
-    expect(within(list()).getAllByRole('listitem')).toHaveLength(PLANTS.length);
+    const list = () => screen.getByRole('list', { name: 'Pflanzen' });
+    expect(list().children).toHaveLength(PLANTS.length);
 
     await user.type(screen.getByLabelText('Suchen'), 'sal');
     expect(within(list()).getByRole('heading', { name: 'Kopfsalat' })).toBeInTheDocument();
@@ -24,7 +24,7 @@ describe('Pflanzenliste (US-2.3)', () => {
     await user.click(screen.getByRole('button', { name: 'Filter zurücksetzen' }));
     expect(screen.getByLabelText('Suchen')).toHaveValue('');
     expect(screen.getByRole('checkbox', { name: 'Kräuter' })).not.toBeChecked();
-    expect(within(list()).getAllByRole('listitem')).toHaveLength(PLANTS.length);
+    expect(list().children).toHaveLength(PLANTS.length);
   });
 
   it('meldet, wenn nichts passt', async () => {
@@ -32,5 +32,18 @@ describe('Pflanzenliste (US-2.3)', () => {
     render(<PlantsPage />);
     await user.type(screen.getByLabelText('Suchen'), 'Bananenpalme');
     expect(screen.getByText(/Keine Pflanze passt/)).toBeInTheDocument();
+  });
+
+  it('zeigt Standortwerte mit Belegen, Erfahrungswerten und Gegenprüfung (US-2.8)', async () => {
+    const user = userEvent.setup();
+    render(<PlantsPage />);
+    await user.type(screen.getByLabelText('Suchen'), 'Thymian');
+    const card = screen.getByRole('article', { name: 'Thymian' });
+    expect(within(card).getByText('pH-Wert').nextSibling).toHaveTextContent(/6,5–8.*Erfahrungswert/);
+    expect(within(card).getByText('Winterhärte').nextSibling).toHaveTextContent('bis −15 °C');
+    expect(within(card).getByText('Winterhärte').nextSibling).not.toHaveTextContent('Erfahrungswert');
+    await user.click(within(card).getByText(/^Quellen/));
+    expect(within(card).getByRole('link', { name: /Merkblatt 2166/ })).toHaveAttribute('href', expect.stringContaining('lwg.bayern.de'));
+    expect(within(card).getByText(/EcoCrop nennt als Optimum 5,5–6,5/)).toBeInTheDocument();
   });
 });

@@ -1,12 +1,9 @@
 import { useId, useMemo, useState } from 'react';
 import { PLANTS } from '../plants/data';
 import { EMPTY_FILTER, filterPlants, isFiltered, type PlantFilter } from '../plants/filter';
-import { CATEGORY_LABEL, type Category, type Feeder, type Light, type SoilType } from '../plants/types';
-import { Term } from '../glossary/Term';
-
-const LIGHT_LABEL: Record<Light, string> = { sonne: 'Sonne', halbschatten: 'Halbschatten', schatten: 'Schatten' };
-const SOIL_LABEL: Record<SoilType, string> = { sandig: 'sandig', lehmig: 'lehmig', tonig: 'tonig' };
-const FEEDER_LABEL: Record<Feeder, string> = { starkzehrer: 'Starkzehrer', mittelzehrer: 'Mittelzehrer', schwachzehrer: 'Schwachzehrer' };
+import { CATEGORY_LABEL, type Category, type Light, type SoilType } from '../plants/types';
+import { LIGHT_LABEL, SOIL_LABEL } from '../plants/labels';
+import { PlantCard } from '../plants/PlantCard';
 
 const usedCategories = [...new Set(PLANTS.map((p) => p.category))] as Category[];
 
@@ -75,20 +72,10 @@ export function PlantsPage() {
       {results.length === 0 ? (
         <p className="muted">Keine Pflanze passt zu Suche und Filtern. Setze einzelne Filter zurück.</p>
       ) : (
-        <ul className="plant-list">
+        <ul className="plant-list" aria-label="Pflanzen">
           {results.map((p) => (
-            <li key={p.id} className="card plant-card">
-              <div>
-                <h2>{p.nameDe}</h2>
-                <p className="botanical">{p.nameBotanical}</p>
-              </div>
-              <dl className="plant-facts">
-                <div><dt>Kategorie</dt><dd>{CATEGORY_LABEL[p.category]}</dd></div>
-                <div><dt>Licht</dt><dd>{p.light.map((l) => LIGHT_LABEL[l]).join(', ')}</dd></div>
-                <div><dt>Boden</dt><dd>{p.soil.types.join(', ')}</dd></div>
-                <div><dt>Nährstoffe</dt><dd><Term id={p.feeder}>{FEEDER_LABEL[p.feeder]}</Term></dd></div>
-                <div><dt>Abstand</dt><dd>{p.spacingCm.betweenRows ? `${p.spacingCm.betweenRows} × ${p.spacingCm.inRow}` : p.spacingCm.inRow} cm</dd></div>
-              </dl>
+            <li key={p.id}>
+              <PlantCard plant={p} />
             </li>
           ))}
         </ul>

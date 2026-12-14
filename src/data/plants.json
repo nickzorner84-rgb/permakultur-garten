@@ -72,6 +72,36 @@
         "fields": [
           "feeder"
         ]
+      },
+      {
+        "title": "Merkblatt 2105: Balkongemüse – Der Gemüsegarten auf kleinstem Raum",
+        "publisher": "Bayerische Landesanstalt für Weinbau und Gartenbau (LWG), Bayerische Gartenakademie, 2016",
+        "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2105-2016.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "light"
+        ]
+      },
+      {
+        "title": "Gemüse und Kräuter – Täglich frisch genießen",
+        "publisher": "Bayerische Landesanstalt für Weinbau und Gartenbau (LWG), 2020",
+        "url": "https://lwg.bayern.de/mam/cms06/landespflege/dateien/merkblatt_gemuese_in.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "hardinessC"
+        ]
+      },
+      {
+        "title": "FAO EcoCrop, Datensatz „Tomato“ (Lycopersicon esculentum M.)",
+        "publisher": "Food and Agriculture Organization of the United Nations (FAO), über das R-Paket dismo",
+        "url": "https://github.com/cran/dismo/blob/master/data/ECOcrops.RData",
+        "accessed": "2026-12-13",
+        "role": "gegenpruefung",
+        "fields": [
+          "ph",
+          "light",
+          "hardinessC"
+        ]
       }
     ]
   },
@@ -135,6 +165,36 @@
         "fields": [
           "spacingCm",
           "months"
+        ]
+      },
+      {
+        "title": "Merkblatt 2105: Balkongemüse – Der Gemüsegarten auf kleinstem Raum",
+        "publisher": "Bayerische Landesanstalt für Weinbau und Gartenbau (LWG), Bayerische Gartenakademie, 2016",
+        "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2105-2016.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "light"
+        ]
+      },
+      {
+        "title": "Gemüse und Kräuter – Täglich frisch genießen",
+        "publisher": "Bayerische Landesanstalt für Weinbau und Gartenbau (LWG), 2020",
+        "url": "https://lwg.bayern.de/mam/cms06/landespflege/dateien/merkblatt_gemuese_in.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "hardinessC"
+        ]
+      },
+      {
+        "title": "FAO EcoCrop, Datensatz „Sweet pepper“ (Capsicum annuum L.)",
+        "publisher": "Food and Agriculture Organization of the United Nations (FAO), über das R-Paket dismo",
+        "url": "https://github.com/cran/dismo/blob/master/data/ECOcrops.RData",
+        "accessed": "2026-12-13",
+        "role": "gegenpruefung",
+        "fields": [
+          "ph",
+          "light",
+          "hardinessC"
         ]
       }
     ],
@@ -203,6 +263,30 @@
         "fields": [
           "spacingCm",
           "months"
+        ]
+      },
+      {
+        "title": "Gemüse und Kräuter – Täglich frisch genießen",
+        "publisher": "Bayerische Landesanstalt für Weinbau und Gartenbau (LWG), 2020",
+        "url": "https://lwg.bayern.de/mam/cms06/landespflege/dateien/merkblatt_gemuese_in.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "hardinessC"
+        ]
+      },
+      {
+        "title": "FAO EcoCrop, Datensatz „Vegetable marrow“ (Cucurbita pepo L.)",
+        "publisher": "Food and Agriculture Organization of the United Nations (FAO), über das R-Paket dismo",
+        "url": "https://github.com/cran/dismo/blob/master/data/ECOcrops.RData",
+        "accessed": "2026-12-13",
+        "role": "gegenpruefung",
+        "fields": [
+          "ph",
+          "light",
+          "hardinessC"
+        ],
+        "deviations": [
+          "pH: EcoCrop nennt als Optimum 5,5–6,8 (hier 6–7,5)."
         ]
       }
     ],
@@ -278,6 +362,27 @@
         "fields": [
           "feeder"
         ]
+      },
+      {
+        "title": "Gemüse und Kräuter – Täglich frisch genießen",
+        "publisher": "Bayerische Landesanstalt für Weinbau und Gartenbau (LWG), 2020",
+        "url": "https://lwg.bayern.de/mam/cms06/landespflege/dateien/merkblatt_gemuese_in.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "hardinessC"
+        ]
+      },
+      {
+        "title": "FAO EcoCrop, Datensatz „Cucumber“ (Cucumis sativus L.)",
+        "publisher": "Food and Agriculture Organization of the United Nations (FAO), über das R-Paket dismo",
+        "url": "https://github.com/cran/dismo/blob/master/data/ECOcrops.RData",
+        "accessed": "2026-12-13",
+        "role": "gegenpruefung",
+        "fields": [
+          "ph",
+          "light",
+          "hardinessC"
+        ]
       }
     ],
     "note": "Freilandgurke. Die LWG ordnet sie beim Stickstoffbedarf in die mittlere Gruppe ein; oft wird sie auch als Starkzehrer geführt."
@@ -346,6 +451,18 @@
         "fields": [
           "spacingCm",
           "months"
+        ]
+      },
+      {
+        "title": "FAO EcoCrop, Datensatz „Squash gourd“ (Cucurbita maxima Duch ex L.)",
+        "publisher": "Food and Agriculture Organization of the United Nations (FAO), über das R-Paket dismo",
+        "url": "https://github.com/cran/dismo/blob/master/data/ECOcrops.RData",
+        "accessed": "2026-12-13",
+        "role": "gegenpruefung",
+        "fields": [
+          "ph",
+          "light",
+          "hardinessC"
         ]
       }
     ],
@@ -418,6 +535,27 @@
         "fields": [
           "feeder"
         ]
+      },
+      {
+        "title": "Gemüse und Kräuter – Täglich frisch genießen",
+        "publisher": "Bayerische Landesanstalt für Weinbau und Gartenbau (LWG), 2020",
+        "url": "https://lwg.bayern.de/mam/cms06/landespflege/dateien/merkblatt_gemuese_in.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "hardinessC"
+        ]
+      },
+      {
+        "title": "FAO EcoCrop, Datensatz „Bean, Common“ (Phaseolus vulgaris L.)",
+        "publisher": "Food and Agriculture Organization of the United Nations (FAO), über das R-Paket dismo",
+        "url": "https://github.com/cran/dismo/blob/master/data/ECOcrops.RData",
+        "accessed": "2026-12-13",
+        "role": "gegenpruefung",
+        "fields": [
+          "ph",
+          "light",
+          "hardinessC"
+        ]
       }
     ],
     "note": "Ernte laut Quelle 2–3 Monate nach der Saat."
@@ -488,6 +626,27 @@
         "accessed": "2026-12-13",
         "fields": [
           "feeder"
+        ]
+      },
+      {
+        "title": "Gemüse und Kräuter – Täglich frisch genießen",
+        "publisher": "Bayerische Landesanstalt für Weinbau und Gartenbau (LWG), 2020",
+        "url": "https://lwg.bayern.de/mam/cms06/landespflege/dateien/merkblatt_gemuese_in.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "hardinessC"
+        ]
+      },
+      {
+        "title": "FAO EcoCrop, Datensatz „Bean, Common“ (Phaseolus vulgaris L.)",
+        "publisher": "Food and Agriculture Organization of the United Nations (FAO), über das R-Paket dismo",
+        "url": "https://github.com/cran/dismo/blob/master/data/ECOcrops.RData",
+        "accessed": "2026-12-13",
+        "role": "gegenpruefung",
+        "fields": [
+          "ph",
+          "light",
+          "hardinessC"
         ]
       }
     ],
@@ -563,6 +722,30 @@
         "accessed": "2026-12-13",
         "fields": [
           "feeder"
+        ]
+      },
+      {
+        "title": "Gemüse und Kräuter – Täglich frisch genießen",
+        "publisher": "Bayerische Landesanstalt für Weinbau und Gartenbau (LWG), 2020",
+        "url": "https://lwg.bayern.de/mam/cms06/landespflege/dateien/merkblatt_gemuese_in.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "hardinessC"
+        ]
+      },
+      {
+        "title": "FAO EcoCrop, Datensatz „Pea“ (Pisum sativum L.)",
+        "publisher": "Food and Agriculture Organization of the United Nations (FAO), über das R-Paket dismo",
+        "url": "https://github.com/cran/dismo/blob/master/data/ECOcrops.RData",
+        "accessed": "2026-12-13",
+        "role": "gegenpruefung",
+        "fields": [
+          "ph",
+          "light",
+          "hardinessC"
+        ],
+        "deviations": [
+          "Licht: EcoCrop nennt höchstens „bewölkt“, also keinen Halbschatten."
         ]
       }
     ],
@@ -643,6 +826,20 @@
         "accessed": "2026-12-13",
         "fields": [
           "feeder"
+        ]
+      },
+      {
+        "title": "FAO EcoCrop, Datensatz „Carrot“ (Daucus carota L.)",
+        "publisher": "Food and Agriculture Organization of the United Nations (FAO), über das R-Paket dismo",
+        "url": "https://github.com/cran/dismo/blob/master/data/ECOcrops.RData",
+        "accessed": "2026-12-13",
+        "role": "gegenpruefung",
+        "fields": [
+          "ph",
+          "light"
+        ],
+        "deviations": [
+          "pH: EcoCrop nennt als Optimum 5,8–6,8 (hier 6–7,5)."
         ]
       }
     ],
@@ -726,6 +923,30 @@
         "fields": [
           "feeder"
         ]
+      },
+      {
+        "title": "Gemüse und Kräuter – Täglich frisch genießen",
+        "publisher": "Bayerische Landesanstalt für Weinbau und Gartenbau (LWG), 2020",
+        "url": "https://lwg.bayern.de/mam/cms06/landespflege/dateien/merkblatt_gemuese_in.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "hardinessC"
+        ]
+      },
+      {
+        "title": "FAO EcoCrop, Datensatz „Radish, Western“ (Raphanus sativus L. (S.R.))",
+        "publisher": "Food and Agriculture Organization of the United Nations (FAO), über das R-Paket dismo",
+        "url": "https://github.com/cran/dismo/blob/master/data/ECOcrops.RData",
+        "accessed": "2026-12-13",
+        "role": "gegenpruefung",
+        "fields": [
+          "ph",
+          "light",
+          "hardinessC"
+        ],
+        "deviations": [
+          "Licht: EcoCrop nennt höchstens „bewölkt“, also keinen Halbschatten."
+        ]
       }
     ]
   },
@@ -797,6 +1018,21 @@
         "accessed": "2026-12-13",
         "fields": [
           "feeder"
+        ]
+      },
+      {
+        "title": "FAO EcoCrop, Datensatz „Radish, Western“ (Raphanus sativus L. (S.R.))",
+        "publisher": "Food and Agriculture Organization of the United Nations (FAO), über das R-Paket dismo",
+        "url": "https://github.com/cran/dismo/blob/master/data/ECOcrops.RData",
+        "accessed": "2026-12-13",
+        "role": "gegenpruefung",
+        "fields": [
+          "ph",
+          "light",
+          "hardinessC"
+        ],
+        "deviations": [
+          "Licht: EcoCrop nennt höchstens „bewölkt“, also keinen Halbschatten."
         ]
       }
     ],
@@ -878,6 +1114,20 @@
         "accessed": "2026-12-13",
         "fields": [
           "feeder"
+        ]
+      },
+      {
+        "title": "FAO EcoCrop, Datensatz „Garden beet“ (Beta vulgaris L. v crassa)",
+        "publisher": "Food and Agriculture Organization of the United Nations (FAO), über das R-Paket dismo",
+        "url": "https://github.com/cran/dismo/blob/master/data/ECOcrops.RData",
+        "accessed": "2026-12-13",
+        "role": "gegenpruefung",
+        "fields": [
+          "ph",
+          "light"
+        ],
+        "deviations": [
+          "pH: EcoCrop nennt als Optimum 6–6,8 (hier 6–7,5)."
         ]
       }
     ],
@@ -968,6 +1218,30 @@
         "fields": [
           "feeder"
         ]
+      },
+      {
+        "title": "Gemüse und Kräuter – Täglich frisch genießen",
+        "publisher": "Bayerische Landesanstalt für Weinbau und Gartenbau (LWG), 2020",
+        "url": "https://lwg.bayern.de/mam/cms06/landespflege/dateien/merkblatt_gemuese_in.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "hardinessC"
+        ]
+      },
+      {
+        "title": "FAO EcoCrop, Datensatz „Lettuce“ (Lactuca sativa L.)",
+        "publisher": "Food and Agriculture Organization of the United Nations (FAO), über das R-Paket dismo",
+        "url": "https://github.com/cran/dismo/blob/master/data/ECOcrops.RData",
+        "accessed": "2026-12-13",
+        "role": "gegenpruefung",
+        "fields": [
+          "ph",
+          "light",
+          "hardinessC"
+        ],
+        "deviations": [
+          "Licht: EcoCrop nennt höchstens „bewölkt“, also keinen Halbschatten."
+        ]
       }
     ],
     "note": "Ernte laut Quelle 1,5–2 Monate nach der Pflanzung."
@@ -1047,6 +1321,24 @@
         "fields": [
           "feeder"
         ]
+      },
+      {
+        "title": "Gemüse und Kräuter – Täglich frisch genießen",
+        "publisher": "Bayerische Landesanstalt für Weinbau und Gartenbau (LWG), 2020",
+        "url": "https://lwg.bayern.de/mam/cms06/landespflege/dateien/merkblatt_gemuese_in.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "hardinessC"
+        ]
+      },
+      {
+        "title": "Merkblatt 2103: Gemüsesorten für den Freizeitgärtner",
+        "publisher": "Bayerische Landesanstalt für Weinbau und Gartenbau (LWG), Bayerische Gartenakademie, 2016",
+        "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2103.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "hardinessC"
+        ]
       }
     ],
     "note": "Ernte laut Quelle ab Anfang November; Ernte über den Winter als Erfahrungswert."
@@ -1120,6 +1412,40 @@
         "fields": [
           "feeder"
         ]
+      },
+      {
+        "title": "Gemüse und Kräuter – Täglich frisch genießen",
+        "publisher": "Bayerische Landesanstalt für Weinbau und Gartenbau (LWG), 2020",
+        "url": "https://lwg.bayern.de/mam/cms06/landespflege/dateien/merkblatt_gemuese_in.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "hardinessC"
+        ]
+      },
+      {
+        "title": "Merkblatt 2103: Gemüsesorten für den Freizeitgärtner",
+        "publisher": "Bayerische Landesanstalt für Weinbau und Gartenbau (LWG), Bayerische Gartenakademie, 2016",
+        "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2103.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "hardinessC"
+        ]
+      },
+      {
+        "title": "FAO EcoCrop, Datensatz „Spinach“ (Spinacia oleracea L.)",
+        "publisher": "Food and Agriculture Organization of the United Nations (FAO), über das R-Paket dismo",
+        "url": "https://github.com/cran/dismo/blob/master/data/ECOcrops.RData",
+        "accessed": "2026-12-13",
+        "role": "gegenpruefung",
+        "fields": [
+          "ph",
+          "light",
+          "hardinessC"
+        ],
+        "deviations": [
+          "Licht: EcoCrop nennt höchstens „bewölkt“, also keinen Halbschatten.",
+          "Frost: EcoCrop nennt -7 °C als tödliche Temperatur (hier -12 °C)."
+        ]
       }
     ],
     "note": "Frühjahrs- und Herbstanbau."
@@ -1150,7 +1476,7 @@
     },
     "water": "mittel",
     "feeder": "mittelzehrer",
-    "hardinessC": -8,
+    "hardinessC": -5,
     "heightCm": {
       "min": 30,
       "max": 60
@@ -1182,6 +1508,38 @@
         "fields": [
           "spacingCm",
           "months"
+        ]
+      },
+      {
+        "title": "Merkblatt 2155: Mangold – ein uraltes Gemüse",
+        "publisher": "Bayerische Landesanstalt für Weinbau und Gartenbau (LWG), Bayerische Gartenakademie, 2016",
+        "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2155-2016.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "hardinessC"
+        ]
+      },
+      {
+        "title": "Das Auge isst mit: Bunter Krautstiel (Faltblatt Mangold)",
+        "publisher": "Bayerische Landesanstalt für Weinbau und Gartenbau (LWG)",
+        "url": "https://www.lwg.bayern.de/mam/cms06/landespflege/dateien/lwg_kwg_mangold_flyer_bf.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "light"
+        ]
+      },
+      {
+        "title": "FAO EcoCrop, Datensatz „Swiss chard“ (Beta vulgaris L. v cicla)",
+        "publisher": "Food and Agriculture Organization of the United Nations (FAO), über das R-Paket dismo",
+        "url": "https://github.com/cran/dismo/blob/master/data/ECOcrops.RData",
+        "accessed": "2026-12-13",
+        "role": "gegenpruefung",
+        "fields": [
+          "ph",
+          "light"
+        ],
+        "deviations": [
+          "pH: EcoCrop nennt als Optimum 6–6,5 (hier 6–7,5)."
         ]
       }
     ],
@@ -1254,6 +1612,22 @@
         "fields": [
           "spacingCm",
           "months"
+        ]
+      },
+      {
+        "title": "FAO EcoCrop, Datensatz „Kohlrabi“ (Brassica oleracea L.v gong.)",
+        "publisher": "Food and Agriculture Organization of the United Nations (FAO), über das R-Paket dismo",
+        "url": "https://github.com/cran/dismo/blob/master/data/ECOcrops.RData",
+        "accessed": "2026-12-13",
+        "role": "gegenpruefung",
+        "fields": [
+          "ph",
+          "light",
+          "hardinessC"
+        ],
+        "deviations": [
+          "pH: EcoCrop nennt als Optimum 6–6,5 (hier 6,5–7,5).",
+          "Licht: EcoCrop nennt höchstens „bewölkt“, also keinen Halbschatten."
         ]
       }
     ],
@@ -1331,6 +1705,20 @@
         "accessed": "2026-12-13",
         "fields": [
           "feeder"
+        ]
+      },
+      {
+        "title": "FAO EcoCrop, Datensatz „Cabbage“ (Brassica oleracea L.v capi.)",
+        "publisher": "Food and Agriculture Organization of the United Nations (FAO), über das R-Paket dismo",
+        "url": "https://github.com/cran/dismo/blob/master/data/ECOcrops.RData",
+        "accessed": "2026-12-13",
+        "role": "gegenpruefung",
+        "fields": [
+          "ph",
+          "light"
+        ],
+        "deviations": [
+          "Licht: EcoCrop hält auch lichten Schatten für möglich."
         ]
       }
     ],
@@ -1411,6 +1799,23 @@
         "fields": [
           "feeder"
         ]
+      },
+      {
+        "title": "FAO EcoCrop, Datensatz „Sprouting broccoli“ (Brassica oleracea L.v ital.)",
+        "publisher": "Food and Agriculture Organization of the United Nations (FAO), über das R-Paket dismo",
+        "url": "https://github.com/cran/dismo/blob/master/data/ECOcrops.RData",
+        "accessed": "2026-12-13",
+        "role": "gegenpruefung",
+        "fields": [
+          "ph",
+          "light",
+          "hardinessC"
+        ],
+        "deviations": [
+          "pH: EcoCrop nennt als Optimum 6–6,8 (hier 6,5–7,5).",
+          "Licht: EcoCrop hält auch lichten Schatten für möglich.",
+          "Frost: EcoCrop nennt 0 °C als tödliche Temperatur (hier -4 °C)."
+        ]
       }
     ]
   },
@@ -1487,6 +1892,29 @@
         "accessed": "2026-12-13",
         "fields": [
           "feeder"
+        ]
+      },
+      {
+        "title": "Merkblatt 2103: Gemüsesorten für den Freizeitgärtner",
+        "publisher": "Bayerische Landesanstalt für Weinbau und Gartenbau (LWG), Bayerische Gartenakademie, 2016",
+        "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2103.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "hardinessC"
+        ]
+      },
+      {
+        "title": "FAO EcoCrop, Datensatz „Leek“ (Allium ampeloprasum L.v p.)",
+        "publisher": "Food and Agriculture Organization of the United Nations (FAO), über das R-Paket dismo",
+        "url": "https://github.com/cran/dismo/blob/master/data/ECOcrops.RData",
+        "accessed": "2026-12-13",
+        "role": "gegenpruefung",
+        "fields": [
+          "ph",
+          "light"
+        ],
+        "deviations": [
+          "pH: EcoCrop nennt als Optimum 6–6,5 (hier 6–7,5)."
         ]
       }
     ],
@@ -1565,6 +1993,17 @@
         "fields": [
           "feeder"
         ]
+      },
+      {
+        "title": "FAO EcoCrop, Datensatz „Onion“ (Allium cepa L. v cepa)",
+        "publisher": "Food and Agriculture Organization of the United Nations (FAO), über das R-Paket dismo",
+        "url": "https://github.com/cran/dismo/blob/master/data/ECOcrops.RData",
+        "accessed": "2026-12-13",
+        "role": "gegenpruefung",
+        "fields": [
+          "ph",
+          "light"
+        ]
       }
     ],
     "note": "Saat- oder Steckzwiebeln; Steckzwiebeln 25 × 10 cm, Saat 25 × 8 cm."
@@ -1641,6 +2080,18 @@
           "spacingCm",
           "months"
         ]
+      },
+      {
+        "title": "FAO EcoCrop, Datensatz „Potato“ (Solanum tuberosum L.)",
+        "publisher": "Food and Agriculture Organization of the United Nations (FAO), über das R-Paket dismo",
+        "url": "https://github.com/cran/dismo/blob/master/data/ECOcrops.RData",
+        "accessed": "2026-12-13",
+        "role": "gegenpruefung",
+        "fields": [
+          "ph",
+          "light",
+          "hardinessC"
+        ]
       }
     ],
     "note": "Frühe Sorten ab Ende Juni, Lagersorten August–September."
@@ -1707,6 +2158,21 @@
           "spacingCm",
           "months"
         ]
+      },
+      {
+        "title": "FAO EcoCrop, Datensatz „Parsnip“ (Pastinaca sativa L.)",
+        "publisher": "Food and Agriculture Organization of the United Nations (FAO), über das R-Paket dismo",
+        "url": "https://github.com/cran/dismo/blob/master/data/ECOcrops.RData",
+        "accessed": "2026-12-13",
+        "role": "gegenpruefung",
+        "fields": [
+          "ph",
+          "light"
+        ],
+        "deviations": [
+          "pH: EcoCrop nennt als Optimum 6–6,8 (hier 6–7,5).",
+          "Licht: EcoCrop nennt höchstens „bewölkt“, also keinen Halbschatten."
+        ]
       }
     ]
   },
@@ -1771,6 +2237,39 @@
         "fields": [
           "spacingCm",
           "months"
+        ]
+      },
+      {
+        "title": "Merkblatt 2166: Kräuter zum Frischverzehr aus dem eigenen Garten",
+        "publisher": "Bayerische Landesanstalt für Weinbau und Gartenbau (LWG), Bayerische Gartenakademie, 2016",
+        "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2166-2016.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "light"
+        ]
+      },
+      {
+        "title": "Merkblatt 2105: Balkongemüse – Der Gemüsegarten auf kleinstem Raum",
+        "publisher": "Bayerische Landesanstalt für Weinbau und Gartenbau (LWG), Bayerische Gartenakademie, 2016",
+        "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2105-2016.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "hardinessC"
+        ]
+      },
+      {
+        "title": "FAO EcoCrop, Datensatz „Basil“ (Ocimum basilicum L.)",
+        "publisher": "Food and Agriculture Organization of the United Nations (FAO), über das R-Paket dismo",
+        "url": "https://github.com/cran/dismo/blob/master/data/ECOcrops.RData",
+        "accessed": "2026-12-13",
+        "role": "gegenpruefung",
+        "fields": [
+          "ph",
+          "light",
+          "hardinessC"
+        ],
+        "deviations": [
+          "Frost: EcoCrop nennt 0 °C als tödliche Temperatur (hier 5 °C)."
         ]
       }
     ],
@@ -1839,6 +2338,26 @@
           "spacingCm",
           "months"
         ]
+      },
+      {
+        "title": "Merkblatt 2166: Kräuter zum Frischverzehr aus dem eigenen Garten",
+        "publisher": "Bayerische Landesanstalt für Weinbau und Gartenbau (LWG), Bayerische Gartenakademie, 2016",
+        "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2166-2016.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "light"
+        ]
+      },
+      {
+        "title": "FAO EcoCrop, Datensatz „Parsley“ (Petroselinum crispum Mill.)",
+        "publisher": "Food and Agriculture Organization of the United Nations (FAO), über das R-Paket dismo",
+        "url": "https://github.com/cran/dismo/blob/master/data/ECOcrops.RData",
+        "accessed": "2026-12-13",
+        "role": "gegenpruefung",
+        "fields": [
+          "ph",
+          "light"
+        ]
       }
     ]
   },
@@ -1850,8 +2369,7 @@
     "category": "kraeuter",
     "lifecycle": "mehrjaehrig",
     "light": [
-      "sonne",
-      "halbschatten"
+      "sonne"
     ],
     "soil": {
       "types": [
@@ -1914,6 +2432,30 @@
           "spacingCm",
           "months"
         ]
+      },
+      {
+        "title": "Merkblatt 2166: Kräuter zum Frischverzehr aus dem eigenen Garten",
+        "publisher": "Bayerische Landesanstalt für Weinbau und Gartenbau (LWG), Bayerische Gartenakademie, 2016",
+        "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2166-2016.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "light",
+          "hardinessC"
+        ]
+      },
+      {
+        "title": "FAO EcoCrop, Datensatz „Chives“ (Allium schoenoprasum L.)",
+        "publisher": "Food and Agriculture Organization of the United Nations (FAO), über das R-Paket dismo",
+        "url": "https://github.com/cran/dismo/blob/master/data/ECOcrops.RData",
+        "accessed": "2026-12-13",
+        "role": "gegenpruefung",
+        "fields": [
+          "ph",
+          "light"
+        ],
+        "deviations": [
+          "pH: EcoCrop nennt als Optimum 6–6,6 (hier 6–7,5)."
+        ]
       }
     ]
   },
@@ -1925,7 +2467,8 @@
     "category": "kraeuter",
     "lifecycle": "einjaehrig",
     "light": [
-      "sonne"
+      "sonne",
+      "halbschatten"
     ],
     "soil": {
       "types": [
@@ -1978,6 +2521,27 @@
         "fields": [
           "spacingCm",
           "months"
+        ]
+      },
+      {
+        "title": "Merkblatt 2166: Kräuter zum Frischverzehr aus dem eigenen Garten",
+        "publisher": "Bayerische Landesanstalt für Weinbau und Gartenbau (LWG), Bayerische Gartenakademie, 2016",
+        "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2166-2016.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "light"
+        ]
+      },
+      {
+        "title": "FAO EcoCrop, Datensatz „Dill“ (Anethum graveolens L.)",
+        "publisher": "Food and Agriculture Organization of the United Nations (FAO), über das R-Paket dismo",
+        "url": "https://github.com/cran/dismo/blob/master/data/ECOcrops.RData",
+        "accessed": "2026-12-13",
+        "role": "gegenpruefung",
+        "fields": [
+          "ph",
+          "light",
+          "hardinessC"
         ]
       }
     ]
@@ -2050,6 +2614,48 @@
         "fields": [
           "spacingCm",
           "months"
+        ]
+      },
+      {
+        "title": "Merkblatt 2166: Kräuter zum Frischverzehr aus dem eigenen Garten",
+        "publisher": "Bayerische Landesanstalt für Weinbau und Gartenbau (LWG), Bayerische Gartenakademie, 2016",
+        "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2166-2016.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "light",
+          "hardinessC"
+        ]
+      },
+      {
+        "title": "Gemüse und Kräuter – Täglich frisch genießen",
+        "publisher": "Bayerische Landesanstalt für Weinbau und Gartenbau (LWG), 2020",
+        "url": "https://lwg.bayern.de/mam/cms06/landespflege/dateien/merkblatt_gemuese_in.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "water"
+        ]
+      },
+      {
+        "title": "Kiste, Kübel & Sack – Wenig Platz, viel Genuss",
+        "publisher": "Bayerische Landesanstalt für Weinbau und Gartenbau (LWG), 3. Aufl. 2021",
+        "url": "https://www.lwg.bayern.de/mam/cms06/landespflege/dateien/lwg_mobil_gaertnern_bf.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "hardinessC"
+        ]
+      },
+      {
+        "title": "FAO EcoCrop, Datensatz „Thyme“ (Thymus vulgaris L.)",
+        "publisher": "Food and Agriculture Organization of the United Nations (FAO), über das R-Paket dismo",
+        "url": "https://github.com/cran/dismo/blob/master/data/ECOcrops.RData",
+        "accessed": "2026-12-13",
+        "role": "gegenpruefung",
+        "fields": [
+          "ph",
+          "light"
+        ],
+        "deviations": [
+          "pH: EcoCrop nennt als Optimum 5,5–6,5 (hier 6,5–8)."
         ]
       }
     ]
@@ -2130,6 +2736,48 @@
           "spacingCm",
           "months"
         ]
+      },
+      {
+        "title": "Merkblatt 2166: Kräuter zum Frischverzehr aus dem eigenen Garten",
+        "publisher": "Bayerische Landesanstalt für Weinbau und Gartenbau (LWG), Bayerische Gartenakademie, 2016",
+        "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2166-2016.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "light",
+          "hardinessC"
+        ]
+      },
+      {
+        "title": "Gemüse und Kräuter – Täglich frisch genießen",
+        "publisher": "Bayerische Landesanstalt für Weinbau und Gartenbau (LWG), 2020",
+        "url": "https://lwg.bayern.de/mam/cms06/landespflege/dateien/merkblatt_gemuese_in.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "water"
+        ]
+      },
+      {
+        "title": "Kiste, Kübel & Sack – Wenig Platz, viel Genuss",
+        "publisher": "Bayerische Landesanstalt für Weinbau und Gartenbau (LWG), 3. Aufl. 2021",
+        "url": "https://www.lwg.bayern.de/mam/cms06/landespflege/dateien/lwg_mobil_gaertnern_bf.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "hardinessC"
+        ]
+      },
+      {
+        "title": "FAO EcoCrop, Datensatz „Sage“ (Salvia officinalis L.)",
+        "publisher": "Food and Agriculture Organization of the United Nations (FAO), über das R-Paket dismo",
+        "url": "https://github.com/cran/dismo/blob/master/data/ECOcrops.RData",
+        "accessed": "2026-12-13",
+        "role": "gegenpruefung",
+        "fields": [
+          "ph",
+          "light"
+        ],
+        "deviations": [
+          "pH: EcoCrop nennt als Optimum 5–6,5 (hier 6,5–8)."
+        ]
       }
     ]
   },
@@ -2193,6 +2841,27 @@
         "fields": [
           "spacingCm",
           "months"
+        ]
+      },
+      {
+        "title": "Merkblatt 2166: Kräuter zum Frischverzehr aus dem eigenen Garten",
+        "publisher": "Bayerische Landesanstalt für Weinbau und Gartenbau (LWG), Bayerische Gartenakademie, 2016",
+        "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2166-2016.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "light",
+          "hardinessC"
+        ]
+      },
+      {
+        "title": "FAO EcoCrop, Datensatz „Rosemary“ (Rosmarinus officinalis L.)",
+        "publisher": "Food and Agriculture Organization of the United Nations (FAO), über das R-Paket dismo",
+        "url": "https://github.com/cran/dismo/blob/master/data/ECOcrops.RData",
+        "accessed": "2026-12-13",
+        "role": "gegenpruefung",
+        "fields": [
+          "ph",
+          "light"
         ]
       }
     ],
