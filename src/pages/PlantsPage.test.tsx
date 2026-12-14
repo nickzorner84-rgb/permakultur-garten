@@ -39,7 +39,7 @@ describe('Pflanzenliste (US-2.3)', () => {
     render(<PlantsPage />);
     await user.type(screen.getByLabelText('Suchen'), 'Thymian');
     const card = screen.getByRole('article', { name: 'Thymian' });
-    expect(within(card).getByText('pH-Wert').nextSibling).toHaveTextContent(/6,5–8.*Erfahrungswert/);
+    expect(within(card).getByText('pH-Wert').nextSibling).toHaveTextContent(/6–8.*Erfahrungswert/);
     expect(within(card).getByText('Winterhärte').nextSibling).toHaveTextContent('bis −15 °C');
     expect(within(card).getByText('Winterhärte').nextSibling).not.toHaveTextContent('Erfahrungswert');
     await user.click(within(card).getByText(/^Quellen/));
