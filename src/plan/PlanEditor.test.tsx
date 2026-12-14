@@ -127,3 +127,69 @@ describe('Beete einzeichnen (US-1.3)', () => {
     expect(beds()[0].rect).toBeDefined();
   });
 });
+
+describe('Feste Elemente und Nordpfeil (US-1.4)', () => {
+  const features = () => loadState().gardens[0].features ?? [];
+
+  it('zeichnet Gebäude, Mauer/Zaun, Hecke und Baum mit Pflicht-Höhe ein', async () => {
+    const user = userEvent.setup();
+    render(<PlanPage />);
+    await user.click(screen.getByRole('button', { name: 'Element hinzufügen' }));
+    const form = screen.getByRole('form', { name: 'Element hinzufügen' });
+    for (const art of ['Gebäude', 'Mauer/Zaun', 'Hecke', 'Baum']) expect(within(form).getByRole('radio', { name: art })).toBeInTheDocument();
+
+    // ohne Höhe geht es nicht
+    await user.click(within(form).getByRole('button', { name: 'Einzeichnen' }));
+    expect(within(form).getByText('Bitte gib die Höhe in m an.')).toBeInTheDocument();
+    expect(features()).toHaveLength(0);
+
+    await user.click(within(form).getByRole('radio', { name: 'Baum' }));
+    await user.type(within(form).getByLabelText('Höhe in m (Pflicht)'), '8,5');
+    await user.type(within(form).getByLabelText('Name (freiwillig)'), 'Walnuss');
+    await user.click(within(form).getByRole('button', { name: 'Einzeichnen' }));
+
+    expect(features()).toEqual([expect.objectContaining({ type: 'baum', name: 'Walnuss', heightM: 8.5, rect: { x: 0, y: 0, w: 3, h: 3 } })]);
+    expect(screen.getByRole('button', { name: 'Walnuss (Baum), 8,5 m hoch' })).toBeInTheDocument();
+    const panel = screen.getByRole('complementary', { name: 'Element Walnuss' });
+
+    // Höhe ändern; leere Höhe wird nicht gespeichert
+    const height = within(panel).getByLabelText('Höhe in m (Pflicht)');
+    await user.clear(height);
+    expect(within(panel).getByText('Bitte gib die Höhe in m an.')).toBeInTheDocument();
+    expect(features()[0].heightM).toBe(8.5);
+    await user.type(height, '12');
+    expect(features()[0].heightM).toBe(12);
+
+    // löschen mit Rückfrage
+    await user.click(within(panel).getByRole('button', { name: 'Element löschen' }));
+    await user.click(screen.getByRole('button', { name: 'Ja, löschen' }));
+    expect(features()).toHaveLength(0);
+  });
+
+  it('verschiebt ein Element per Tastatur', async () => {
+    saveState({ gardens: [{ ...garden, features: [{ id: 'f1', type: 'gebaeude', heightM: 6, rect: { x: 0, y: 0, w: 4, h: 3 } }] }], activeId: 'g1' });
+    const user = userEvent.setup();
+    render(<PlanPage />);
+    screen.getByRole('button', { name: 'Gebäude, 6 m hoch' }).focus();
+    await user.keyboard('{ArrowRight}{ArrowDown}');
+    expect(features()[0].rect).toEqual({ x: 0.5, y: 0.5, w: 4, h: 3 });
+  });
+
+  it('zeigt den Nordpfeil und dreht ihn', async () => {
+    const user = userEvent.setup();
+    render(<PlanPage />);
+    const ctl = screen.getByRole('group', { name: 'Nordpfeil' });
+    expect(within(ctl).getByText('Norden oben')).toBeInTheDocument();
+    expect(document.querySelector('.plan .north-arrow')).not.toBeNull();
+    await user.click(within(ctl).getByRole('button', { name: /im Uhrzeigersinn drehen/ }));
+    await user.click(within(ctl).getByRole('button', { name: /im Uhrzeigersinn drehen/ }));
+    expect(loadState().gardens[0].northDeg).toBe(30);
+    expect(within(ctl).getByText('Norden 30° rechts von oben')).toBeInTheDocument();
+    expect(document.querySelector('.plan .north-arrow')!.getAttribute('transform')).toContain('rotate(30)');
+    await user.click(within(ctl).getByRole('button', { name: /gegen den Uhrzeigersinn/ }));
+    await user.click(within(ctl).getByRole('button', { name: /gegen den Uhrzeigersinn/ }));
+    await user.click(within(ctl).getByRole('button', { name: /gegen den Uhrzeigersinn/ }));
+    expect(loadState().gardens[0].northDeg).toBe(345);
+    expect(within(ctl).getByText('Norden 15° links von oben')).toBeInTheDocument();
+  });
+});

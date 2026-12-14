@@ -199,3 +199,20 @@ button, input, select { font: inherit; }
 .planting-list li { display: flex; justify-content: space-between; align-items: center; gap: 12px; background: var(--bg); border-radius: 8px; padding: 8px 10px; }
 .planting-calc { display: block; font-size: 13px; color: var(--muted); }
 .rec .btn { align-self: flex-start; margin-top: auto; }
+
+/* US-1.4 Feste Elemente und Nordpfeil */
+.plan .feature { cursor: grab; outline: none; touch-action: none; }
+.feature-shape { stroke-width: 1.5; vector-effect: non-scaling-stroke; }
+.feature-gebaeude .feature-shape { fill: #d9d4c7; stroke: #5b5647; }
+.feature-mauer .feature-shape { fill: #9a8f7d; stroke: #4d4638; }
+.feature-hecke .feature-shape { fill: #6f9a5f; stroke: #1C3D26; }
+.feature-baum .feature-shape { fill: rgba(45, 90, 58, 0.35); stroke: #1C3D26; stroke-dasharray: 4 3; }
+.feature-trunk { fill: #6b4a2b; }
+.feature.is-selected .feature-shape { stroke-width: 3; stroke: #1e2620; }
+.feature:focus-visible .feature-shape { stroke: #1e2620; stroke-width: 3; stroke-dasharray: 6 3; }
+.feature-label { fill: #1e2620; font-family: var(--font-body); font-weight: 600; text-anchor: middle; dominant-baseline: middle; }
+.north-ring { fill: rgba(255, 255, 255, 0.85); stroke: var(--green-dark); stroke-width: 1; vector-effect: non-scaling-stroke; }
+.north-needle { fill: #8C2F22; }
+.north-n { fill: var(--green-dark); font-family: var(--font-body); font-weight: 700; text-anchor: middle; dominant-baseline: middle; }
+.north-control { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 8px; color: var(--green-dark); }
+.add-feature { display: flex; flex-direction: column; gap: 8px; margin: 10px 0; padding: 12px; background: var(--bg); border-radius: 10px; }

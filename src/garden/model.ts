@@ -1,5 +1,6 @@
 import type { Bed } from '../beds/model';
 import type { SoilInfo } from '../beds/soil';
+import type { Feature } from '../plan/features';
 
 export interface Garden {
   id: string;
@@ -15,6 +16,10 @@ export interface Garden {
   beds?: Bed[];
   /** Bodenwerte als Vorgabe für alle Beete (US-5.1) */
   soil?: SoilInfo;
+  /** Gebäude, Mauern, Hecken, Bäume (US-1.4) */
+  features?: Feature[];
+  /** Nordrichtung in Grad im Uhrzeigersinn ab „oben“ im Plan; fehlt = Norden oben (US-1.4) */
+  northDeg?: number;
 }
 
 export interface GardenInput {
@@ -91,6 +96,8 @@ export function toGarden(input: GardenInput, existing?: Garden): Garden {
     ...(plz ? { plz } : {}),
     ...(existing?.beds ? { beds: existing.beds } : {}),
     ...(existing?.soil ? { soil: existing.soil } : {}),
+    ...(existing?.features ? { features: existing.features } : {}),
+    ...(existing?.northDeg ? { northDeg: existing.northDeg } : {}),
   };
 }
 
