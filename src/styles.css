@@ -178,3 +178,17 @@ button, input, select { font: inherit; }
 .sources li { margin: 4px 0; }
 .sources .deviations { color: #8C2F22; }
 .small { font-size: 12px; }
+
+/* US-6.1 Pflanzen je Beet */
+.notice { background: #FBF6E6; }
+.rec-group h2 { font-size: 18px; margin: 8px 0; display: inline; }
+.rec-group summary { cursor: pointer; margin: 8px 0; }
+.rec-list { list-style: none; margin: 8px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 10px; }
+.rec { display: flex; flex-direction: column; gap: 6px; border-left: 4px solid var(--line, #d8d6cb); }
+.rec-gut { border-left-color: #2D5A3A; }
+.rec-bedingt { border-left-color: #C9A227; }
+.rec-nicht { border-left-color: #8C2F22; }
+.rec-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+.rec h3 { margin: 0; font-size: 16px; }
+.rec-reason { margin: 0; font-size: 14px; }
+.bed-actions { margin-top: 10px; }

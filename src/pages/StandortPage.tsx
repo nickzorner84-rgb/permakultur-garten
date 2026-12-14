@@ -59,6 +59,9 @@ export function StandortPage() {
             <li key={b.id} className="card">
               <BedLight bed={b} onChange={(l) => setLight(b.id, l)} />
               <BedSoil bed={b} gardenSoil={gardenSoil} onChange={(soil) => setBedSoil(b.id, soil)} />
+              <div className="bed-actions">
+                <a className="btn primary link-btn" href={`#/beet/${encodeURIComponent(b.id)}`}>Passende Pflanzen für {b.name}</a>
+              </div>
             </li>
           ))}
         </ul>

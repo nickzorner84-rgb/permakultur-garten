@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 
-export type RouteId = 'plan' | 'pflanzen' | 'standort' | 'glossar';
+export type RouteId = 'plan' | 'pflanzen' | 'standort' | 'glossar' | 'beet';
 
 export const ROUTES: { id: RouteId; label: string }[] = [
   { id: 'plan', label: 'Gartenplan' },
@@ -8,6 +8,9 @@ export const ROUTES: { id: RouteId; label: string }[] = [
   { id: 'standort', label: 'Standort' },
   { id: 'glossar', label: 'Glossar' },
 ];
+
+/** Seiten ohne Eintrag in der Navigation, z. B. #/beet/<id> */
+const HIDDEN: RouteId[] = ['beet'];
 
 function safeDecode(part: string): string {
   try {
@@ -24,7 +27,7 @@ function segments(hash: string): string[] {
 
 export function parseHash(hash: string): RouteId {
   const id = segments(hash)[0];
-  return ROUTES.some((r) => r.id === id) ? (id as RouteId) : 'plan';
+  return ROUTES.some((r) => r.id === id) || HIDDEN.includes(id as RouteId) ? (id as RouteId) : 'plan';
 }
 
 /** Zweiter Teil des Hash, z. B. "mulch" bei #/glossar/mulch */

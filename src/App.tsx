@@ -4,12 +4,14 @@ import { PlanPage } from './pages/PlanPage';
 import { StandortPage } from './pages/StandortPage';
 import { PlantsPage } from './pages/PlantsPage';
 import { GlossaryPage } from './pages/GlossaryPage';
+import { BedPlantsPage } from './pages/BedPlantsPage';
 
 const PAGES: Record<RouteId, () => ReactElement> = {
   plan: PlanPage,
   pflanzen: PlantsPage,
   standort: StandortPage,
   glossar: GlossaryPage,
+  beet: BedPlantsPage,
 };
 
 export function App() {
@@ -27,7 +29,7 @@ export function App() {
         </a>
         <nav aria-label="Hauptnavigation" className="mainnav">
           {ROUTES.map((r) => (
-            <a key={r.id} href={`#/${r.id}`} aria-current={route === r.id ? 'page' : undefined}>
+            <a key={r.id} href={`#/${r.id}`} aria-current={route === r.id || (route === 'beet' && r.id === 'standort') ? 'page' : undefined}>
               {r.label}
             </a>
           ))}
