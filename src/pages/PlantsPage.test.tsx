@@ -16,7 +16,7 @@ describe('Pflanzenliste (US-2.3)', () => {
     expect(within(list()).getByRole('heading', { name: 'Feldsalat' })).toBeInTheDocument();
 
     await user.click(screen.getByRole('checkbox', { name: 'Kräuter' }));
-    expect(screen.getByRole('status')).toHaveTextContent(/^2 von 30 Pflanzen$/);
+    expect(screen.getByRole('status')).toHaveTextContent(new RegExp(`^2 von ${PLANTS.length} Pflanzen$`));
     // Salbei und Rosmarin (Salvia rosmarinus)
     expect(within(list()).getByRole('heading', { name: 'Rosmarin' })).toBeInTheDocument();
     expect(within(list()).getByRole('heading', { name: 'Salbei' })).toBeInTheDocument();
@@ -39,7 +39,7 @@ describe('Pflanzenliste (US-2.3)', () => {
     render(<PlantsPage />);
     await user.type(screen.getByLabelText('Suchen'), 'Thymian');
     const card = screen.getByRole('article', { name: 'Thymian' });
-    expect(within(card).getByText('pH-Wert').nextSibling).toHaveTextContent(/6,5–8.*Erfahrungswert/);
+    expect(within(card).getByText('pH-Wert').nextSibling).toHaveTextContent(/6–8.*Erfahrungswert/);
     expect(within(card).getByText('Winterhärte').nextSibling).toHaveTextContent('bis −15 °C');
     expect(within(card).getByText('Winterhärte').nextSibling).not.toHaveTextContent('Erfahrungswert');
     await user.click(within(card).getByText(/^Quellen/));

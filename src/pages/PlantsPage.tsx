@@ -40,7 +40,7 @@ export function PlantsPage() {
       <div>
         <h1>Pflanzenlexikon</h1>
         <p className="muted">
-          {PLANTS.length} Gemüse und Kräuter für Süddeutschland, jeweils mit Quelle. Werte ohne Quellenbeleg sind als Erfahrungswert
+          {PLANTS.length} Gemüse, Kräuter und Beerensträucher für Süddeutschland, jeweils mit Quelle. Werte ohne Quellenbeleg sind als Erfahrungswert
           gekennzeichnet.
         </p>
       </div>
