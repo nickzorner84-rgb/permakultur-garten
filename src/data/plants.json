@@ -2566,7 +2566,7 @@
       "humus": "gering"
     },
     "ph": {
-      "min": 6.5,
+      "min": 6,
       "max": 8
     },
     "water": "gering",
@@ -2655,7 +2655,7 @@
           "light"
         ],
         "deviations": [
-          "pH: EcoCrop nennt als Optimum 5,5–6,5 (hier 6,5–8)."
+          "pH: EcoCrop nennt als Optimum 5,5–6,5 (hier 6–8)."
         ]
       }
     ]
@@ -2681,7 +2681,7 @@
       "humus": "gering"
     },
     "ph": {
-      "min": 6.5,
+      "min": 6,
       "max": 8
     },
     "water": "gering",
@@ -2776,7 +2776,7 @@
           "light"
         ],
         "deviations": [
-          "pH: EcoCrop nennt als Optimum 5–6,5 (hier 6,5–8)."
+          "pH: EcoCrop nennt als Optimum 5–6,5 (hier 6–8)."
         ]
       }
     ]
@@ -2798,7 +2798,7 @@
       "humus": "gering"
     },
     "ph": {
-      "min": 6.5,
+      "min": 6,
       "max": 8
     },
     "water": "gering",
@@ -3850,7 +3850,6 @@
         11
       ],
       "harvest": [
-        9,
         10
       ]
     },
@@ -3877,7 +3876,7 @@
         ]
       }
     ],
-    "note": "Kletterpflanze für ein Spalier, warm und windgeschützt; bei starker Sonne den Fuß beschatten. Zweihäusig: eine männliche Pflanze reicht für 4–5 weibliche. Pflanzzeit März/April und Oktober/November ist Erfahrungswert (Containerware fast ganzjährig)."
+    "note": "Kletterpflanze für ein Spalier, warm und windgeschützt; bei starker Sonne den Fuß beschatten. Austrieb schon im April, junge Triebe sind spätfrostgefährdet. Zweihäusig: eine männliche Pflanze reicht für 4–5 weibliche. Pflanzzeit März/April und Oktober/November ist Erfahrungswert (Containerware fast ganzjährig)."
   },
   {
     "id": "sanddorn",

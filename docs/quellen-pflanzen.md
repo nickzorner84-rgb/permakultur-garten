@@ -49,7 +49,7 @@ Regel für „Abweichung“: pH-Grenze mehr als 0,5 vom EcoCrop-Optimum entfernt
 
 Ergebnis: 11 Arten ohne Abweichung, 18 mit Abweichung, Feldsalat ist nicht in EcoCrop. Auffällig:
 
-- **Thymian, Salbei**: EcoCrop sieht das pH-Optimum bei 5,5–6,5 bzw. 5–6,5, wir bei 6,5–8 (in deutschen Gartenbüchern gelten beide als kalkverträglich). Offen für den Tester.
+- **Thymian, Salbei, Rosmarin**: EcoCrop sieht das pH-Optimum bei 5,5–6,5, 5–6,5 bzw. 6–7,5. In deutschen Gartenbüchern gelten sie als kalkverträglich. Testentscheidung (Sprint 3): Untergrenze von 6,5 auf 6 gesenkt, Obergrenze 8 bleibt, weiter Erfahrungswert. So passt ein üblicher, leicht saurer Gartenboden (pH 6) und kalkhaltige Böden bleiben möglich.
 - **Salate, Spinat, Radieschen, Erbse, Pastinake, Kohlrabi**: EcoCrop nennt keinen lichten Schatten; in mitteleuropäischen Gärten gelten sie als halbschattenverträglich.
 - **Kohl, Porree, Mangold, Möhre, Rote Bete, Schnittlauch, Zucchini**: EcoCrop-Optimum endet bei pH 6,5–6,8, wir lassen bis 7,5 zu.
 
@@ -67,7 +67,7 @@ Ergebnis: 11 Arten ohne Abweichung, 18 mit Abweichung, Feldsalat ist nicht in Ec
 | LWG 3163 (Kulturheidelbeeren) | vollsonnig, sauer-humos-durchlässig, pH 4–5, mannshoch, Abstand 1,5 m, Ernte Ende Juni–Ende August |
 | LWG 3156 a (Aronia) | sonnig bis lichter Schatten, locker/durchlässig, frosthart, Ernte August–September |
 | LWG 3157 (Holunder) | tiefgründig, nährstoffreich, gute Wasserversorgung, 3–6 m hoch, Pflanzung Frühjahr, Ernte Mitte August–Oktober |
-| LWG 3170 (Kiwibeere) | humos, locker, leicht sauer (→ pH 5,5–6,5), winterhart, Ernte ab Oktober |
+| LWG 3170 (Kiwibeere) | humos, locker, leicht sauer (→ pH 5,5–6,5), winterhart, Austrieb im April spätfrostgefährdet, Ernte ab Anfang Oktober |
 | LLG Sachsen-Anhalt, Haskap-Faltblatt 2023 | sonnig bis halbschattig, hohe Frosthärte, Ernte Ende Mai–Anfang Juni |
 | Freistaat Sachsen, „Sanddorn im Erwerbsanbau“ | lichtliebend, Sandböden, humusmeidend, pH schwach sauer bis schwach alkalisch, sehr frosthart, Abstand 4 m × 1,2–1,5 m |
 
