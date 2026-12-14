@@ -13,6 +13,13 @@ export interface Bed {
   soil?: SoilInfo;
   /** Lage und Größe auf dem Plan in m (US-1.3); fehlt, solange das Beet nicht eingezeichnet ist */
   rect?: Rect;
+  /** Pflanzen im Beet (US-6.2), in der Reihenfolge des Hinzufügens */
+  plantings?: Planting[];
+}
+
+/** Eine Pflanzenart im Beet. Anzahl und Abstand rechnet die App aus Beetgröße und Pflanzabstand. */
+export interface Planting {
+  plantId: string;
 }
 
 export const LIGHT_OPTIONS: { value: LightValue; label: string; hours: string; hint: string }[] = [
