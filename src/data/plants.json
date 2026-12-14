@@ -2866,5 +2866,1093 @@
       }
     ],
     "note": "Nur bedingt winterhart; in rauen Lagen Süddeutschlands im Kübel frostfrei überwintern."
+  },
+  {
+    "id": "johannisbeere-rot",
+    "nameDe": "Rote Johannisbeere",
+    "synonyms": [
+      "Ribisel",
+      "Träuble"
+    ],
+    "nameBotanical": "Ribes rubrum",
+    "family": "Grossulariaceae",
+    "category": "beerenstrauch",
+    "lifecycle": "mehrjaehrig",
+    "light": [
+      "sonne",
+      "halbschatten"
+    ],
+    "soil": {
+      "types": [
+        "lehmig",
+        "sandig"
+      ],
+      "humus": "hoch"
+    },
+    "ph": {
+      "min": 6,
+      "max": 7
+    },
+    "water": "mittel",
+    "feeder": "mittelzehrer",
+    "hardinessC": -25,
+    "heightCm": {
+      "min": 100,
+      "max": 150
+    },
+    "widthCm": {
+      "min": 100,
+      "max": 150
+    },
+    "spacingCm": {
+      "inRow": 150,
+      "betweenRows": 150
+    },
+    "months": {
+      "plant": [
+        3,
+        4
+      ],
+      "harvest": [
+        6,
+        7,
+        8
+      ]
+    },
+    "sources": [
+      {
+        "title": "Merkblatt 3161/b: Empfehlenswerte Beerenobst-Sorten für den Haus- und Kleingarten",
+        "publisher": "Bayerische Landesanstalt für Weinbau und Gartenbau (LWG), Bayerische Gartenakademie, 2017",
+        "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/3161b_beerenobst.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "months"
+        ]
+      },
+      {
+        "title": "Merkblatt 3165: Schnitt des Beerenobstes – Johannisbeere",
+        "publisher": "Bayerische Landesanstalt für Weinbau und Gartenbau (LWG), Bayerische Gartenakademie, 2014",
+        "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/schnitt_johannisbeere_infoschrift_3165.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "months"
+        ]
+      },
+      {
+        "title": "Merkblatt 3174: Erziehung von Johannis-, Stachel- und Jostabeeren als Spindel oder Hecke",
+        "publisher": "Bayerische Landesanstalt für Weinbau und Gartenbau (LWG), Bayerische Gartenakademie, 2016",
+        "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/erziehung_beerenobst_spindel_und_hecke.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "spacingCm"
+        ]
+      },
+      {
+        "title": "FAO EcoCrop, Datensatz „Red currant“ (Ribes rubrum)",
+        "publisher": "Food and Agriculture Organization of the United Nations (FAO), über das R-Paket dismo",
+        "url": "https://github.com/cran/dismo/blob/master/data/ECOcrops.RData",
+        "accessed": "2026-12-13",
+        "role": "gegenpruefung",
+        "fields": [
+          "ph",
+          "light"
+        ],
+        "deviations": [
+          "Licht: EcoCrop nennt höchstens „bewölkt“, also keinen Halbschatten."
+        ]
+      }
+    ],
+    "note": "Abstand für einen frei wachsenden Strauch oder eine dreitriebige Hecke; als Spindel reichen 50 cm in der Reihe. Pflanzzeit laut LWG Frühjahr (wurzelnackt)."
+  },
+  {
+    "id": "johannisbeere-schwarz",
+    "nameDe": "Schwarze Johannisbeere",
+    "synonyms": [
+      "Cassis"
+    ],
+    "nameBotanical": "Ribes nigrum",
+    "family": "Grossulariaceae",
+    "category": "beerenstrauch",
+    "lifecycle": "mehrjaehrig",
+    "light": [
+      "sonne",
+      "halbschatten"
+    ],
+    "soil": {
+      "types": [
+        "lehmig"
+      ],
+      "humus": "hoch"
+    },
+    "ph": {
+      "min": 6,
+      "max": 7
+    },
+    "water": "hoch",
+    "feeder": "mittelzehrer",
+    "hardinessC": -25,
+    "heightCm": {
+      "min": 120,
+      "max": 180
+    },
+    "widthCm": {
+      "min": 120,
+      "max": 150
+    },
+    "spacingCm": {
+      "inRow": 150,
+      "betweenRows": 150
+    },
+    "months": {
+      "plant": [
+        3,
+        4
+      ],
+      "harvest": [
+        6,
+        7
+      ]
+    },
+    "sources": [
+      {
+        "title": "Merkblatt 3161/b: Empfehlenswerte Beerenobst-Sorten für den Haus- und Kleingarten",
+        "publisher": "Bayerische Landesanstalt für Weinbau und Gartenbau (LWG), Bayerische Gartenakademie, 2017",
+        "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/3161b_beerenobst.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "months"
+        ]
+      },
+      {
+        "title": "Merkblatt 3165: Schnitt des Beerenobstes – Johannisbeere",
+        "publisher": "Bayerische Landesanstalt für Weinbau und Gartenbau (LWG), Bayerische Gartenakademie, 2014",
+        "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/schnitt_johannisbeere_infoschrift_3165.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "months"
+        ]
+      },
+      {
+        "title": "Merkblatt 3174: Erziehung von Johannis-, Stachel- und Jostabeeren als Spindel oder Hecke",
+        "publisher": "Bayerische Landesanstalt für Weinbau und Gartenbau (LWG), Bayerische Gartenakademie, 2016",
+        "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/erziehung_beerenobst_spindel_und_hecke.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "spacingCm"
+        ]
+      },
+      {
+        "title": "FAO EcoCrop, Datensatz „Black currant“ (Ribes nigrum L.)",
+        "publisher": "Food and Agriculture Organization of the United Nations (FAO), über das R-Paket dismo",
+        "url": "https://github.com/cran/dismo/blob/master/data/ECOcrops.RData",
+        "accessed": "2026-12-13",
+        "role": "gegenpruefung",
+        "fields": [
+          "ph",
+          "light"
+        ],
+        "deviations": [
+          "Licht: EcoCrop nennt höchstens „bewölkt“, also keinen Halbschatten."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stachelbeere",
+    "nameDe": "Stachelbeere",
+    "nameBotanical": "Ribes uva-crispa",
+    "family": "Grossulariaceae",
+    "category": "beerenstrauch",
+    "lifecycle": "mehrjaehrig",
+    "light": [
+      "sonne",
+      "halbschatten"
+    ],
+    "soil": {
+      "types": [
+        "lehmig",
+        "sandig"
+      ],
+      "humus": "mittel"
+    },
+    "ph": {
+      "min": 6,
+      "max": 7
+    },
+    "water": "mittel",
+    "feeder": "mittelzehrer",
+    "hardinessC": -25,
+    "heightCm": {
+      "min": 80,
+      "max": 120
+    },
+    "widthCm": {
+      "min": 80,
+      "max": 120
+    },
+    "spacingCm": {
+      "inRow": 150,
+      "betweenRows": 150
+    },
+    "months": {
+      "plant": [
+        3,
+        4
+      ],
+      "harvest": [
+        7
+      ]
+    },
+    "sources": [
+      {
+        "title": "Merkblatt 3161/b: Empfehlenswerte Beerenobst-Sorten für den Haus- und Kleingarten",
+        "publisher": "Bayerische Landesanstalt für Weinbau und Gartenbau (LWG), Bayerische Gartenakademie, 2017",
+        "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/3161b_beerenobst.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "months"
+        ]
+      },
+      {
+        "title": "Merkblatt 3167: Schnitt des Beerenobstes – Stachelbeere",
+        "publisher": "Bayerische Landesanstalt für Weinbau und Gartenbau (LWG), Bayerische Gartenakademie, 2017",
+        "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/3167-schnitt_stachelbeere.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "months"
+        ]
+      },
+      {
+        "title": "Merkblatt 3174: Erziehung von Johannis-, Stachel- und Jostabeeren als Spindel oder Hecke",
+        "publisher": "Bayerische Landesanstalt für Weinbau und Gartenbau (LWG), Bayerische Gartenakademie, 2016",
+        "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/erziehung_beerenobst_spindel_und_hecke.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "spacingCm"
+        ]
+      },
+      {
+        "title": "FAO EcoCrop, Datensatz „European gooseberry“ (Ribes uva-crispa L.)",
+        "publisher": "Food and Agriculture Organization of the United Nations (FAO), über das R-Paket dismo",
+        "url": "https://github.com/cran/dismo/blob/master/data/ECOcrops.RData",
+        "accessed": "2026-12-13",
+        "role": "gegenpruefung",
+        "fields": [
+          "ph",
+          "light"
+        ],
+        "deviations": [
+          "Licht: EcoCrop nennt höchstens „bewölkt“, also keinen Halbschatten."
+        ]
+      }
+    ],
+    "note": "Mehltau-tolerante Sorten wählen (LWG)."
+  },
+  {
+    "id": "jostabeere",
+    "nameDe": "Jostabeere",
+    "synonyms": [
+      "Josta"
+    ],
+    "nameBotanical": "Ribes × nidigrolaria",
+    "family": "Grossulariaceae",
+    "category": "beerenstrauch",
+    "lifecycle": "mehrjaehrig",
+    "light": [
+      "sonne",
+      "halbschatten"
+    ],
+    "soil": {
+      "types": [
+        "lehmig",
+        "sandig"
+      ],
+      "humus": "mittel"
+    },
+    "ph": {
+      "min": 6,
+      "max": 7
+    },
+    "water": "mittel",
+    "feeder": "mittelzehrer",
+    "hardinessC": -25,
+    "heightCm": {
+      "min": 150,
+      "max": 200
+    },
+    "widthCm": {
+      "min": 150,
+      "max": 200
+    },
+    "spacingCm": {
+      "inRow": 150,
+      "betweenRows": 200
+    },
+    "months": {
+      "plant": [
+        3,
+        4
+      ],
+      "harvest": [
+        6,
+        7
+      ]
+    },
+    "sources": [
+      {
+        "title": "Merkblatt 3174: Erziehung von Johannis-, Stachel- und Jostabeeren als Spindel oder Hecke",
+        "publisher": "Bayerische Landesanstalt für Weinbau und Gartenbau (LWG), Bayerische Gartenakademie, 2016",
+        "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/erziehung_beerenobst_spindel_und_hecke.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "spacingCm"
+        ]
+      }
+    ],
+    "note": "Kreuzung aus Schwarzer Johannisbeere und Stachelbeere. Die LWG empfiehlt statt Josta inzwischen oft andere Sorten."
+  },
+  {
+    "id": "himbeere",
+    "nameDe": "Himbeere",
+    "nameBotanical": "Rubus idaeus",
+    "family": "Rosaceae",
+    "category": "beerenstrauch",
+    "lifecycle": "mehrjaehrig",
+    "light": [
+      "sonne",
+      "halbschatten"
+    ],
+    "soil": {
+      "types": [
+        "lehmig",
+        "sandig"
+      ],
+      "humus": "hoch"
+    },
+    "ph": {
+      "min": 5.5,
+      "max": 6.5
+    },
+    "water": "mittel",
+    "feeder": "mittelzehrer",
+    "hardinessC": -25,
+    "heightCm": {
+      "min": 150,
+      "max": 200
+    },
+    "widthCm": {
+      "min": 50,
+      "max": 60
+    },
+    "spacingCm": {
+      "inRow": 50,
+      "betweenRows": 125
+    },
+    "months": {
+      "plant": [
+        3,
+        9,
+        10
+      ],
+      "harvest": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    "sources": [
+      {
+        "title": "Merkblatt 3168: Schnitt des Beerenobstes – Himbeere",
+        "publisher": "Bayerische Landesanstalt für Weinbau und Gartenbau (LWG), Bayerische Gartenakademie, 2014",
+        "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/schnitt_beerenobst_himbeere_infoschrift.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "spacingCm",
+          "widthCm",
+          "months"
+        ]
+      },
+      {
+        "title": "Beerenobst – die besten Sorten für Ihren Garten",
+        "publisher": "Bayerische Landesanstalt für Weinbau und Gartenbau (LWG), 2025",
+        "url": "https://lwg.bayern.de/mam/cms06/gartenakademie/dateien/3161_a_beerenobst_bf.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "soil",
+          "months"
+        ]
+      },
+      {
+        "title": "FAO EcoCrop, Datensatz „Red raspberry“ (Rubus idaeus L.)",
+        "publisher": "Food and Agriculture Organization of the United Nations (FAO), über das R-Paket dismo",
+        "url": "https://github.com/cran/dismo/blob/master/data/ECOcrops.RData",
+        "accessed": "2026-12-13",
+        "role": "gegenpruefung",
+        "fields": [
+          "ph",
+          "light"
+        ],
+        "deviations": [
+          "Licht: EcoCrop nennt höchstens „bewölkt“, also keinen Halbschatten."
+        ]
+      },
+      {
+        "title": "USDA PLANTS Database, Rubus idaeus L., Merkmale (Characteristics)",
+        "publisher": "U.S. Department of Agriculture, Natural Resources Conservation Service (gemeinfrei, CC0)",
+        "url": "https://plantsservices.sc.egov.usda.gov/api/PlantCharacteristics/91260",
+        "accessed": "2026-12-13",
+        "role": "gegenpruefung",
+        "fields": [
+          "ph",
+          "light",
+          "hardinessC"
+        ],
+        "deviations": [
+          "pH: USDA nennt 5–7,5 (hier 5,5–6,5).",
+          "Licht: USDA stuft die Schattenverträglichkeit als gering ein.",
+          "Frost: USDA nennt -62 °F = −52 °C als tiefste Temperatur (hier −25 °C)."
+        ]
+      }
+    ],
+    "note": "Sommerhimbeeren Mitte Juni bis Mitte Juli, Herbsthimbeeren Ende Juli bis Anfang Oktober. Nicht auf schweren, verdichteten Böden; Wechselflächen wählen."
+  },
+  {
+    "id": "brombeere",
+    "nameDe": "Brombeere",
+    "nameBotanical": "Rubus sect. Rubus",
+    "family": "Rosaceae",
+    "category": "beerenstrauch",
+    "lifecycle": "mehrjaehrig",
+    "light": [
+      "sonne"
+    ],
+    "soil": {
+      "types": [
+        "lehmig",
+        "sandig"
+      ],
+      "humus": "mittel"
+    },
+    "ph": {
+      "min": 5.5,
+      "max": 7
+    },
+    "water": "mittel",
+    "feeder": "mittelzehrer",
+    "hardinessC": -15,
+    "heightCm": {
+      "min": 200,
+      "max": 250
+    },
+    "widthCm": {
+      "min": 150,
+      "max": 200
+    },
+    "spacingCm": {
+      "inRow": 150
+    },
+    "months": {
+      "plant": [
+        3,
+        4
+      ],
+      "harvest": [
+        7,
+        8,
+        9
+      ]
+    },
+    "sources": [
+      {
+        "title": "Merkblatt 3161/b: Empfehlenswerte Beerenobst-Sorten für den Haus- und Kleingarten",
+        "publisher": "Bayerische Landesanstalt für Weinbau und Gartenbau (LWG), Bayerische Gartenakademie, 2017",
+        "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/3161b_beerenobst.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "spacingCm",
+          "soil",
+          "heightCm",
+          "months"
+        ]
+      },
+      {
+        "title": "Merkblatt 3171: Schnitt des Beerenobstes – Brombeere",
+        "publisher": "Bayerische Landesanstalt für Weinbau und Gartenbau (LWG), Bayerische Gartenakademie, 2017",
+        "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/brombeere_schnitt_3171.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "hardinessC",
+          "months"
+        ]
+      },
+      {
+        "title": "FAO EcoCrop, Datensatz „Blackberry“ (Rubus spp)",
+        "publisher": "Food and Agriculture Organization of the United Nations (FAO), über das R-Paket dismo",
+        "url": "https://github.com/cran/dismo/blob/master/data/ECOcrops.RData",
+        "accessed": "2026-12-13",
+        "role": "gegenpruefung",
+        "fields": [
+          "ph",
+          "light"
+        ],
+        "deviations": [
+          "Licht: EcoCrop hält auch lichten Schatten für möglich."
+        ]
+      }
+    ],
+    "note": "Werte für aufrecht wachsende Sorten am Fächerspalier; rankende Sorten brauchen 3–4 m. Junge Ruten erfrieren unter −15 °C (LWG). Herbsttragende Sorten bis Oktober."
+  },
+  {
+    "id": "heidelbeere",
+    "nameDe": "Kulturheidelbeere",
+    "synonyms": [
+      "Blaubeere",
+      "Amerikanische Heidelbeere"
+    ],
+    "nameBotanical": "Vaccinium corymbosum",
+    "family": "Ericaceae",
+    "category": "beerenstrauch",
+    "lifecycle": "mehrjaehrig",
+    "light": [
+      "sonne"
+    ],
+    "soil": {
+      "types": [
+        "sandig"
+      ],
+      "humus": "hoch"
+    },
+    "ph": {
+      "min": 4,
+      "max": 5
+    },
+    "water": "mittel",
+    "feeder": "schwachzehrer",
+    "hardinessC": -25,
+    "heightCm": {
+      "min": 120,
+      "max": 180
+    },
+    "widthCm": {
+      "min": 100,
+      "max": 150
+    },
+    "spacingCm": {
+      "inRow": 150
+    },
+    "months": {
+      "plant": [
+        3,
+        4,
+        10,
+        11
+      ],
+      "harvest": [
+        6,
+        7,
+        8
+      ]
+    },
+    "sources": [
+      {
+        "title": "Merkblatt 3163: Kulturheidelbeeren im eigenen Garten",
+        "publisher": "Bayerische Landesanstalt für Weinbau und Gartenbau (LWG), Bayerische Gartenakademie, 2017",
+        "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/3163-kulturheidelbeeren.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "light",
+          "soil",
+          "ph",
+          "heightCm",
+          "spacingCm",
+          "months"
+        ]
+      },
+      {
+        "title": "Beerenobst – die besten Sorten für Ihren Garten",
+        "publisher": "Bayerische Landesanstalt für Weinbau und Gartenbau (LWG), 2025",
+        "url": "https://lwg.bayern.de/mam/cms06/gartenakademie/dateien/3161_a_beerenobst_bf.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "heightCm",
+          "months"
+        ]
+      },
+      {
+        "title": "FAO EcoCrop, Datensatz „Highbush blueberry“ (Vaccinium corymbosum L.)",
+        "publisher": "Food and Agriculture Organization of the United Nations (FAO), über das R-Paket dismo",
+        "url": "https://github.com/cran/dismo/blob/master/data/ECOcrops.RData",
+        "accessed": "2026-12-13",
+        "role": "gegenpruefung",
+        "fields": [
+          "ph",
+          "light"
+        ]
+      },
+      {
+        "title": "USDA PLANTS Database, Vaccinium corymbosum L., Merkmale (Characteristics)",
+        "publisher": "U.S. Department of Agriculture, Natural Resources Conservation Service (gemeinfrei, CC0)",
+        "url": "https://plantsservices.sc.egov.usda.gov/api/PlantCharacteristics/65446",
+        "accessed": "2026-12-13",
+        "role": "gegenpruefung",
+        "fields": [
+          "ph",
+          "light",
+          "hardinessC"
+        ],
+        "deviations": [
+          "pH: USDA nennt 4,7–7,5 (hier 4–5).",
+          "Frost: USDA nennt -33 °F = −36 °C als tiefste Temperatur (hier −25 °C)."
+        ]
+      }
+    ],
+    "note": "Braucht sauren Boden (pH 4–5). Sonst Pflanzgrube mit Torfersatz, Sand und Rindenmulch oder großer Kübel mit Rhododendronerde; mit Regenwasser gießen. Zwei bis drei Sorten pflanzen. Pflanzzeit März/April und Oktober/November ist Erfahrungswert (Containerware fast ganzjährig)."
+  },
+  {
+    "id": "aronia",
+    "nameDe": "Aronia",
+    "synonyms": [
+      "Apfelbeere",
+      "Schwarze Apfelbeere"
+    ],
+    "nameBotanical": "Aronia melanocarpa",
+    "family": "Rosaceae",
+    "category": "beerenstrauch",
+    "lifecycle": "mehrjaehrig",
+    "light": [
+      "sonne",
+      "halbschatten"
+    ],
+    "soil": {
+      "types": [
+        "lehmig",
+        "sandig"
+      ],
+      "humus": "mittel"
+    },
+    "ph": {
+      "min": 5.5,
+      "max": 7
+    },
+    "water": "mittel",
+    "feeder": "schwachzehrer",
+    "hardinessC": -30,
+    "heightCm": {
+      "min": 150,
+      "max": 200
+    },
+    "widthCm": {
+      "min": 150,
+      "max": 200
+    },
+    "spacingCm": {
+      "inRow": 150
+    },
+    "months": {
+      "plant": [
+        3,
+        4,
+        10,
+        11
+      ],
+      "harvest": [
+        8,
+        9
+      ]
+    },
+    "sources": [
+      {
+        "title": "Obstinfoschrift 3156 a: Aronia (Apfelbeere)",
+        "publisher": "Bayerische Landesanstalt für Weinbau und Gartenbau (LWG)",
+        "url": "https://lwg.bayern.de/mam/cms06/gartenakademie/dateien/3156a_-_apfelbeere_bf.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "light",
+          "soil",
+          "hardinessC",
+          "months"
+        ]
+      },
+      {
+        "title": "USDA PLANTS Database, Aronia melanocarpa (Michx.) Elliott, Merkmale (Characteristics)",
+        "publisher": "U.S. Department of Agriculture, Natural Resources Conservation Service (gemeinfrei, CC0)",
+        "url": "https://plantsservices.sc.egov.usda.gov/api/PlantCharacteristics/88782",
+        "accessed": "2026-12-13",
+        "role": "gegenpruefung",
+        "fields": [
+          "ph",
+          "light",
+          "hardinessC"
+        ],
+        "deviations": [
+          "pH: USDA nennt 4,4–6,5 (hier 5,5–7).",
+          "Licht: USDA stuft die Schattenverträglichkeit als gering ein.",
+          "Frost: USDA nennt 24 °F = −4 °C als tiefste Temperatur (hier −30 °C), vermutlich ein Datenfehler bei USDA."
+        ]
+      }
+    ],
+    "note": "Locker, durchlässig, ohne Staunässe. Vollreif im September. Pflanzzeit März/April und Oktober/November ist Erfahrungswert (Containerware fast ganzjährig)."
+  },
+  {
+    "id": "haskap",
+    "nameDe": "Haskap",
+    "synonyms": [
+      "Maibeere",
+      "Honigbeere",
+      "Sibirische Blaubeere"
+    ],
+    "nameBotanical": "Lonicera caerulea var. kamtschatica",
+    "family": "Caprifoliaceae",
+    "category": "beerenstrauch",
+    "lifecycle": "mehrjaehrig",
+    "light": [
+      "sonne",
+      "halbschatten"
+    ],
+    "soil": {
+      "types": [
+        "lehmig",
+        "sandig"
+      ],
+      "humus": "mittel"
+    },
+    "ph": {
+      "min": 5.5,
+      "max": 7
+    },
+    "water": "mittel",
+    "feeder": "schwachzehrer",
+    "hardinessC": -35,
+    "heightCm": {
+      "min": 120,
+      "max": 180
+    },
+    "widthCm": {
+      "min": 100,
+      "max": 150
+    },
+    "spacingCm": {
+      "inRow": 150
+    },
+    "months": {
+      "plant": [
+        3,
+        4,
+        10,
+        11
+      ],
+      "harvest": [
+        5,
+        6
+      ]
+    },
+    "sources": [
+      {
+        "title": "Haskapbeere – eine Obstart mit viel Potenzial",
+        "publisher": "Landesanstalt für Landwirtschaft und Gartenbau Sachsen-Anhalt (LLG), 2023",
+        "url": "https://llfg.sachsen-anhalt.de/fileadmin/Bibliothek/Politik_und_Verwaltung/MLU/LLFG/Dokumente/04_themen/gartenbau/OEA_Flyer_Haspkap_Entwurf.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "light",
+          "hardinessC",
+          "months"
+        ]
+      }
+    ],
+    "note": "Mindestens zwei verschiedene Sorten nebeneinander pflanzen (Bestäubung). Boden kalkarm und nicht zu trocken. Pflanzzeit März/April und Oktober/November ist Erfahrungswert (Containerware fast ganzjährig)."
+  },
+  {
+    "id": "felsenbirne",
+    "nameDe": "Felsenbirne",
+    "synonyms": [
+      "Erlenblättrige Felsenbirne",
+      "Saskatoon"
+    ],
+    "nameBotanical": "Amelanchier alnifolia",
+    "family": "Rosaceae",
+    "category": "beerenstrauch",
+    "lifecycle": "mehrjaehrig",
+    "light": [
+      "sonne",
+      "halbschatten"
+    ],
+    "soil": {
+      "types": [
+        "lehmig",
+        "sandig"
+      ],
+      "humus": "mittel"
+    },
+    "ph": {
+      "min": 5.5,
+      "max": 7.5
+    },
+    "water": "mittel",
+    "feeder": "schwachzehrer",
+    "hardinessC": -30,
+    "heightCm": {
+      "min": 200,
+      "max": 400
+    },
+    "widthCm": {
+      "min": 200,
+      "max": 300
+    },
+    "spacingCm": {
+      "inRow": 250
+    },
+    "months": {
+      "plant": [
+        3,
+        4,
+        10,
+        11
+      ],
+      "harvest": [
+        6,
+        7
+      ]
+    },
+    "sources": [
+      {
+        "title": "USDA PLANTS Database, Amelanchier alnifolia (Nutt.) Nutt. ex M. Roem., Merkmale (Characteristics)",
+        "publisher": "U.S. Department of Agriculture, Natural Resources Conservation Service (gemeinfrei, CC0)",
+        "url": "https://plantsservices.sc.egov.usda.gov/api/PlantCharacteristics/88654",
+        "accessed": "2026-12-13",
+        "role": "gegenpruefung",
+        "fields": [
+          "ph",
+          "light",
+          "hardinessC"
+        ],
+        "deviations": [
+          "pH: USDA nennt 4,8–8,4 (hier 5,5–7,5).",
+          "Frost: USDA nennt -62 °F = −52 °C als tiefste Temperatur (hier −30 °C)."
+        ]
+      }
+    ],
+    "note": "Fruchtsorten der Erlenblättrigen Felsenbirne. Für diese Art fand sich keine deutsche Infoschrift; alle Werte sind Erfahrungswerte, gegengeprüft mit USDA PLANTS. Pflanzzeit März/April und Oktober/November ist Erfahrungswert (Containerware fast ganzjährig)."
+  },
+  {
+    "id": "holunder",
+    "nameDe": "Schwarzer Holunder",
+    "synonyms": [
+      "Holler",
+      "Holderbusch"
+    ],
+    "nameBotanical": "Sambucus nigra",
+    "family": "Viburnaceae",
+    "category": "beerenstrauch",
+    "lifecycle": "mehrjaehrig",
+    "light": [
+      "sonne",
+      "halbschatten"
+    ],
+    "soil": {
+      "types": [
+        "lehmig",
+        "sandig"
+      ],
+      "humus": "hoch"
+    },
+    "ph": {
+      "min": 5.5,
+      "max": 7.5
+    },
+    "water": "hoch",
+    "feeder": "mittelzehrer",
+    "hardinessC": -25,
+    "heightCm": {
+      "min": 300,
+      "max": 600
+    },
+    "widthCm": {
+      "min": 300,
+      "max": 500
+    },
+    "spacingCm": {
+      "inRow": 300
+    },
+    "months": {
+      "plant": [
+        3,
+        4
+      ],
+      "harvest": [
+        8,
+        9,
+        10
+      ]
+    },
+    "sources": [
+      {
+        "title": "Infoschrift 3157: Schwarzer Holunder",
+        "publisher": "Bayerische Landesanstalt für Weinbau und Gartenbau (LWG), Bayerische Gartenakademie",
+        "url": "https://www.lwg.bayern.de/cms06/gartenakademie/gartendokumente/infoschriften/085865/index.php",
+        "accessed": "2026-12-13",
+        "fields": [
+          "soil",
+          "water",
+          "heightCm",
+          "months"
+        ]
+      }
+    ],
+    "note": "Tiefgründiger, durchlässiger, nährstoffreicher Boden. Pflanzung im Frühjahr; Herbstpflanzung gilt als ungünstig (LWG)."
+  },
+  {
+    "id": "kiwibeere",
+    "nameDe": "Kiwibeere",
+    "synonyms": [
+      "Minikiwi",
+      "Weiki"
+    ],
+    "nameBotanical": "Actinidia arguta",
+    "family": "Actinidiaceae",
+    "category": "beerenstrauch",
+    "lifecycle": "mehrjaehrig",
+    "light": [
+      "sonne",
+      "halbschatten"
+    ],
+    "soil": {
+      "types": [
+        "lehmig",
+        "sandig"
+      ],
+      "humus": "hoch"
+    },
+    "ph": {
+      "min": 5.5,
+      "max": 6.5
+    },
+    "water": "mittel",
+    "feeder": "mittelzehrer",
+    "hardinessC": -25,
+    "heightCm": {
+      "min": 300,
+      "max": 600
+    },
+    "widthCm": {
+      "min": 200,
+      "max": 400
+    },
+    "spacingCm": {
+      "inRow": 300
+    },
+    "months": {
+      "plant": [
+        3,
+        4,
+        10,
+        11
+      ],
+      "harvest": [
+        9,
+        10
+      ]
+    },
+    "sources": [
+      {
+        "title": "Merkblatt 3170: Kiwibeere, die kleinfruchtige Kiwi",
+        "publisher": "Bayerische Landesanstalt für Weinbau und Gartenbau (LWG), Bayerische Gartenakademie, 2017",
+        "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/3170-kiwibeere_kleinfruchtige_kiwi.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "soil",
+          "ph",
+          "hardinessC",
+          "months"
+        ]
+      },
+      {
+        "title": "Merkblatt 3161/b: Empfehlenswerte Beerenobst-Sorten für den Haus- und Kleingarten",
+        "publisher": "Bayerische Landesanstalt für Weinbau und Gartenbau (LWG), Bayerische Gartenakademie, 2017",
+        "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/3161b_beerenobst.pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "months"
+        ]
+      }
+    ],
+    "note": "Kletterpflanze für ein Spalier, warm und windgeschützt; bei starker Sonne den Fuß beschatten. Zweihäusig: eine männliche Pflanze reicht für 4–5 weibliche. Pflanzzeit März/April und Oktober/November ist Erfahrungswert (Containerware fast ganzjährig)."
+  },
+  {
+    "id": "sanddorn",
+    "nameDe": "Sanddorn",
+    "nameBotanical": "Hippophae rhamnoides",
+    "family": "Elaeagnaceae",
+    "category": "beerenstrauch",
+    "lifecycle": "mehrjaehrig",
+    "light": [
+      "sonne"
+    ],
+    "soil": {
+      "types": [
+        "sandig"
+      ],
+      "humus": "gering"
+    },
+    "ph": {
+      "min": 6,
+      "max": 8
+    },
+    "water": "gering",
+    "feeder": "schwachzehrer",
+    "hardinessC": -30,
+    "heightCm": {
+      "min": 200,
+      "max": 400
+    },
+    "widthCm": {
+      "min": 200,
+      "max": 300
+    },
+    "spacingCm": {
+      "inRow": 150,
+      "betweenRows": 400
+    },
+    "months": {
+      "plant": [
+        3,
+        4,
+        10,
+        11
+      ],
+      "harvest": [
+        8,
+        9,
+        10
+      ]
+    },
+    "sources": [
+      {
+        "title": "Sanddorn im Erwerbsanbau",
+        "publisher": "Freistaat Sachsen, Fachinformation Gartenbau",
+        "url": "https://www.gartenbau.sachsen.de/download/Sanddorn_Erwerbsanbau(1).pdf",
+        "accessed": "2026-12-13",
+        "fields": [
+          "light",
+          "soil",
+          "ph",
+          "hardinessC",
+          "spacingCm"
+        ]
+      },
+      {
+        "title": "FAO EcoCrop, Datensatz „Sea buckthorn“ (Hippophae rhamnoides L.)",
+        "publisher": "Food and Agriculture Organization of the United Nations (FAO), über das R-Paket dismo",
+        "url": "https://github.com/cran/dismo/blob/master/data/ECOcrops.RData",
+        "accessed": "2026-12-13",
+        "role": "gegenpruefung",
+        "fields": [
+          "ph",
+          "light"
+        ]
+      }
+    ],
+    "note": "Lichtliebend, nicht neben schattenwerfenden Gehölzen. Zweihäusig und windbestäubt: männliche Pflanze als Pollenspender nötig. Pflanzzeit März/April und Oktober/November ist Erfahrungswert (Containerware fast ganzjährig)."
   }
 ]

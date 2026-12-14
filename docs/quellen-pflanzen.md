@@ -53,6 +53,30 @@ Ergebnis: 11 Arten ohne Abweichung, 18 mit Abweichung, Feldsalat ist nicht in Ec
 - **Salate, Spinat, Radieschen, Erbse, Pastinake, Kohlrabi**: EcoCrop nennt keinen lichten Schatten; in mitteleuropäischen Gärten gelten sie als halbschattenverträglich.
 - **Kohl, Porree, Mangold, Möhre, Rote Bete, Schnittlauch, Zucchini**: EcoCrop-Optimum endet bei pH 6,5–6,8, wir lassen bis 7,5 zu.
 
+## Beerensträucher (US-2.5)
+
+13 Sträucher: Rote und Schwarze Johannisbeere, Stachelbeere, Jostabeere, Himbeere, Brombeere, Kulturheidelbeere, Aronia, Haskap, Felsenbirne, Schwarzer Holunder, Kiwibeere, Sanddorn.
+
+| Quelle | Belegt |
+| --- | --- |
+| LWG-Merkblätter 3161/a und 3161/b (Beerenobst-Sorten) | Erntemonate, bei Himbeere und Brombeere auch Boden („nicht auf schweren, verdichteten Böden“), Brombeere Abstand 1,5 m und Rutenlänge |
+| LWG 3165, 3167 (Schnitt Johannis-, Stachelbeere) | Pflanzzeit Frühjahr |
+| LWG 3174 (Spindel und Hecke) | Abstände Johannis-, Stachel-, Jostabeere (3-Ast-Hecke 1,5 m, Reihen 1,5–2 m) |
+| LWG 3168 (Himbeere) | Reihen 1–1,5 m, 2 Ruten je Meter, Bestandsbreite 50–60 cm, Pflanzzeit Herbst/Frühjahr |
+| LWG 3171 (Brombeere) | Frost: junge Ruten erfrieren unter −15 °C; Pflanzzeit Frühjahr |
+| LWG 3163 (Kulturheidelbeeren) | vollsonnig, sauer-humos-durchlässig, pH 4–5, mannshoch, Abstand 1,5 m, Ernte Ende Juni–Ende August |
+| LWG 3156 a (Aronia) | sonnig bis lichter Schatten, locker/durchlässig, frosthart, Ernte August–September |
+| LWG 3157 (Holunder) | tiefgründig, nährstoffreich, gute Wasserversorgung, 3–6 m hoch, Pflanzung Frühjahr, Ernte Mitte August–Oktober |
+| LWG 3170 (Kiwibeere) | humos, locker, leicht sauer (→ pH 5,5–6,5), winterhart, Ernte ab Oktober |
+| LLG Sachsen-Anhalt, Haskap-Faltblatt 2023 | sonnig bis halbschattig, hohe Frosthärte, Ernte Ende Mai–Anfang Juni |
+| Freistaat Sachsen, „Sanddorn im Erwerbsanbau“ | lichtliebend, Sandböden, humusmeidend, pH schwach sauer bis schwach alkalisch, sehr frosthart, Abstand 4 m × 1,2–1,5 m |
+
+Für Haskap und Sanddorn gibt es keine LWG-Infoschrift; die Belege stammen von Landesanstalten anderer Länder. Für die **Felsenbirne** (Fruchtsorten von *Amelanchier alnifolia*) fand sich keine deutsche Infoschrift: alle Werte sind Erfahrungswert.
+
+Pflanzmonate ohne Beleg (Aronia, Haskap, Felsenbirne, Heidelbeere, Kiwibeere, Sanddorn) sind März/April und Oktober/November als Erfahrungswert; das steht in der Notiz des Eintrags.
+
+**Gegenprüfung mit USDA PLANTS** (Merkmale, gemeinfrei/CC0): Für Sträucher gibt es dort Werte, °F in °C umgerechnet. Geprüft: Kulturheidelbeere, Aronia, Himbeere, Felsenbirne. Auffällig: USDA nennt für Aronia 24 °F (−4 °C) als tiefste Temperatur; die LWG nennt Aronia frosthart, das ist vermutlich ein Datenfehler bei USDA. Für Heidelbeere nennt USDA pH 4,7–7,5, die LWG 4–5; wir folgen der LWG. Johannisbeeren, Stachelbeere, Brombeere, Sanddorn sind mit EcoCrop gegengeprüft. Ohne Gegenprüfung: Jostabeere, Haskap, Holunder (*S. nigra*) und Kiwibeere (*A. arguta*), weil beide Datenbanken nur verwandte Arten führen.
+
 ## Erfahrungswerte
 
 Familie, Lebensdauer, Boden, pH-Wert und Wuchsmaße sind in keiner der Quellen je Art genannt und in der App als **Erfahrungswert** gekennzeichnet. Licht ist für Gemüse außer Tomate, Paprika und Mangold Erfahrungswert, Winterhärte für Kürbis, Möhre, Rettich, Rote Bete, Kohl, Zwiebel, Kartoffel, Pastinake, Petersilie und Dill, Wasser für alle außer Salbei und Thymian. Beim Nährstoffbedarf gilt das für Arten, die das LWG-Merkblatt 2202 nicht nennt (Paprika, Zucchini, Kürbis, Mangold, Kohlrabi, Kartoffel, Pastinake und alle Kräuter). Der Steckbrief zeigt bei jedem Wert, ob er belegt ist.

@@ -59,7 +59,7 @@ describe('Belege und Gegenprüfung (US-2.8)', () => {
 
   it('jede Pflanze ist gegengeprüft oder als nicht prüfbar dokumentiert', () => {
     const ohne = PLANTS.filter((p) => !p.sources.some((s) => s.role === 'gegenpruefung')).map((p) => p.id);
-    expect(ohne).toEqual(['feldsalat']);
+    expect(ohne).toEqual(['feldsalat', 'jostabeere', 'haskap', 'holunder', 'kiwibeere']);
   });
 
   it('meldet eine falsche Rolle', () => {

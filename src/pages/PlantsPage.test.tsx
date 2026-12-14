@@ -16,7 +16,7 @@ describe('Pflanzenliste (US-2.3)', () => {
     expect(within(list()).getByRole('heading', { name: 'Feldsalat' })).toBeInTheDocument();
 
     await user.click(screen.getByRole('checkbox', { name: 'Kräuter' }));
-    expect(screen.getByRole('status')).toHaveTextContent(/^2 von 30 Pflanzen$/);
+    expect(screen.getByRole('status')).toHaveTextContent(new RegExp(`^2 von ${PLANTS.length} Pflanzen$`));
     // Salbei und Rosmarin (Salvia rosmarinus)
     expect(within(list()).getByRole('heading', { name: 'Rosmarin' })).toBeInTheDocument();
     expect(within(list()).getByRole('heading', { name: 'Salbei' })).toBeInTheDocument();

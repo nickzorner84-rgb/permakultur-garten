@@ -497,5 +497,12 @@
       "permakultur",
       "gilde"
     ]
+  },
+  {
+    "id": "zweihaeusig",
+    "term": "Zweihäusig",
+    "short": "Männliche und weibliche Blüten sitzen auf verschiedenen Pflanzen. Früchte trägt nur die weibliche Pflanze, und nur wenn eine männliche in der Nähe steht.",
+    "details": "Bei Kiwibeere und Sanddorn braucht man deshalb mindestens eine männliche Pflanze als Pollenspender, bei der Kiwibeere etwa eine für vier bis fünf weibliche.",
+    "related": []
   }
 ]
